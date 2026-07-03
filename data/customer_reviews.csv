@@ -1,0 +1,601 @@
+review_id,date,product,region,review_text,rating
+REV5000,2025-08-18,Running Shoes,North,"Average Running Shoes, similar to other brands I've tried.",3
+REV5001,2025-05-17,Wireless Earbuds,East,"The Wireless Earbuds works as described, no complaints or praise.",3
+REV5002,2025-12-22,Protein Powder,Central,"The Protein Powder is okay, does the job but nothing special.",3
+REV5003,2025-09-28,Smart Watch,South,"Would not recommend this Smart Watch, poor quality control.",2
+REV5004,2025-12-31,Blender,South,"Very disappointed with the Blender, broke within a week.",1
+REV5005,2025-04-19,Running Shoes,West,"Would not recommend this Running Shoes, poor quality control.",1
+REV5006,2025-07-28,Desk Lamp,Central,"The Desk Lamp is fantastic value for money, highly recommend.",5
+REV5007,2026-01-13,Desk Lamp,South,"Super happy with this Desk Lamp, will buy again.",5
+REV5008,2025-06-30,Desk Lamp,South,"Great quality Desk Lamp, exceeded my expectations.",5
+REV5009,2025-07-01,Running Shoes,West,"Great quality Running Shoes, exceeded my expectations.",4
+REV5010,2026-04-11,Yoga Mat,West,"Great quality Yoga Mat, exceeded my expectations.",4
+REV5011,2026-01-29,Wireless Earbuds,North,"It's a decent Wireless Earbuds for the price, meets expectations.",3
+REV5012,2025-10-02,Wireless Earbuds,South,"Absolutely love the Wireless Earbuds, works perfectly and arrived early!",4
+REV5013,2025-03-29,Smart Watch,South,"The Smart Watch works as described, no complaints or praise.",3
+REV5014,2025-11-11,Water Bottle,East,The Water Bottle arrived damaged and customer service was slow.,1
+REV5015,2025-05-07,Protein Powder,North,"The Protein Powder is fantastic value for money, highly recommend.",4
+REV5016,2026-03-02,Backpack,South,"Excellent build quality on the Backpack, five stars.",4
+REV5017,2025-05-31,Wireless Earbuds,East,"Super happy with this Wireless Earbuds, will buy again.",5
+REV5018,2026-05-19,Office Chair,South,"The Office Chair is okay, does the job but nothing special.",3
+REV5019,2026-01-01,Smart Watch,North,"Not worth the money, the Smart Watch feels cheap and flimsy.",1
+REV5020,2025-02-14,Blender,Central,"Very disappointed with the Blender, broke within a week.",1
+REV5021,2026-03-12,Office Chair,South,"Average Office Chair, similar to other brands I've tried.",3
+REV5022,2026-05-27,Blender,East,"Not worth the money, the Blender feels cheap and flimsy.",1
+REV5023,2025-05-31,Wireless Earbuds,East,The Wireless Earbuds arrived damaged and customer service was slow.,2
+REV5024,2025-03-10,Desk Lamp,North,"It's a decent Desk Lamp for the price, meets expectations.",3
+REV5025,2025-07-06,Yoga Mat,West,"Great quality Yoga Mat, exceeded my expectations.",5
+REV5026,2025-12-08,Desk Lamp,South,"Super happy with this Desk Lamp, will buy again.",4
+REV5027,2026-06-30,Office Chair,Central,"It's a decent Office Chair for the price, meets expectations.",3
+REV5028,2026-06-24,Smart Watch,Central,"It's a decent Smart Watch for the price, meets expectations.",3
+REV5029,2025-01-18,Protein Powder,East,"Great quality Protein Powder, exceeded my expectations.",5
+REV5030,2026-01-05,Smart Watch,South,"The Smart Watch is fantastic value for money, highly recommend.",5
+REV5031,2026-03-08,Yoga Mat,South,"Would not recommend this Yoga Mat, poor quality control.",1
+REV5032,2025-05-27,Wireless Earbuds,West,"The Wireless Earbuds is okay, does the job but nothing special.",3
+REV5033,2025-03-17,Blender,West,"Absolutely love the Blender, works perfectly and arrived early!",4
+REV5034,2025-09-08,Yoga Mat,North,"Absolutely love the Yoga Mat, works perfectly and arrived early!",4
+REV5035,2025-05-24,Yoga Mat,Central,"Terrible experience, the Yoga Mat stopped working after two days.",2
+REV5036,2025-01-14,Office Chair,East,"It's a decent Office Chair for the price, meets expectations.",3
+REV5037,2025-06-27,Wireless Earbuds,Central,"Very disappointed with the Wireless Earbuds, broke within a week.",1
+REV5038,2025-09-22,Office Chair,Central,"Terrible experience, the Office Chair stopped working after two days.",1
+REV5039,2025-04-05,Office Chair,Central,"Not worth the money, the Office Chair feels cheap and flimsy.",1
+REV5040,2025-08-13,Protein Powder,West,"Absolutely love the Protein Powder, works perfectly and arrived early!",4
+REV5041,2026-01-25,Desk Lamp,South,"Super happy with this Desk Lamp, will buy again.",4
+REV5042,2025-04-17,Office Chair,North,"Absolutely love the Office Chair, works perfectly and arrived early!",5
+REV5043,2025-04-20,Wireless Earbuds,North,"Great quality Wireless Earbuds, exceeded my expectations.",4
+REV5044,2025-02-03,Running Shoes,South,"Great quality Running Shoes, exceeded my expectations.",5
+REV5045,2025-02-16,Water Bottle,North,"It's a decent Water Bottle for the price, meets expectations.",3
+REV5046,2025-10-17,Running Shoes,West,"The Running Shoes is fantastic value for money, highly recommend.",4
+REV5047,2025-04-10,Office Chair,East,"Average Office Chair, similar to other brands I've tried.",3
+REV5048,2025-01-25,Backpack,Central,The Backpack arrived damaged and customer service was slow.,2
+REV5049,2025-10-25,Water Bottle,South,"Very disappointed with the Water Bottle, broke within a week.",2
+REV5050,2025-08-26,Smart Watch,South,"Very disappointed with the Smart Watch, broke within a week.",1
+REV5051,2026-04-04,Backpack,South,"The Backpack works as described, no complaints or praise.",3
+REV5052,2025-02-10,Blender,West,"It's a decent Blender for the price, meets expectations.",3
+REV5053,2026-05-25,Water Bottle,North,"Average Water Bottle, similar to other brands I've tried.",3
+REV5054,2026-05-26,Running Shoes,North,"The Running Shoes is okay, does the job but nothing special.",3
+REV5055,2025-03-11,Yoga Mat,East,The Yoga Mat arrived damaged and customer service was slow.,2
+REV5056,2025-09-22,Smart Watch,West,"Super happy with this Smart Watch, will buy again.",5
+REV5057,2026-05-15,Yoga Mat,North,"Would not recommend this Yoga Mat, poor quality control.",2
+REV5058,2025-05-13,Office Chair,West,"Excellent build quality on the Office Chair, five stars.",5
+REV5059,2026-06-03,Blender,West,"Super happy with this Blender, will buy again.",5
+REV5060,2025-09-08,Water Bottle,Central,"Very disappointed with the Water Bottle, broke within a week.",1
+REV5061,2026-02-13,Smart Watch,North,"Great quality Smart Watch, exceeded my expectations.",4
+REV5062,2026-04-23,Desk Lamp,West,"The Desk Lamp works as described, no complaints or praise.",3
+REV5063,2026-02-11,Smart Watch,West,"Absolutely love the Smart Watch, works perfectly and arrived early!",4
+REV5064,2026-05-13,Blender,South,"The Blender is fantastic value for money, highly recommend.",5
+REV5065,2025-06-09,Running Shoes,West,"Excellent build quality on the Running Shoes, five stars.",4
+REV5066,2025-03-05,Blender,East,"It's a decent Blender for the price, meets expectations.",3
+REV5067,2026-03-10,Protein Powder,East,"Absolutely love the Protein Powder, works perfectly and arrived early!",5
+REV5068,2026-02-19,Smart Watch,North,"The Smart Watch is fantastic value for money, highly recommend.",5
+REV5069,2025-07-08,Office Chair,North,"The Office Chair works as described, no complaints or praise.",3
+REV5070,2025-06-18,Blender,South,"Not worth the money, the Blender feels cheap and flimsy.",2
+REV5071,2026-03-24,Desk Lamp,East,"Great quality Desk Lamp, exceeded my expectations.",5
+REV5072,2025-07-23,Backpack,North,"Would not recommend this Backpack, poor quality control.",2
+REV5073,2025-06-01,Blender,West,"Super happy with this Blender, will buy again.",5
+REV5074,2026-04-07,Office Chair,South,"Absolutely love the Office Chair, works perfectly and arrived early!",5
+REV5075,2026-03-07,Wireless Earbuds,Central,"Great quality Wireless Earbuds, exceeded my expectations.",4
+REV5076,2025-01-15,Protein Powder,East,"Great quality Protein Powder, exceeded my expectations.",5
+REV5077,2025-05-08,Running Shoes,West,"Would not recommend this Running Shoes, poor quality control.",2
+REV5078,2026-03-13,Office Chair,Central,"Excellent build quality on the Office Chair, five stars.",5
+REV5079,2025-07-01,Yoga Mat,Central,"The Yoga Mat is fantastic value for money, highly recommend.",4
+REV5080,2025-10-18,Office Chair,Central,"Super happy with this Office Chair, will buy again.",4
+REV5081,2026-02-26,Smart Watch,North,"Absolutely love the Smart Watch, works perfectly and arrived early!",5
+REV5082,2025-10-24,Desk Lamp,West,"The Desk Lamp is okay, does the job but nothing special.",3
+REV5083,2025-07-20,Desk Lamp,West,"The Desk Lamp is okay, does the job but nothing special.",3
+REV5084,2025-01-08,Desk Lamp,East,"Super happy with this Desk Lamp, will buy again.",4
+REV5085,2025-11-11,Running Shoes,West,"Not worth the money, the Running Shoes feels cheap and flimsy.",1
+REV5086,2025-06-07,Office Chair,East,"Absolutely love the Office Chair, works perfectly and arrived early!",5
+REV5087,2025-09-05,Yoga Mat,Central,"Terrible experience, the Yoga Mat stopped working after two days.",1
+REV5088,2026-03-16,Water Bottle,South,"The Water Bottle is okay, does the job but nothing special.",3
+REV5089,2025-06-12,Office Chair,West,"Would not recommend this Office Chair, poor quality control.",1
+REV5090,2025-09-24,Yoga Mat,Central,"It's a decent Yoga Mat for the price, meets expectations.",3
+REV5091,2026-03-24,Protein Powder,North,"Absolutely love the Protein Powder, works perfectly and arrived early!",4
+REV5092,2026-01-27,Water Bottle,North,"The Water Bottle is okay, does the job but nothing special.",3
+REV5093,2025-11-01,Blender,South,"Great quality Blender, exceeded my expectations.",4
+REV5094,2025-03-26,Running Shoes,South,"The Running Shoes works as described, no complaints or praise.",3
+REV5095,2025-05-06,Smart Watch,North,"Excellent build quality on the Smart Watch, five stars.",4
+REV5096,2025-03-21,Running Shoes,West,"Very disappointed with the Running Shoes, broke within a week.",1
+REV5097,2026-02-28,Office Chair,North,"Absolutely love the Office Chair, works perfectly and arrived early!",5
+REV5098,2025-11-18,Protein Powder,West,"It's a decent Protein Powder for the price, meets expectations.",3
+REV5099,2025-02-02,Running Shoes,North,"Great quality Running Shoes, exceeded my expectations.",5
+REV5100,2025-01-06,Desk Lamp,South,"Would not recommend this Desk Lamp, poor quality control.",1
+REV5101,2026-06-15,Protein Powder,Central,"The Protein Powder is okay, does the job but nothing special.",3
+REV5102,2025-01-31,Blender,East,"Great quality Blender, exceeded my expectations.",4
+REV5103,2025-10-02,Smart Watch,East,"Average Smart Watch, similar to other brands I've tried.",3
+REV5104,2025-10-29,Smart Watch,West,"Excellent build quality on the Smart Watch, five stars.",5
+REV5105,2025-09-14,Backpack,South,The Backpack arrived damaged and customer service was slow.,2
+REV5106,2025-11-16,Office Chair,South,"Excellent build quality on the Office Chair, five stars.",4
+REV5107,2025-10-06,Office Chair,East,"Terrible experience, the Office Chair stopped working after two days.",2
+REV5108,2026-01-18,Office Chair,North,"The Office Chair is fantastic value for money, highly recommend.",5
+REV5109,2026-02-24,Wireless Earbuds,East,"Not worth the money, the Wireless Earbuds feels cheap and flimsy.",2
+REV5110,2026-03-16,Wireless Earbuds,South,"The Wireless Earbuds is fantastic value for money, highly recommend.",5
+REV5111,2026-01-16,Smart Watch,South,"The Smart Watch is fantastic value for money, highly recommend.",5
+REV5112,2025-12-03,Wireless Earbuds,South,"Absolutely love the Wireless Earbuds, works perfectly and arrived early!",5
+REV5113,2025-10-18,Protein Powder,Central,"It's a decent Protein Powder for the price, meets expectations.",3
+REV5114,2026-03-08,Smart Watch,West,"The Smart Watch is okay, does the job but nothing special.",3
+REV5115,2026-05-26,Protein Powder,North,"Super happy with this Protein Powder, will buy again.",5
+REV5116,2025-12-01,Smart Watch,Central,"Great quality Smart Watch, exceeded my expectations.",5
+REV5117,2025-01-05,Water Bottle,West,"Absolutely love the Water Bottle, works perfectly and arrived early!",5
+REV5118,2026-06-25,Office Chair,North,"Excellent build quality on the Office Chair, five stars.",5
+REV5119,2025-11-05,Smart Watch,East,"Super happy with this Smart Watch, will buy again.",5
+REV5120,2026-05-21,Office Chair,Central,"The Office Chair is fantastic value for money, highly recommend.",4
+REV5121,2026-05-21,Running Shoes,North,"It's a decent Running Shoes for the price, meets expectations.",3
+REV5122,2025-05-23,Wireless Earbuds,North,"Absolutely love the Wireless Earbuds, works perfectly and arrived early!",5
+REV5123,2026-01-13,Protein Powder,Central,"Great quality Protein Powder, exceeded my expectations.",4
+REV5124,2025-04-24,Running Shoes,North,"Very disappointed with the Running Shoes, broke within a week.",1
+REV5125,2026-01-24,Running Shoes,East,"Excellent build quality on the Running Shoes, five stars.",4
+REV5126,2025-11-23,Water Bottle,South,"Great quality Water Bottle, exceeded my expectations.",5
+REV5127,2026-05-05,Smart Watch,West,"Average Smart Watch, similar to other brands I've tried.",3
+REV5128,2025-10-31,Desk Lamp,North,"The Desk Lamp is fantastic value for money, highly recommend.",5
+REV5129,2026-05-22,Protein Powder,North,"The Protein Powder is okay, does the job but nothing special.",3
+REV5130,2025-07-12,Protein Powder,West,"Super happy with this Protein Powder, will buy again.",4
+REV5131,2026-06-11,Protein Powder,East,"Would not recommend this Protein Powder, poor quality control.",2
+REV5132,2025-05-14,Yoga Mat,South,"Very disappointed with the Yoga Mat, broke within a week.",2
+REV5133,2025-07-27,Desk Lamp,West,"Would not recommend this Desk Lamp, poor quality control.",1
+REV5134,2025-04-15,Running Shoes,South,"The Running Shoes is fantastic value for money, highly recommend.",5
+REV5135,2025-07-11,Smart Watch,East,"Super happy with this Smart Watch, will buy again.",4
+REV5136,2025-05-02,Backpack,Central,"The Backpack is fantastic value for money, highly recommend.",4
+REV5137,2026-05-30,Office Chair,West,"Super happy with this Office Chair, will buy again.",5
+REV5138,2025-02-20,Desk Lamp,West,"Absolutely love the Desk Lamp, works perfectly and arrived early!",5
+REV5139,2025-10-10,Running Shoes,Central,"Great quality Running Shoes, exceeded my expectations.",5
+REV5140,2025-04-24,Smart Watch,South,"Average Smart Watch, similar to other brands I've tried.",3
+REV5141,2025-03-09,Wireless Earbuds,Central,"Average Wireless Earbuds, similar to other brands I've tried.",3
+REV5142,2026-02-06,Protein Powder,West,"Terrible experience, the Protein Powder stopped working after two days.",1
+REV5143,2025-07-28,Running Shoes,East,"Great quality Running Shoes, exceeded my expectations.",5
+REV5144,2026-05-04,Wireless Earbuds,East,"Excellent build quality on the Wireless Earbuds, five stars.",4
+REV5145,2025-07-11,Blender,East,"Average Blender, similar to other brands I've tried.",3
+REV5146,2025-12-09,Wireless Earbuds,North,"It's a decent Wireless Earbuds for the price, meets expectations.",3
+REV5147,2025-12-27,Smart Watch,West,"Absolutely love the Smart Watch, works perfectly and arrived early!",4
+REV5148,2025-01-18,Protein Powder,Central,"Absolutely love the Protein Powder, works perfectly and arrived early!",5
+REV5149,2025-04-07,Backpack,North,"Average Backpack, similar to other brands I've tried.",3
+REV5150,2025-09-21,Desk Lamp,West,"The Desk Lamp is fantastic value for money, highly recommend.",5
+REV5151,2025-11-05,Desk Lamp,East,"The Desk Lamp is fantastic value for money, highly recommend.",5
+REV5152,2025-06-01,Running Shoes,West,"The Running Shoes is okay, does the job but nothing special.",3
+REV5153,2026-03-18,Blender,East,"Great quality Blender, exceeded my expectations.",4
+REV5154,2025-04-21,Protein Powder,East,"Terrible experience, the Protein Powder stopped working after two days.",1
+REV5155,2025-12-06,Running Shoes,West,"Not worth the money, the Running Shoes feels cheap and flimsy.",2
+REV5156,2026-06-17,Running Shoes,East,"Excellent build quality on the Running Shoes, five stars.",4
+REV5157,2025-10-23,Desk Lamp,North,"The Desk Lamp works as described, no complaints or praise.",3
+REV5158,2026-06-20,Yoga Mat,East,"Great quality Yoga Mat, exceeded my expectations.",4
+REV5159,2025-01-16,Desk Lamp,West,"The Desk Lamp is fantastic value for money, highly recommend.",4
+REV5160,2025-02-24,Running Shoes,West,"Very disappointed with the Running Shoes, broke within a week.",1
+REV5161,2025-02-21,Office Chair,East,"Absolutely love the Office Chair, works perfectly and arrived early!",4
+REV5162,2025-06-08,Running Shoes,North,"Would not recommend this Running Shoes, poor quality control.",1
+REV5163,2025-10-25,Protein Powder,South,"Absolutely love the Protein Powder, works perfectly and arrived early!",4
+REV5164,2026-03-09,Blender,West,"Super happy with this Blender, will buy again.",4
+REV5165,2026-03-23,Running Shoes,East,"Average Running Shoes, similar to other brands I've tried.",3
+REV5166,2025-07-24,Running Shoes,East,"Excellent build quality on the Running Shoes, five stars.",5
+REV5167,2025-07-07,Running Shoes,West,"It's a decent Running Shoes for the price, meets expectations.",3
+REV5168,2026-05-31,Yoga Mat,East,"The Yoga Mat works as described, no complaints or praise.",3
+REV5169,2026-04-18,Office Chair,North,"Super happy with this Office Chair, will buy again.",4
+REV5170,2025-11-06,Smart Watch,South,"Would not recommend this Smart Watch, poor quality control.",1
+REV5171,2025-02-24,Water Bottle,West,"The Water Bottle works as described, no complaints or praise.",3
+REV5172,2026-04-17,Wireless Earbuds,North,"Excellent build quality on the Wireless Earbuds, five stars.",4
+REV5173,2025-12-08,Running Shoes,Central,"Very disappointed with the Running Shoes, broke within a week.",2
+REV5174,2025-03-04,Water Bottle,North,"The Water Bottle is fantastic value for money, highly recommend.",4
+REV5175,2025-05-20,Backpack,South,"Super happy with this Backpack, will buy again.",4
+REV5176,2026-05-12,Running Shoes,Central,"The Running Shoes is okay, does the job but nothing special.",3
+REV5177,2025-05-04,Smart Watch,Central,"Excellent build quality on the Smart Watch, five stars.",4
+REV5178,2026-06-02,Protein Powder,West,"Absolutely love the Protein Powder, works perfectly and arrived early!",5
+REV5179,2025-07-08,Smart Watch,South,"Super happy with this Smart Watch, will buy again.",5
+REV5180,2025-01-23,Water Bottle,South,"Great quality Water Bottle, exceeded my expectations.",4
+REV5181,2026-05-03,Yoga Mat,West,"Average Yoga Mat, similar to other brands I've tried.",3
+REV5182,2026-01-12,Smart Watch,East,"Terrible experience, the Smart Watch stopped working after two days.",2
+REV5183,2025-06-01,Smart Watch,North,"Super happy with this Smart Watch, will buy again.",5
+REV5184,2025-11-07,Smart Watch,North,"The Smart Watch is okay, does the job but nothing special.",3
+REV5185,2026-04-15,Blender,East,"Terrible experience, the Blender stopped working after two days.",1
+REV5186,2025-12-24,Blender,Central,"Average Blender, similar to other brands I've tried.",3
+REV5187,2025-12-14,Yoga Mat,West,"The Yoga Mat works as described, no complaints or praise.",3
+REV5188,2026-05-11,Running Shoes,West,"Very disappointed with the Running Shoes, broke within a week.",1
+REV5189,2025-05-13,Water Bottle,East,"The Water Bottle works as described, no complaints or praise.",3
+REV5190,2025-08-26,Smart Watch,North,"Great quality Smart Watch, exceeded my expectations.",4
+REV5191,2025-08-31,Desk Lamp,North,"Great quality Desk Lamp, exceeded my expectations.",4
+REV5192,2025-09-14,Office Chair,North,"Very disappointed with the Office Chair, broke within a week.",1
+REV5193,2025-01-31,Desk Lamp,South,"Would not recommend this Desk Lamp, poor quality control.",1
+REV5194,2025-07-24,Desk Lamp,South,"Excellent build quality on the Desk Lamp, five stars.",5
+REV5195,2025-07-26,Desk Lamp,South,"Average Desk Lamp, similar to other brands I've tried.",3
+REV5196,2025-07-28,Smart Watch,North,"The Smart Watch is okay, does the job but nothing special.",3
+REV5197,2025-03-15,Blender,East,"Would not recommend this Blender, poor quality control.",2
+REV5198,2026-05-01,Protein Powder,Central,"Would not recommend this Protein Powder, poor quality control.",2
+REV5199,2025-03-10,Water Bottle,West,The Water Bottle arrived damaged and customer service was slow.,2
+REV5200,2026-06-14,Smart Watch,East,"Average Smart Watch, similar to other brands I've tried.",3
+REV5201,2025-12-05,Desk Lamp,North,"Excellent build quality on the Desk Lamp, five stars.",4
+REV5202,2025-03-11,Running Shoes,South,"The Running Shoes is fantastic value for money, highly recommend.",5
+REV5203,2026-02-13,Backpack,Central,"The Backpack works as described, no complaints or praise.",3
+REV5204,2025-01-31,Water Bottle,North,"The Water Bottle is fantastic value for money, highly recommend.",5
+REV5205,2025-05-23,Running Shoes,South,"Absolutely love the Running Shoes, works perfectly and arrived early!",5
+REV5206,2025-02-06,Protein Powder,East,"Excellent build quality on the Protein Powder, five stars.",4
+REV5207,2026-05-06,Water Bottle,South,"The Water Bottle is okay, does the job but nothing special.",3
+REV5208,2025-08-19,Smart Watch,East,"Excellent build quality on the Smart Watch, five stars.",5
+REV5209,2025-01-22,Running Shoes,North,The Running Shoes arrived damaged and customer service was slow.,1
+REV5210,2025-01-19,Backpack,Central,"It's a decent Backpack for the price, meets expectations.",3
+REV5211,2026-03-17,Office Chair,West,The Office Chair arrived damaged and customer service was slow.,1
+REV5212,2026-01-12,Desk Lamp,East,"Excellent build quality on the Desk Lamp, five stars.",4
+REV5213,2025-08-26,Office Chair,North,The Office Chair arrived damaged and customer service was slow.,1
+REV5214,2025-01-16,Office Chair,South,"The Office Chair is okay, does the job but nothing special.",3
+REV5215,2025-10-17,Wireless Earbuds,North,"Great quality Wireless Earbuds, exceeded my expectations.",5
+REV5216,2025-10-27,Water Bottle,South,"Average Water Bottle, similar to other brands I've tried.",3
+REV5217,2025-09-14,Smart Watch,Central,"The Smart Watch is okay, does the job but nothing special.",3
+REV5218,2026-03-31,Blender,East,The Blender arrived damaged and customer service was slow.,2
+REV5219,2025-11-23,Protein Powder,Central,"The Protein Powder works as described, no complaints or praise.",3
+REV5220,2026-05-13,Blender,East,"Would not recommend this Blender, poor quality control.",1
+REV5221,2025-08-25,Yoga Mat,East,"Would not recommend this Yoga Mat, poor quality control.",1
+REV5222,2025-02-06,Blender,South,"Average Blender, similar to other brands I've tried.",3
+REV5223,2025-10-04,Smart Watch,East,"Absolutely love the Smart Watch, works perfectly and arrived early!",5
+REV5224,2026-01-29,Smart Watch,West,"Excellent build quality on the Smart Watch, five stars.",4
+REV5225,2025-07-30,Office Chair,West,"Great quality Office Chair, exceeded my expectations.",4
+REV5226,2025-02-02,Backpack,Central,"The Backpack is fantastic value for money, highly recommend.",5
+REV5227,2025-09-26,Water Bottle,Central,"Not worth the money, the Water Bottle feels cheap and flimsy.",1
+REV5228,2026-03-14,Blender,North,"It's a decent Blender for the price, meets expectations.",3
+REV5229,2026-04-20,Running Shoes,West,"Would not recommend this Running Shoes, poor quality control.",1
+REV5230,2025-05-16,Office Chair,North,"Great quality Office Chair, exceeded my expectations.",5
+REV5231,2025-10-30,Smart Watch,East,"Would not recommend this Smart Watch, poor quality control.",1
+REV5232,2025-09-14,Water Bottle,Central,"The Water Bottle is fantastic value for money, highly recommend.",4
+REV5233,2025-09-28,Running Shoes,South,"The Running Shoes works as described, no complaints or praise.",3
+REV5234,2025-02-07,Wireless Earbuds,East,"Super happy with this Wireless Earbuds, will buy again.",5
+REV5235,2025-10-11,Office Chair,Central,"Absolutely love the Office Chair, works perfectly and arrived early!",5
+REV5236,2025-09-23,Desk Lamp,West,"The Desk Lamp is fantastic value for money, highly recommend.",4
+REV5237,2025-02-20,Yoga Mat,South,"Excellent build quality on the Yoga Mat, five stars.",4
+REV5238,2025-11-21,Yoga Mat,North,"It's a decent Yoga Mat for the price, meets expectations.",3
+REV5239,2025-12-28,Running Shoes,Central,"Very disappointed with the Running Shoes, broke within a week.",1
+REV5240,2026-03-31,Blender,North,"Excellent build quality on the Blender, five stars.",4
+REV5241,2026-03-02,Protein Powder,North,"The Protein Powder is fantastic value for money, highly recommend.",5
+REV5242,2026-01-04,Yoga Mat,East,"Excellent build quality on the Yoga Mat, five stars.",5
+REV5243,2025-02-01,Desk Lamp,South,"Not worth the money, the Desk Lamp feels cheap and flimsy.",1
+REV5244,2025-01-27,Running Shoes,North,"Would not recommend this Running Shoes, poor quality control.",2
+REV5245,2025-08-09,Backpack,West,"The Backpack works as described, no complaints or praise.",3
+REV5246,2025-03-21,Office Chair,South,"Very disappointed with the Office Chair, broke within a week.",1
+REV5247,2026-04-29,Backpack,Central,"Would not recommend this Backpack, poor quality control.",2
+REV5248,2025-10-28,Running Shoes,South,"Excellent build quality on the Running Shoes, five stars.",5
+REV5249,2025-04-29,Blender,South,"The Blender is fantastic value for money, highly recommend.",5
+REV5250,2026-06-02,Blender,North,"Excellent build quality on the Blender, five stars.",5
+REV5251,2025-08-24,Water Bottle,Central,"Super happy with this Water Bottle, will buy again.",4
+REV5252,2025-09-24,Office Chair,East,"Average Office Chair, similar to other brands I've tried.",3
+REV5253,2026-06-02,Smart Watch,South,"Super happy with this Smart Watch, will buy again.",5
+REV5254,2025-06-20,Yoga Mat,North,"Very disappointed with the Yoga Mat, broke within a week.",2
+REV5255,2025-04-14,Backpack,South,"It's a decent Backpack for the price, meets expectations.",3
+REV5256,2025-05-16,Wireless Earbuds,Central,"The Wireless Earbuds is okay, does the job but nothing special.",3
+REV5257,2025-09-05,Blender,East,"Excellent build quality on the Blender, five stars.",4
+REV5258,2025-02-16,Blender,North,"The Blender is okay, does the job but nothing special.",3
+REV5259,2025-10-24,Office Chair,West,"It's a decent Office Chair for the price, meets expectations.",3
+REV5260,2025-03-27,Water Bottle,South,"Would not recommend this Water Bottle, poor quality control.",2
+REV5261,2025-06-30,Desk Lamp,Central,"Super happy with this Desk Lamp, will buy again.",5
+REV5262,2025-02-19,Protein Powder,Central,"The Protein Powder is fantastic value for money, highly recommend.",5
+REV5263,2025-05-27,Blender,North,"Great quality Blender, exceeded my expectations.",4
+REV5264,2025-11-18,Backpack,North,"Excellent build quality on the Backpack, five stars.",5
+REV5265,2026-05-14,Yoga Mat,West,"The Yoga Mat is fantastic value for money, highly recommend.",4
+REV5266,2025-04-19,Running Shoes,South,"Not worth the money, the Running Shoes feels cheap and flimsy.",1
+REV5267,2025-06-22,Smart Watch,North,"Excellent build quality on the Smart Watch, five stars.",4
+REV5268,2026-01-14,Wireless Earbuds,South,"Absolutely love the Wireless Earbuds, works perfectly and arrived early!",5
+REV5269,2025-10-30,Desk Lamp,North,"It's a decent Desk Lamp for the price, meets expectations.",3
+REV5270,2025-05-21,Office Chair,East,"Absolutely love the Office Chair, works perfectly and arrived early!",4
+REV5271,2025-03-18,Smart Watch,East,"Average Smart Watch, similar to other brands I've tried.",3
+REV5272,2025-03-17,Running Shoes,East,"Excellent build quality on the Running Shoes, five stars.",4
+REV5273,2025-11-22,Smart Watch,South,"Would not recommend this Smart Watch, poor quality control.",1
+REV5274,2025-08-14,Protein Powder,South,"Super happy with this Protein Powder, will buy again.",5
+REV5275,2026-05-24,Yoga Mat,East,"Great quality Yoga Mat, exceeded my expectations.",4
+REV5276,2025-01-04,Smart Watch,West,The Smart Watch arrived damaged and customer service was slow.,2
+REV5277,2025-02-09,Backpack,West,"Average Backpack, similar to other brands I've tried.",3
+REV5278,2026-05-11,Water Bottle,Central,"The Water Bottle is fantastic value for money, highly recommend.",4
+REV5279,2026-05-17,Protein Powder,West,"Terrible experience, the Protein Powder stopped working after two days.",2
+REV5280,2025-10-22,Running Shoes,West,"Absolutely love the Running Shoes, works perfectly and arrived early!",5
+REV5281,2025-06-30,Protein Powder,West,"The Protein Powder is okay, does the job but nothing special.",3
+REV5282,2026-05-11,Blender,West,"Average Blender, similar to other brands I've tried.",3
+REV5283,2025-08-09,Wireless Earbuds,West,"Excellent build quality on the Wireless Earbuds, five stars.",4
+REV5284,2026-02-05,Running Shoes,West,"It's a decent Running Shoes for the price, meets expectations.",3
+REV5285,2026-05-13,Running Shoes,South,"Not worth the money, the Running Shoes feels cheap and flimsy.",1
+REV5286,2025-06-20,Running Shoes,Central,"Great quality Running Shoes, exceeded my expectations.",4
+REV5287,2025-01-21,Water Bottle,North,"Average Water Bottle, similar to other brands I've tried.",3
+REV5288,2025-03-06,Blender,North,"Would not recommend this Blender, poor quality control.",2
+REV5289,2026-02-10,Backpack,South,"Great quality Backpack, exceeded my expectations.",5
+REV5290,2025-09-12,Blender,North,"Great quality Blender, exceeded my expectations.",4
+REV5291,2026-05-12,Backpack,North,"Super happy with this Backpack, will buy again.",4
+REV5292,2025-02-04,Running Shoes,East,"Great quality Running Shoes, exceeded my expectations.",4
+REV5293,2025-03-28,Office Chair,North,"The Office Chair is fantastic value for money, highly recommend.",4
+REV5294,2025-06-05,Wireless Earbuds,North,"Excellent build quality on the Wireless Earbuds, five stars.",5
+REV5295,2026-03-12,Water Bottle,Central,"Not worth the money, the Water Bottle feels cheap and flimsy.",2
+REV5296,2025-09-28,Running Shoes,Central,"Absolutely love the Running Shoes, works perfectly and arrived early!",5
+REV5297,2026-02-21,Running Shoes,Central,"Great quality Running Shoes, exceeded my expectations.",5
+REV5298,2026-06-03,Running Shoes,South,"Would not recommend this Running Shoes, poor quality control.",1
+REV5299,2025-04-21,Desk Lamp,West,"The Desk Lamp works as described, no complaints or praise.",3
+REV5300,2026-01-14,Office Chair,West,"Terrible experience, the Office Chair stopped working after two days.",2
+REV5301,2025-04-08,Blender,Central,"Absolutely love the Blender, works perfectly and arrived early!",4
+REV5302,2025-05-25,Desk Lamp,West,"The Desk Lamp is okay, does the job but nothing special.",3
+REV5303,2026-02-26,Wireless Earbuds,East,"Not worth the money, the Wireless Earbuds feels cheap and flimsy.",1
+REV5304,2026-02-21,Wireless Earbuds,North,"Excellent build quality on the Wireless Earbuds, five stars.",5
+REV5305,2026-05-27,Backpack,East,"Would not recommend this Backpack, poor quality control.",2
+REV5306,2025-04-18,Desk Lamp,West,"The Desk Lamp is okay, does the job but nothing special.",3
+REV5307,2026-06-17,Yoga Mat,North,The Yoga Mat arrived damaged and customer service was slow.,1
+REV5308,2025-02-09,Desk Lamp,West,"Very disappointed with the Desk Lamp, broke within a week.",1
+REV5309,2026-03-05,Backpack,West,"Excellent build quality on the Backpack, five stars.",4
+REV5310,2025-10-05,Smart Watch,Central,"The Smart Watch is fantastic value for money, highly recommend.",5
+REV5311,2025-10-25,Water Bottle,Central,"Average Water Bottle, similar to other brands I've tried.",3
+REV5312,2026-04-19,Backpack,South,"It's a decent Backpack for the price, meets expectations.",3
+REV5313,2025-01-11,Yoga Mat,East,"It's a decent Yoga Mat for the price, meets expectations.",3
+REV5314,2025-11-16,Yoga Mat,South,"Absolutely love the Yoga Mat, works perfectly and arrived early!",4
+REV5315,2025-03-04,Backpack,Central,"Absolutely love the Backpack, works perfectly and arrived early!",5
+REV5316,2025-08-20,Smart Watch,East,"Excellent build quality on the Smart Watch, five stars.",4
+REV5317,2025-11-10,Running Shoes,East,"Super happy with this Running Shoes, will buy again.",5
+REV5318,2025-03-21,Backpack,Central,"Average Backpack, similar to other brands I've tried.",3
+REV5319,2025-04-15,Protein Powder,South,"The Protein Powder is fantastic value for money, highly recommend.",5
+REV5320,2025-10-11,Water Bottle,Central,"Would not recommend this Water Bottle, poor quality control.",1
+REV5321,2025-08-10,Yoga Mat,North,"Great quality Yoga Mat, exceeded my expectations.",4
+REV5322,2025-11-28,Yoga Mat,North,"Absolutely love the Yoga Mat, works perfectly and arrived early!",4
+REV5323,2026-04-29,Backpack,East,"Terrible experience, the Backpack stopped working after two days.",1
+REV5324,2026-01-30,Protein Powder,West,"It's a decent Protein Powder for the price, meets expectations.",3
+REV5325,2025-08-08,Backpack,South,"Absolutely love the Backpack, works perfectly and arrived early!",5
+REV5326,2025-09-14,Office Chair,North,"It's a decent Office Chair for the price, meets expectations.",3
+REV5327,2026-04-23,Yoga Mat,East,"The Yoga Mat is fantastic value for money, highly recommend.",5
+REV5328,2026-01-27,Water Bottle,East,"Average Water Bottle, similar to other brands I've tried.",3
+REV5329,2025-07-19,Protein Powder,North,"Excellent build quality on the Protein Powder, five stars.",5
+REV5330,2026-05-30,Smart Watch,North,"Not worth the money, the Smart Watch feels cheap and flimsy.",1
+REV5331,2025-02-14,Running Shoes,East,"It's a decent Running Shoes for the price, meets expectations.",3
+REV5332,2026-04-11,Water Bottle,West,"Terrible experience, the Water Bottle stopped working after two days.",2
+REV5333,2026-01-14,Backpack,North,"Very disappointed with the Backpack, broke within a week.",1
+REV5334,2025-02-27,Yoga Mat,West,"Absolutely love the Yoga Mat, works perfectly and arrived early!",4
+REV5335,2025-07-18,Smart Watch,Central,"Not worth the money, the Smart Watch feels cheap and flimsy.",2
+REV5336,2026-01-11,Blender,Central,The Blender arrived damaged and customer service was slow.,2
+REV5337,2025-03-08,Office Chair,South,"Very disappointed with the Office Chair, broke within a week.",2
+REV5338,2025-10-10,Smart Watch,Central,"Absolutely love the Smart Watch, works perfectly and arrived early!",4
+REV5339,2025-11-15,Yoga Mat,East,"The Yoga Mat is okay, does the job but nothing special.",3
+REV5340,2026-04-20,Blender,North,"Absolutely love the Blender, works perfectly and arrived early!",4
+REV5341,2025-11-22,Yoga Mat,Central,"Average Yoga Mat, similar to other brands I've tried.",3
+REV5342,2026-04-17,Wireless Earbuds,North,"The Wireless Earbuds is fantastic value for money, highly recommend.",4
+REV5343,2025-11-14,Protein Powder,North,"Average Protein Powder, similar to other brands I've tried.",3
+REV5344,2025-11-20,Yoga Mat,West,"Excellent build quality on the Yoga Mat, five stars.",4
+REV5345,2025-10-30,Running Shoes,East,The Running Shoes arrived damaged and customer service was slow.,2
+REV5346,2026-01-08,Smart Watch,East,"Excellent build quality on the Smart Watch, five stars.",5
+REV5347,2026-01-30,Wireless Earbuds,South,"Would not recommend this Wireless Earbuds, poor quality control.",2
+REV5348,2025-08-01,Blender,East,"The Blender works as described, no complaints or praise.",3
+REV5349,2025-08-12,Backpack,West,"Not worth the money, the Backpack feels cheap and flimsy.",1
+REV5350,2026-05-02,Smart Watch,South,"Average Smart Watch, similar to other brands I've tried.",3
+REV5351,2025-11-27,Blender,North,"The Blender is okay, does the job but nothing special.",3
+REV5352,2025-12-11,Yoga Mat,North,"The Yoga Mat is fantastic value for money, highly recommend.",4
+REV5353,2025-07-10,Running Shoes,North,"Excellent build quality on the Running Shoes, five stars.",5
+REV5354,2026-02-13,Water Bottle,West,"It's a decent Water Bottle for the price, meets expectations.",3
+REV5355,2026-02-15,Blender,East,"It's a decent Blender for the price, meets expectations.",3
+REV5356,2025-10-03,Backpack,Central,"Super happy with this Backpack, will buy again.",5
+REV5357,2026-06-21,Yoga Mat,South,"The Yoga Mat works as described, no complaints or praise.",3
+REV5358,2025-04-03,Blender,East,"Very disappointed with the Blender, broke within a week.",2
+REV5359,2025-01-01,Desk Lamp,South,"Super happy with this Desk Lamp, will buy again.",4
+REV5360,2025-08-30,Running Shoes,South,"Great quality Running Shoes, exceeded my expectations.",5
+REV5361,2026-01-19,Protein Powder,North,"Excellent build quality on the Protein Powder, five stars.",5
+REV5362,2026-02-08,Blender,South,"Excellent build quality on the Blender, five stars.",5
+REV5363,2026-02-01,Desk Lamp,South,"The Desk Lamp is okay, does the job but nothing special.",3
+REV5364,2026-03-11,Office Chair,Central,"Not worth the money, the Office Chair feels cheap and flimsy.",1
+REV5365,2025-01-28,Blender,South,"Excellent build quality on the Blender, five stars.",4
+REV5366,2025-01-02,Blender,Central,"Excellent build quality on the Blender, five stars.",5
+REV5367,2025-02-15,Protein Powder,South,"Great quality Protein Powder, exceeded my expectations.",5
+REV5368,2026-03-12,Smart Watch,South,"Great quality Smart Watch, exceeded my expectations.",5
+REV5369,2025-02-05,Office Chair,East,"It's a decent Office Chair for the price, meets expectations.",3
+REV5370,2025-04-19,Yoga Mat,West,"Excellent build quality on the Yoga Mat, five stars.",4
+REV5371,2025-01-13,Smart Watch,South,"It's a decent Smart Watch for the price, meets expectations.",3
+REV5372,2025-01-12,Water Bottle,West,"It's a decent Water Bottle for the price, meets expectations.",3
+REV5373,2025-04-29,Wireless Earbuds,Central,"The Wireless Earbuds is fantastic value for money, highly recommend.",5
+REV5374,2025-04-25,Desk Lamp,South,"The Desk Lamp works as described, no complaints or praise.",3
+REV5375,2025-09-22,Smart Watch,South,"The Smart Watch is fantastic value for money, highly recommend.",5
+REV5376,2025-05-05,Wireless Earbuds,West,"Absolutely love the Wireless Earbuds, works perfectly and arrived early!",5
+REV5377,2025-09-16,Wireless Earbuds,West,"Not worth the money, the Wireless Earbuds feels cheap and flimsy.",2
+REV5378,2025-10-28,Wireless Earbuds,East,"Average Wireless Earbuds, similar to other brands I've tried.",3
+REV5379,2025-04-25,Desk Lamp,East,"Absolutely love the Desk Lamp, works perfectly and arrived early!",4
+REV5380,2025-04-07,Protein Powder,South,"Excellent build quality on the Protein Powder, five stars.",4
+REV5381,2026-04-15,Office Chair,Central,"Not worth the money, the Office Chair feels cheap and flimsy.",2
+REV5382,2025-02-09,Wireless Earbuds,South,"The Wireless Earbuds is fantastic value for money, highly recommend.",4
+REV5383,2025-12-12,Backpack,East,"Very disappointed with the Backpack, broke within a week.",2
+REV5384,2025-03-23,Wireless Earbuds,West,"The Wireless Earbuds is fantastic value for money, highly recommend.",4
+REV5385,2026-06-11,Water Bottle,Central,"The Water Bottle is fantastic value for money, highly recommend.",4
+REV5386,2026-03-24,Blender,East,"Average Blender, similar to other brands I've tried.",3
+REV5387,2025-07-05,Backpack,East,"It's a decent Backpack for the price, meets expectations.",3
+REV5388,2025-05-13,Office Chair,East,"Super happy with this Office Chair, will buy again.",5
+REV5389,2025-04-10,Water Bottle,South,"Not worth the money, the Water Bottle feels cheap and flimsy.",1
+REV5390,2025-10-22,Blender,Central,"Excellent build quality on the Blender, five stars.",5
+REV5391,2026-05-03,Water Bottle,Central,"Super happy with this Water Bottle, will buy again.",4
+REV5392,2025-06-05,Blender,West,"Super happy with this Blender, will buy again.",5
+REV5393,2025-09-19,Backpack,West,"It's a decent Backpack for the price, meets expectations.",3
+REV5394,2025-03-27,Desk Lamp,South,"The Desk Lamp works as described, no complaints or praise.",3
+REV5395,2026-04-24,Running Shoes,North,"Terrible experience, the Running Shoes stopped working after two days.",1
+REV5396,2026-03-02,Water Bottle,North,"Super happy with this Water Bottle, will buy again.",5
+REV5397,2025-05-15,Protein Powder,West,"Excellent build quality on the Protein Powder, five stars.",4
+REV5398,2025-10-24,Office Chair,South,"Absolutely love the Office Chair, works perfectly and arrived early!",4
+REV5399,2026-03-05,Backpack,Central,"Great quality Backpack, exceeded my expectations.",5
+REV5400,2026-05-30,Blender,Central,"The Blender works as described, no complaints or praise.",3
+REV5401,2025-10-21,Office Chair,West,"Super happy with this Office Chair, will buy again.",4
+REV5402,2025-12-09,Office Chair,West,"Excellent build quality on the Office Chair, five stars.",4
+REV5403,2026-03-05,Office Chair,West,"It's a decent Office Chair for the price, meets expectations.",3
+REV5404,2026-05-31,Water Bottle,North,"Excellent build quality on the Water Bottle, five stars.",5
+REV5405,2026-04-29,Blender,North,"Average Blender, similar to other brands I've tried.",3
+REV5406,2026-06-08,Water Bottle,South,"Terrible experience, the Water Bottle stopped working after two days.",2
+REV5407,2025-06-29,Blender,West,"Average Blender, similar to other brands I've tried.",3
+REV5408,2025-07-31,Yoga Mat,Central,"Absolutely love the Yoga Mat, works perfectly and arrived early!",5
+REV5409,2025-09-05,Protein Powder,South,"It's a decent Protein Powder for the price, meets expectations.",3
+REV5410,2025-09-08,Water Bottle,West,The Water Bottle arrived damaged and customer service was slow.,1
+REV5411,2026-06-17,Wireless Earbuds,West,"It's a decent Wireless Earbuds for the price, meets expectations.",3
+REV5412,2025-05-04,Office Chair,Central,"Would not recommend this Office Chair, poor quality control.",2
+REV5413,2025-10-27,Desk Lamp,West,"Very disappointed with the Desk Lamp, broke within a week.",2
+REV5414,2026-03-15,Office Chair,North,"It's a decent Office Chair for the price, meets expectations.",3
+REV5415,2025-04-25,Running Shoes,South,"Would not recommend this Running Shoes, poor quality control.",2
+REV5416,2026-05-10,Blender,South,"Great quality Blender, exceeded my expectations.",5
+REV5417,2026-04-15,Blender,West,"The Blender is okay, does the job but nothing special.",3
+REV5418,2025-12-05,Blender,West,"Super happy with this Blender, will buy again.",5
+REV5419,2025-06-01,Water Bottle,Central,"Great quality Water Bottle, exceeded my expectations.",5
+REV5420,2026-01-07,Protein Powder,East,"Would not recommend this Protein Powder, poor quality control.",1
+REV5421,2026-03-27,Water Bottle,East,"It's a decent Water Bottle for the price, meets expectations.",3
+REV5422,2025-09-21,Yoga Mat,South,"It's a decent Yoga Mat for the price, meets expectations.",3
+REV5423,2025-01-13,Water Bottle,East,"Excellent build quality on the Water Bottle, five stars.",5
+REV5424,2025-12-19,Desk Lamp,South,"Average Desk Lamp, similar to other brands I've tried.",3
+REV5425,2025-06-23,Office Chair,Central,"Terrible experience, the Office Chair stopped working after two days.",1
+REV5426,2025-03-08,Desk Lamp,East,"Very disappointed with the Desk Lamp, broke within a week.",2
+REV5427,2025-05-03,Protein Powder,South,"The Protein Powder is fantastic value for money, highly recommend.",5
+REV5428,2026-06-21,Desk Lamp,South,"The Desk Lamp is okay, does the job but nothing special.",3
+REV5429,2025-12-04,Wireless Earbuds,Central,"Absolutely love the Wireless Earbuds, works perfectly and arrived early!",4
+REV5430,2025-03-23,Backpack,North,"Would not recommend this Backpack, poor quality control.",1
+REV5431,2025-09-08,Protein Powder,South,"Great quality Protein Powder, exceeded my expectations.",5
+REV5432,2025-10-12,Wireless Earbuds,North,"Not worth the money, the Wireless Earbuds feels cheap and flimsy.",1
+REV5433,2025-08-01,Yoga Mat,South,"The Yoga Mat is okay, does the job but nothing special.",3
+REV5434,2025-11-23,Desk Lamp,North,"Absolutely love the Desk Lamp, works perfectly and arrived early!",4
+REV5435,2025-07-22,Smart Watch,North,"Super happy with this Smart Watch, will buy again.",4
+REV5436,2025-04-25,Running Shoes,West,"It's a decent Running Shoes for the price, meets expectations.",3
+REV5437,2025-10-05,Wireless Earbuds,West,"Super happy with this Wireless Earbuds, will buy again.",4
+REV5438,2025-11-03,Backpack,East,"The Backpack is fantastic value for money, highly recommend.",4
+REV5439,2026-03-27,Running Shoes,North,"The Running Shoes works as described, no complaints or praise.",3
+REV5440,2026-04-27,Wireless Earbuds,West,"Excellent build quality on the Wireless Earbuds, five stars.",4
+REV5441,2025-04-07,Smart Watch,West,"Not worth the money, the Smart Watch feels cheap and flimsy.",1
+REV5442,2025-08-07,Protein Powder,East,The Protein Powder arrived damaged and customer service was slow.,2
+REV5443,2025-08-04,Backpack,Central,"The Backpack is fantastic value for money, highly recommend.",4
+REV5444,2025-06-25,Yoga Mat,South,"Super happy with this Yoga Mat, will buy again.",4
+REV5445,2026-03-03,Backpack,East,"Would not recommend this Backpack, poor quality control.",2
+REV5446,2026-01-15,Desk Lamp,South,"Not worth the money, the Desk Lamp feels cheap and flimsy.",2
+REV5447,2026-04-06,Blender,East,"Not worth the money, the Blender feels cheap and flimsy.",2
+REV5448,2025-02-26,Office Chair,West,"Super happy with this Office Chair, will buy again.",5
+REV5449,2025-07-27,Desk Lamp,South,"Very disappointed with the Desk Lamp, broke within a week.",2
+REV5450,2026-01-27,Blender,East,"Super happy with this Blender, will buy again.",4
+REV5451,2025-04-20,Water Bottle,North,"The Water Bottle works as described, no complaints or praise.",3
+REV5452,2025-02-17,Blender,West,"It's a decent Blender for the price, meets expectations.",3
+REV5453,2026-01-20,Running Shoes,North,"Would not recommend this Running Shoes, poor quality control.",1
+REV5454,2026-03-25,Blender,East,"The Blender is fantastic value for money, highly recommend.",4
+REV5455,2025-11-29,Yoga Mat,West,"Very disappointed with the Yoga Mat, broke within a week.",1
+REV5456,2025-04-01,Water Bottle,West,"Great quality Water Bottle, exceeded my expectations.",4
+REV5457,2026-06-28,Water Bottle,East,"The Water Bottle works as described, no complaints or praise.",3
+REV5458,2026-01-05,Smart Watch,West,"Not worth the money, the Smart Watch feels cheap and flimsy.",1
+REV5459,2026-01-06,Blender,East,"Super happy with this Blender, will buy again.",4
+REV5460,2025-05-24,Running Shoes,North,"The Running Shoes is okay, does the job but nothing special.",3
+REV5461,2026-06-26,Office Chair,North,"Very disappointed with the Office Chair, broke within a week.",1
+REV5462,2026-06-01,Water Bottle,East,"Absolutely love the Water Bottle, works perfectly and arrived early!",5
+REV5463,2025-03-19,Water Bottle,Central,"Absolutely love the Water Bottle, works perfectly and arrived early!",4
+REV5464,2025-03-31,Backpack,Central,"Excellent build quality on the Backpack, five stars.",5
+REV5465,2025-10-11,Smart Watch,West,"Terrible experience, the Smart Watch stopped working after two days.",1
+REV5466,2025-12-14,Blender,West,"Excellent build quality on the Blender, five stars.",5
+REV5467,2026-02-04,Office Chair,North,"The Office Chair is okay, does the job but nothing special.",3
+REV5468,2025-08-17,Blender,Central,"The Blender is fantastic value for money, highly recommend.",5
+REV5469,2025-12-30,Protein Powder,Central,"Would not recommend this Protein Powder, poor quality control.",1
+REV5470,2025-04-14,Yoga Mat,North,"Great quality Yoga Mat, exceeded my expectations.",4
+REV5471,2025-12-02,Backpack,East,"Absolutely love the Backpack, works perfectly and arrived early!",4
+REV5472,2025-10-05,Protein Powder,South,"Super happy with this Protein Powder, will buy again.",4
+REV5473,2025-05-07,Wireless Earbuds,West,"Super happy with this Wireless Earbuds, will buy again.",4
+REV5474,2026-03-26,Protein Powder,West,"Super happy with this Protein Powder, will buy again.",4
+REV5475,2025-04-06,Office Chair,South,"The Office Chair is okay, does the job but nothing special.",3
+REV5476,2026-01-02,Protein Powder,East,"Super happy with this Protein Powder, will buy again.",5
+REV5477,2026-01-04,Protein Powder,West,"Would not recommend this Protein Powder, poor quality control.",1
+REV5478,2026-03-07,Desk Lamp,West,"Super happy with this Desk Lamp, will buy again.",4
+REV5479,2026-03-21,Blender,East,"Very disappointed with the Blender, broke within a week.",1
+REV5480,2025-10-09,Office Chair,East,"Very disappointed with the Office Chair, broke within a week.",1
+REV5481,2025-05-12,Protein Powder,Central,"Absolutely love the Protein Powder, works perfectly and arrived early!",4
+REV5482,2025-08-03,Desk Lamp,East,"Very disappointed with the Desk Lamp, broke within a week.",2
+REV5483,2026-06-16,Yoga Mat,South,"Great quality Yoga Mat, exceeded my expectations.",4
+REV5484,2026-05-25,Smart Watch,South,"Very disappointed with the Smart Watch, broke within a week.",2
+REV5485,2025-11-25,Blender,North,"Not worth the money, the Blender feels cheap and flimsy.",2
+REV5486,2025-05-28,Wireless Earbuds,West,"Very disappointed with the Wireless Earbuds, broke within a week.",2
+REV5487,2025-06-11,Water Bottle,North,"Average Water Bottle, similar to other brands I've tried.",3
+REV5488,2025-04-26,Protein Powder,West,"Absolutely love the Protein Powder, works perfectly and arrived early!",5
+REV5489,2025-01-01,Backpack,East,"Excellent build quality on the Backpack, five stars.",5
+REV5490,2026-01-10,Running Shoes,Central,"Excellent build quality on the Running Shoes, five stars.",4
+REV5491,2025-05-09,Desk Lamp,South,"Average Desk Lamp, similar to other brands I've tried.",3
+REV5492,2026-02-18,Protein Powder,East,"The Protein Powder is okay, does the job but nothing special.",3
+REV5493,2025-12-03,Protein Powder,West,"The Protein Powder is fantastic value for money, highly recommend.",5
+REV5494,2025-02-05,Blender,West,"Great quality Blender, exceeded my expectations.",4
+REV5495,2025-09-01,Yoga Mat,South,"Absolutely love the Yoga Mat, works perfectly and arrived early!",5
+REV5496,2025-12-19,Wireless Earbuds,South,"It's a decent Wireless Earbuds for the price, meets expectations.",3
+REV5497,2026-03-27,Protein Powder,North,"The Protein Powder is fantastic value for money, highly recommend.",5
+REV5498,2025-09-19,Blender,East,The Blender arrived damaged and customer service was slow.,2
+REV5499,2026-06-16,Smart Watch,East,"The Smart Watch works as described, no complaints or praise.",3
+REV5500,2025-04-07,Office Chair,South,"Average Office Chair, similar to other brands I've tried.",3
+REV5501,2025-05-10,Smart Watch,East,"The Smart Watch works as described, no complaints or praise.",3
+REV5502,2026-06-01,Office Chair,South,"The Office Chair is okay, does the job but nothing special.",3
+REV5503,2025-01-18,Yoga Mat,South,The Yoga Mat arrived damaged and customer service was slow.,1
+REV5504,2025-02-18,Water Bottle,Central,"Would not recommend this Water Bottle, poor quality control.",1
+REV5505,2025-04-13,Backpack,South,"Great quality Backpack, exceeded my expectations.",4
+REV5506,2026-03-11,Backpack,South,"Would not recommend this Backpack, poor quality control.",1
+REV5507,2026-03-08,Office Chair,West,"Excellent build quality on the Office Chair, five stars.",5
+REV5508,2025-01-01,Yoga Mat,North,"The Yoga Mat works as described, no complaints or praise.",3
+REV5509,2025-03-10,Protein Powder,North,"Would not recommend this Protein Powder, poor quality control.",1
+REV5510,2025-09-06,Yoga Mat,West,"Great quality Yoga Mat, exceeded my expectations.",4
+REV5511,2025-12-25,Office Chair,North,"Average Office Chair, similar to other brands I've tried.",3
+REV5512,2025-06-05,Yoga Mat,South,"Very disappointed with the Yoga Mat, broke within a week.",1
+REV5513,2025-05-01,Running Shoes,Central,"Very disappointed with the Running Shoes, broke within a week.",1
+REV5514,2025-11-02,Water Bottle,North,"Super happy with this Water Bottle, will buy again.",5
+REV5515,2025-10-06,Smart Watch,North,"Not worth the money, the Smart Watch feels cheap and flimsy.",2
+REV5516,2025-06-22,Smart Watch,West,"It's a decent Smart Watch for the price, meets expectations.",3
+REV5517,2026-01-07,Backpack,South,"Excellent build quality on the Backpack, five stars.",5
+REV5518,2025-10-14,Office Chair,East,"Absolutely love the Office Chair, works perfectly and arrived early!",5
+REV5519,2026-01-01,Office Chair,North,"The Office Chair works as described, no complaints or praise.",3
+REV5520,2025-08-15,Desk Lamp,Central,"Super happy with this Desk Lamp, will buy again.",5
+REV5521,2026-01-20,Smart Watch,Central,"Terrible experience, the Smart Watch stopped working after two days.",1
+REV5522,2025-04-08,Water Bottle,North,"Absolutely love the Water Bottle, works perfectly and arrived early!",4
+REV5523,2026-02-08,Water Bottle,North,"It's a decent Water Bottle for the price, meets expectations.",3
+REV5524,2026-02-13,Desk Lamp,West,"The Desk Lamp is okay, does the job but nothing special.",3
+REV5525,2025-04-12,Water Bottle,East,"The Water Bottle is fantastic value for money, highly recommend.",5
+REV5526,2026-01-03,Desk Lamp,East,"Not worth the money, the Desk Lamp feels cheap and flimsy.",1
+REV5527,2025-11-29,Running Shoes,West,"Absolutely love the Running Shoes, works perfectly and arrived early!",5
+REV5528,2026-02-15,Protein Powder,East,"The Protein Powder works as described, no complaints or praise.",3
+REV5529,2025-08-22,Smart Watch,East,"Excellent build quality on the Smart Watch, five stars.",5
+REV5530,2026-05-25,Smart Watch,South,"The Smart Watch works as described, no complaints or praise.",3
+REV5531,2025-12-26,Running Shoes,East,"Terrible experience, the Running Shoes stopped working after two days.",2
+REV5532,2025-01-17,Yoga Mat,North,"Not worth the money, the Yoga Mat feels cheap and flimsy.",2
+REV5533,2025-07-02,Backpack,West,"The Backpack works as described, no complaints or praise.",3
+REV5534,2026-02-19,Smart Watch,East,"Excellent build quality on the Smart Watch, five stars.",4
+REV5535,2026-01-30,Backpack,North,"Great quality Backpack, exceeded my expectations.",5
+REV5536,2025-02-11,Blender,South,"Terrible experience, the Blender stopped working after two days.",2
+REV5537,2025-09-09,Wireless Earbuds,South,"Great quality Wireless Earbuds, exceeded my expectations.",5
+REV5538,2025-01-22,Yoga Mat,Central,"Great quality Yoga Mat, exceeded my expectations.",5
+REV5539,2026-02-27,Office Chair,South,"Average Office Chair, similar to other brands I've tried.",3
+REV5540,2025-09-27,Running Shoes,West,"The Running Shoes works as described, no complaints or praise.",3
+REV5541,2025-03-20,Protein Powder,South,"The Protein Powder is fantastic value for money, highly recommend.",5
+REV5542,2026-06-04,Backpack,West,"The Backpack is okay, does the job but nothing special.",3
+REV5543,2025-08-18,Water Bottle,West,"The Water Bottle is fantastic value for money, highly recommend.",5
+REV5544,2026-03-23,Desk Lamp,North,"It's a decent Desk Lamp for the price, meets expectations.",3
+REV5545,2025-12-22,Backpack,West,"Absolutely love the Backpack, works perfectly and arrived early!",4
+REV5546,2025-09-16,Blender,North,"The Blender is fantastic value for money, highly recommend.",5
+REV5547,2026-04-08,Yoga Mat,East,The Yoga Mat arrived damaged and customer service was slow.,2
+REV5548,2025-05-28,Protein Powder,Central,"It's a decent Protein Powder for the price, meets expectations.",3
+REV5549,2025-05-03,Water Bottle,North,"The Water Bottle is fantastic value for money, highly recommend.",4
+REV5550,2025-07-03,Yoga Mat,South,"Average Yoga Mat, similar to other brands I've tried.",3
+REV5551,2026-02-18,Smart Watch,Central,"Absolutely love the Smart Watch, works perfectly and arrived early!",5
+REV5552,2025-12-18,Office Chair,South,"Average Office Chair, similar to other brands I've tried.",3
+REV5553,2025-09-16,Blender,West,"Super happy with this Blender, will buy again.",4
+REV5554,2025-12-26,Running Shoes,North,"Great quality Running Shoes, exceeded my expectations.",5
+REV5555,2025-03-04,Smart Watch,Central,"The Smart Watch is okay, does the job but nothing special.",3
+REV5556,2025-01-13,Smart Watch,North,"Excellent build quality on the Smart Watch, five stars.",5
+REV5557,2026-01-19,Running Shoes,North,"Excellent build quality on the Running Shoes, five stars.",4
+REV5558,2025-08-12,Water Bottle,East,"Excellent build quality on the Water Bottle, five stars.",4
+REV5559,2026-03-28,Water Bottle,South,"Great quality Water Bottle, exceeded my expectations.",4
+REV5560,2025-11-16,Wireless Earbuds,East,"The Wireless Earbuds is okay, does the job but nothing special.",3
+REV5561,2025-04-13,Yoga Mat,West,"Average Yoga Mat, similar to other brands I've tried.",3
+REV5562,2026-02-03,Water Bottle,West,"Terrible experience, the Water Bottle stopped working after two days.",1
+REV5563,2025-09-03,Blender,West,"Great quality Blender, exceeded my expectations.",4
+REV5564,2025-04-12,Wireless Earbuds,Central,"Super happy with this Wireless Earbuds, will buy again.",4
+REV5565,2025-07-25,Backpack,East,"It's a decent Backpack for the price, meets expectations.",3
+REV5566,2026-03-13,Desk Lamp,West,"Not worth the money, the Desk Lamp feels cheap and flimsy.",2
+REV5567,2025-04-17,Smart Watch,East,"Super happy with this Smart Watch, will buy again.",5
+REV5568,2025-02-26,Running Shoes,Central,"The Running Shoes is fantastic value for money, highly recommend.",4
+REV5569,2025-06-27,Smart Watch,East,"Excellent build quality on the Smart Watch, five stars.",4
+REV5570,2025-07-12,Wireless Earbuds,East,"Terrible experience, the Wireless Earbuds stopped working after two days.",2
+REV5571,2026-06-05,Backpack,East,"Average Backpack, similar to other brands I've tried.",3
+REV5572,2025-08-15,Smart Watch,East,"Great quality Smart Watch, exceeded my expectations.",4
+REV5573,2025-01-16,Desk Lamp,North,"Excellent build quality on the Desk Lamp, five stars.",5
+REV5574,2025-09-04,Smart Watch,East,"Very disappointed with the Smart Watch, broke within a week.",2
+REV5575,2025-02-15,Protein Powder,South,"Super happy with this Protein Powder, will buy again.",4
+REV5576,2025-11-14,Water Bottle,South,"It's a decent Water Bottle for the price, meets expectations.",3
+REV5577,2026-01-22,Wireless Earbuds,East,"Super happy with this Wireless Earbuds, will buy again.",4
+REV5578,2025-02-12,Running Shoes,West,"It's a decent Running Shoes for the price, meets expectations.",3
+REV5579,2025-06-12,Smart Watch,West,"The Smart Watch is okay, does the job but nothing special.",3
+REV5580,2026-02-12,Backpack,East,"The Backpack is fantastic value for money, highly recommend.",5
+REV5581,2026-02-09,Water Bottle,South,"Absolutely love the Water Bottle, works perfectly and arrived early!",4
+REV5582,2026-04-26,Protein Powder,West,"Absolutely love the Protein Powder, works perfectly and arrived early!",4
+REV5583,2025-07-08,Protein Powder,North,"Super happy with this Protein Powder, will buy again.",4
+REV5584,2025-05-27,Office Chair,West,"It's a decent Office Chair for the price, meets expectations.",3
+REV5585,2025-01-15,Protein Powder,South,"The Protein Powder is okay, does the job but nothing special.",3
+REV5586,2025-02-27,Yoga Mat,West,"Great quality Yoga Mat, exceeded my expectations.",5
+REV5587,2025-07-08,Running Shoes,South,"Average Running Shoes, similar to other brands I've tried.",3
+REV5588,2025-09-09,Wireless Earbuds,Central,"Very disappointed with the Wireless Earbuds, broke within a week.",1
+REV5589,2025-02-28,Yoga Mat,North,"The Yoga Mat works as described, no complaints or praise.",3
+REV5590,2025-11-26,Backpack,East,"Average Backpack, similar to other brands I've tried.",3
+REV5591,2026-01-26,Smart Watch,North,"The Smart Watch is okay, does the job but nothing special.",3
+REV5592,2025-02-06,Water Bottle,Central,"Great quality Water Bottle, exceeded my expectations.",4
+REV5593,2025-10-17,Desk Lamp,Central,"Terrible experience, the Desk Lamp stopped working after two days.",2
+REV5594,2025-12-20,Protein Powder,West,"The Protein Powder works as described, no complaints or praise.",3
+REV5595,2025-08-18,Desk Lamp,South,"The Desk Lamp works as described, no complaints or praise.",3
+REV5596,2026-01-12,Office Chair,North,The Office Chair arrived damaged and customer service was slow.,2
+REV5597,2025-08-21,Yoga Mat,West,"Super happy with this Yoga Mat, will buy again.",4
+REV5598,2026-03-04,Protein Powder,West,"Terrible experience, the Protein Powder stopped working after two days.",2
+REV5599,2025-11-30,Office Chair,West,"The Office Chair is fantastic value for money, highly recommend.",4

@@ -1,0 +1,1501 @@
+order_id,date,product,category,region,sales_channel,quantity,unit_price,discount_pct,revenue
+ORD10000,2025-01-26,Smart Watch,Electronics,North,Marketplace,5,72.55,0,362.75
+ORD10001,2025-03-31,Backpack,Accessories,South,Online,7,22.47,0,157.29
+ORD10002,2025-01-28,Backpack,Accessories,Central,Retail Store,4,183.26,15,623.08
+ORD10003,2026-04-05,Protein Powder,Fitness,South,Marketplace,5,205.22,0,1026.1
+ORD10004,2025-12-15,Office Chair,Furniture,East,Online,5,51.54,20,206.16
+ORD10005,2026-01-25,Smart Watch,Electronics,Central,Retail Store,2,99.36,0,198.72
+ORD10006,2026-04-16,Wireless Earbuds,Electronics,North,Marketplace,2,243.68,5,462.99
+ORD10007,2026-01-06,Running Shoes,Fitness,South,Retail Store,4,180.57,0,722.28
+ORD10008,2025-08-27,Smart Watch,Electronics,East,Online,2,104.33,5,198.23
+ORD10009,2025-12-30,Blender,Home & Kitchen,North,Marketplace,4,172.49,15,586.47
+ORD10010,2025-09-08,Yoga Mat,Fitness,Central,Online,3,123.63,0,370.89
+ORD10011,2025-02-27,Blender,Home & Kitchen,East,Retail Store,4,208.12,20,665.98
+ORD10012,2025-03-09,Running Shoes,Fitness,East,Online,4,229.59,10,826.52
+ORD10013,2026-02-10,Desk Lamp,Furniture,South,Marketplace,8,48.57,0,388.56
+ORD10014,2025-09-27,Backpack,Accessories,East,Online,7,225.99,5,1502.83
+ORD10015,2026-06-06,Yoga Mat,Fitness,North,Online,8,36.36,0,290.88
+ORD10016,2026-03-09,Yoga Mat,Fitness,West,Marketplace,2,105.42,10,189.76
+ORD10017,2025-01-12,Running Shoes,Fitness,East,Marketplace,2,175.2,10,315.36
+ORD10018,2025-04-25,Blender,Home & Kitchen,North,Marketplace,5,117.17,5,556.56
+ORD10019,2026-05-28,Running Shoes,Fitness,East,Marketplace,3,134.31,0,402.93
+ORD10020,2025-07-23,Backpack,Accessories,Central,Marketplace,3,102.87,0,308.61
+ORD10021,2025-11-28,Wireless Earbuds,Electronics,East,Online,8,19.58,0,156.64
+ORD10022,2025-09-04,Wireless Earbuds,Electronics,North,Marketplace,2,35.13,5,66.75
+ORD10023,2025-05-12,Yoga Mat,Fitness,East,Marketplace,8,237.51,0,1900.08
+ORD10024,2026-03-10,Water Bottle,Accessories,South,Marketplace,4,233.29,20,746.53
+ORD10025,2026-02-13,Running Shoes,Fitness,West,Online,6,117.95,10,636.93
+ORD10026,2025-08-19,Protein Powder,Fitness,Central,Online,2,94.45,10,170.01
+ORD10027,2025-08-14,Water Bottle,Accessories,North,Online,1,31.68,15,26.93
+ORD10028,2025-02-02,Smart Watch,Electronics,East,Marketplace,6,31.65,0,189.9
+ORD10029,2025-08-08,Desk Lamp,Furniture,Central,Retail Store,3,184.99,10,499.47
+ORD10030,2026-04-30,Protein Powder,Fitness,West,Retail Store,7,59.75,0,418.25
+ORD10031,2026-02-25,Office Chair,Furniture,North,Online,8,218.0,0,1744.0
+ORD10032,2025-12-14,Office Chair,Furniture,Central,Retail Store,2,73.43,0,146.86
+ORD10033,2026-03-09,Yoga Mat,Fitness,North,Retail Store,3,80.46,0,241.38
+ORD10034,2025-04-11,Backpack,Accessories,North,Online,1,168.25,10,151.43
+ORD10035,2025-06-20,Protein Powder,Fitness,West,Online,7,129.13,0,903.91
+ORD10036,2026-01-24,Yoga Mat,Fitness,West,Retail Store,1,246.55,0,246.55
+ORD10037,2026-05-14,Office Chair,Furniture,North,Marketplace,3,59.63,0,178.89
+ORD10038,2025-03-04,Backpack,Accessories,West,Marketplace,6,28.43,10,153.52
+ORD10039,2025-06-11,Backpack,Accessories,South,Online,1,240.78,0,240.78
+ORD10040,2025-03-11,Water Bottle,Accessories,South,Marketplace,4,109.89,10,395.6
+ORD10041,2025-02-10,Water Bottle,Accessories,Central,Marketplace,2,113.52,10,204.34
+ORD10042,2025-09-25,Blender,Home & Kitchen,South,Retail Store,4,172.39,0,689.56
+ORD10043,2025-05-15,Office Chair,Furniture,North,Online,5,122.45,20,489.8
+ORD10044,2025-04-13,Desk Lamp,Furniture,East,Online,2,141.34,10,254.41
+ORD10045,2025-03-12,Blender,Home & Kitchen,West,Marketplace,4,101.84,0,407.36
+ORD10046,2026-06-26,Running Shoes,Fitness,East,Marketplace,1,171.95,10,154.75
+ORD10047,2025-05-18,Smart Watch,Electronics,Central,Online,5,42.13,0,210.65
+ORD10048,2025-10-16,Running Shoes,Fitness,East,Marketplace,4,183.64,0,734.56
+ORD10049,2025-09-15,Desk Lamp,Furniture,East,Online,1,36.69,5,34.86
+ORD10050,2025-12-08,Wireless Earbuds,Electronics,South,Marketplace,3,164.72,0,494.16
+ORD10051,2026-03-14,Desk Lamp,Furniture,South,Marketplace,1,41.29,15,35.1
+ORD10052,2026-01-14,Wireless Earbuds,Electronics,East,Retail Store,3,116.0,0,348.0
+ORD10053,2026-01-02,Wireless Earbuds,Electronics,North,Retail Store,4,175.29,15,595.99
+ORD10054,2026-02-21,Backpack,Accessories,South,Online,3,232.55,0,697.65
+ORD10055,2025-01-26,Office Chair,Furniture,West,Marketplace,3,188.09,0,564.27
+ORD10056,2025-10-01,Protein Powder,Fitness,West,Online,3,200.03,0,600.09
+ORD10057,2025-08-16,Desk Lamp,Furniture,East,Retail Store,4,206.9,5,786.22
+ORD10058,2025-08-17,Protein Powder,Fitness,East,Retail Store,1,170.11,5,161.6
+ORD10059,2025-10-13,Smart Watch,Electronics,Central,Retail Store,6,165.75,5,944.77
+ORD10060,2025-04-29,Wireless Earbuds,Electronics,North,Online,5,56.96,0,284.8
+ORD10061,2026-03-21,Water Bottle,Accessories,West,Marketplace,6,186.21,0,1117.26
+ORD10062,2025-04-29,Backpack,Accessories,East,Online,7,226.38,0,1584.66
+ORD10063,2025-01-02,Office Chair,Furniture,East,Marketplace,4,100.59,0,402.36
+ORD10064,2025-05-08,Blender,Home & Kitchen,West,Retail Store,5,134.17,15,570.22
+ORD10065,2025-10-30,Office Chair,Furniture,West,Marketplace,3,60.08,15,153.2
+ORD10066,2025-11-05,Yoga Mat,Fitness,East,Retail Store,7,143.77,0,1006.39
+ORD10067,2026-03-17,Protein Powder,Fitness,South,Marketplace,6,124.27,5,708.34
+ORD10068,2025-06-23,Desk Lamp,Furniture,Central,Retail Store,2,81.69,15,138.87
+ORD10069,2025-08-29,Smart Watch,Electronics,South,Online,5,67.79,0,338.95
+ORD10070,2025-09-08,Wireless Earbuds,Electronics,North,Retail Store,8,158.65,20,1015.36
+ORD10071,2025-07-19,Office Chair,Furniture,South,Marketplace,7,131.18,0,918.26
+ORD10072,2025-04-20,Wireless Earbuds,Electronics,Central,Retail Store,7,66.43,20,372.01
+ORD10073,2025-09-13,Wireless Earbuds,Electronics,West,Marketplace,2,122.27,20,195.63
+ORD10074,2025-11-21,Backpack,Accessories,Central,Retail Store,8,158.97,15,1081.0
+ORD10075,2026-04-02,Backpack,Accessories,West,Retail Store,3,189.76,5,540.82
+ORD10076,2025-10-11,Protein Powder,Fitness,West,Online,8,162.29,0,1298.32
+ORD10077,2025-08-29,Running Shoes,Fitness,North,Online,5,93.92,10,422.64
+ORD10078,2025-08-25,Yoga Mat,Fitness,South,Online,7,178.08,15,1059.58
+ORD10079,2026-02-22,Office Chair,Furniture,North,Online,6,142.51,5,812.31
+ORD10080,2026-02-03,Office Chair,Furniture,Central,Retail Store,1,216.33,20,173.06
+ORD10081,2025-01-07,Desk Lamp,Furniture,West,Marketplace,6,85.17,5,485.47
+ORD10082,2025-08-14,Backpack,Accessories,West,Online,8,66.56,5,505.86
+ORD10083,2025-12-11,Office Chair,Furniture,West,Online,7,185.18,20,1037.01
+ORD10084,2025-01-28,Water Bottle,Accessories,North,Online,7,154.09,15,916.84
+ORD10085,2025-05-19,Office Chair,Furniture,West,Retail Store,8,57.71,0,461.68
+ORD10086,2026-04-11,Protein Powder,Fitness,East,Retail Store,6,94.31,5,537.57
+ORD10087,2025-03-25,Running Shoes,Fitness,North,Retail Store,8,19.56,10,140.83
+ORD10088,2025-03-12,Protein Powder,Fitness,South,Online,1,192.24,0,192.24
+ORD10089,2025-06-06,Water Bottle,Accessories,North,Marketplace,4,44.66,15,151.84
+ORD10090,2026-04-22,Protein Powder,Fitness,Central,Marketplace,5,195.22,0,976.1
+ORD10091,2025-06-17,Smart Watch,Electronics,East,Marketplace,5,40.4,0,202.0
+ORD10092,2026-02-11,Office Chair,Furniture,South,Online,4,32.86,15,111.72
+ORD10093,2025-05-04,Running Shoes,Fitness,East,Online,1,96.59,5,91.76
+ORD10094,2025-12-16,Backpack,Accessories,West,Online,1,214.65,20,171.72
+ORD10095,2026-01-06,Office Chair,Furniture,South,Marketplace,8,181.22,5,1377.27
+ORD10096,2025-10-04,Backpack,Accessories,Central,Retail Store,8,124.25,20,795.2
+ORD10097,2025-09-09,Blender,Home & Kitchen,South,Retail Store,2,80.55,5,153.04
+ORD10098,2026-01-24,Water Bottle,Accessories,East,Online,6,21.74,20,104.35
+ORD10099,2025-08-06,Desk Lamp,Furniture,East,Marketplace,6,202.49,0,1214.94
+ORD10100,2025-01-11,Running Shoes,Fitness,West,Retail Store,4,35.12,15,119.41
+ORD10101,2025-09-04,Backpack,Accessories,West,Online,8,166.79,5,1267.6
+ORD10102,2025-10-29,Smart Watch,Electronics,East,Marketplace,4,110.03,0,440.12
+ORD10103,2026-01-13,Water Bottle,Accessories,West,Marketplace,8,145.07,0,1160.56
+ORD10104,2025-12-05,Backpack,Accessories,East,Retail Store,6,180.17,0,1081.02
+ORD10105,2025-05-04,Protein Powder,Fitness,Central,Marketplace,4,89.15,15,303.11
+ORD10106,2025-07-16,Yoga Mat,Fitness,Central,Marketplace,4,188.57,0,754.28
+ORD10107,2025-10-17,Water Bottle,Accessories,South,Retail Store,2,210.67,0,421.34
+ORD10108,2025-11-06,Yoga Mat,Fitness,East,Online,1,181.38,0,181.38
+ORD10109,2025-10-27,Wireless Earbuds,Electronics,West,Online,3,164.9,20,395.76
+ORD10110,2025-10-19,Wireless Earbuds,Electronics,South,Online,8,127.5,0,1020.0
+ORD10111,2026-05-05,Running Shoes,Fitness,West,Online,2,208.2,5,395.58
+ORD10112,2025-02-24,Water Bottle,Accessories,East,Online,3,50.06,10,135.16
+ORD10113,2025-05-02,Protein Powder,Fitness,Central,Online,7,157.48,20,881.89
+ORD10114,2026-01-25,Backpack,Accessories,Central,Retail Store,8,228.5,0,1828.0
+ORD10115,2025-03-03,Running Shoes,Fitness,South,Retail Store,2,237.68,0,475.36
+ORD10116,2025-06-10,Smart Watch,Electronics,South,Online,4,55.85,0,223.4
+ORD10117,2026-04-07,Office Chair,Furniture,East,Marketplace,8,83.45,0,667.6
+ORD10118,2026-04-10,Running Shoes,Fitness,Central,Marketplace,2,176.54,0,353.08
+ORD10119,2026-03-12,Protein Powder,Fitness,South,Retail Store,2,142.97,15,243.05
+ORD10120,2025-03-15,Yoga Mat,Fitness,Central,Marketplace,1,53.99,0,53.99
+ORD10121,2025-10-23,Water Bottle,Accessories,East,Marketplace,8,44.22,15,300.7
+ORD10122,2025-10-06,Office Chair,Furniture,North,Retail Store,8,117.87,10,848.66
+ORD10123,2025-09-14,Blender,Home & Kitchen,Central,Marketplace,1,36.46,15,30.99
+ORD10124,2025-10-03,Wireless Earbuds,Electronics,West,Marketplace,1,194.33,0,194.33
+ORD10125,2025-10-12,Desk Lamp,Furniture,West,Online,3,249.28,5,710.45
+ORD10126,2025-12-23,Desk Lamp,Furniture,North,Online,7,93.33,15,555.31
+ORD10127,2026-02-26,Blender,Home & Kitchen,Central,Online,8,82.73,5,628.75
+ORD10128,2025-04-01,Desk Lamp,Furniture,West,Marketplace,6,74.31,0,445.86
+ORD10129,2026-04-19,Wireless Earbuds,Electronics,East,Marketplace,7,27.74,10,174.76
+ORD10130,2026-03-29,Desk Lamp,Furniture,South,Retail Store,1,62.84,10,56.56
+ORD10131,2026-05-12,Desk Lamp,Furniture,Central,Online,2,21.78,15,37.03
+ORD10132,2025-11-15,Yoga Mat,Fitness,South,Online,1,144.78,0,144.78
+ORD10133,2025-05-01,Desk Lamp,Furniture,East,Marketplace,3,132.12,15,336.91
+ORD10134,2026-03-02,Running Shoes,Fitness,West,Marketplace,8,245.36,0,1962.88
+ORD10135,2026-01-28,Yoga Mat,Fitness,South,Online,4,231.64,10,833.9
+ORD10136,2026-03-01,Running Shoes,Fitness,East,Online,6,234.55,10,1266.57
+ORD10137,2025-11-02,Running Shoes,Fitness,Central,Retail Store,8,218.34,5,1659.38
+ORD10138,2025-12-07,Blender,Home & Kitchen,South,Marketplace,7,122.01,0,854.07
+ORD10139,2026-01-28,Protein Powder,Fitness,North,Retail Store,4,216.16,5,821.41
+ORD10140,2026-01-26,Desk Lamp,Furniture,South,Retail Store,7,247.28,20,1384.77
+ORD10141,2025-05-10,Wireless Earbuds,Electronics,West,Online,6,219.38,20,1053.02
+ORD10142,2026-04-13,Backpack,Accessories,South,Online,1,184.77,5,175.53
+ORD10143,2025-09-29,Desk Lamp,Furniture,North,Retail Store,6,161.47,5,920.38
+ORD10144,2026-01-25,Backpack,Accessories,West,Marketplace,6,162.3,20,779.04
+ORD10145,2025-03-12,Wireless Earbuds,Electronics,South,Marketplace,4,163.32,0,653.28
+ORD10146,2026-03-21,Smart Watch,Electronics,North,Retail Store,2,193.69,15,329.27
+ORD10147,2025-11-03,Yoga Mat,Fitness,North,Retail Store,1,25.81,20,20.65
+ORD10148,2026-01-19,Blender,Home & Kitchen,West,Marketplace,7,49.21,10,310.02
+ORD10149,2025-06-24,Yoga Mat,Fitness,West,Marketplace,3,33.56,20,80.54
+ORD10150,2026-05-25,Protein Powder,Fitness,East,Retail Store,3,69.56,15,177.38
+ORD10151,2025-01-10,Running Shoes,Fitness,Central,Online,8,226.78,15,1542.1
+ORD10152,2026-03-29,Smart Watch,Electronics,West,Marketplace,6,247.1,0,1482.6
+ORD10153,2026-04-13,Running Shoes,Fitness,West,Online,5,61.82,5,293.64
+ORD10154,2026-01-26,Protein Powder,Fitness,East,Online,6,150.08,15,765.41
+ORD10155,2025-10-09,Office Chair,Furniture,North,Marketplace,1,147.99,15,125.79
+ORD10156,2025-10-21,Desk Lamp,Furniture,South,Marketplace,4,157.66,0,630.64
+ORD10157,2025-09-14,Protein Powder,Fitness,North,Retail Store,3,162.64,15,414.73
+ORD10158,2025-02-04,Desk Lamp,Furniture,East,Retail Store,6,187.1,0,1122.6
+ORD10159,2025-06-29,Office Chair,Furniture,East,Marketplace,4,46.06,10,165.82
+ORD10160,2025-10-07,Backpack,Accessories,West,Retail Store,3,75.39,20,180.94
+ORD10161,2025-04-28,Blender,Home & Kitchen,South,Marketplace,8,241.28,0,1930.24
+ORD10162,2026-01-10,Office Chair,Furniture,East,Marketplace,2,200.81,0,401.62
+ORD10163,2026-04-11,Smart Watch,Electronics,East,Marketplace,6,173.11,15,882.86
+ORD10164,2026-01-16,Office Chair,Furniture,North,Marketplace,2,173.59,5,329.82
+ORD10165,2025-12-02,Backpack,Accessories,West,Marketplace,4,167.2,15,568.48
+ORD10166,2026-02-23,Running Shoes,Fitness,East,Retail Store,2,47.85,0,95.7
+ORD10167,2025-04-10,Smart Watch,Electronics,West,Retail Store,4,223.51,0,894.04
+ORD10168,2026-03-06,Blender,Home & Kitchen,North,Retail Store,3,223.07,15,568.83
+ORD10169,2026-02-22,Water Bottle,Accessories,South,Retail Store,5,22.69,0,113.45
+ORD10170,2025-08-30,Desk Lamp,Furniture,East,Marketplace,6,38.35,15,195.59
+ORD10171,2025-03-04,Blender,Home & Kitchen,West,Online,7,79.83,0,558.81
+ORD10172,2025-01-22,Protein Powder,Fitness,South,Marketplace,1,199.9,0,199.9
+ORD10173,2025-03-12,Protein Powder,Fitness,South,Retail Store,4,152.8,20,488.96
+ORD10174,2025-01-03,Yoga Mat,Fitness,South,Marketplace,5,216.73,0,1083.65
+ORD10175,2025-06-28,Running Shoes,Fitness,South,Online,2,170.35,0,340.7
+ORD10176,2025-09-01,Blender,Home & Kitchen,North,Online,6,18.71,0,112.26
+ORD10177,2026-06-23,Office Chair,Furniture,West,Retail Store,2,190.23,5,361.44
+ORD10178,2025-04-22,Backpack,Accessories,North,Marketplace,8,133.4,10,960.48
+ORD10179,2025-11-05,Backpack,Accessories,North,Retail Store,8,166.19,0,1329.52
+ORD10180,2026-03-13,Office Chair,Furniture,North,Online,2,130.21,5,247.4
+ORD10181,2025-06-01,Blender,Home & Kitchen,Central,Marketplace,2,44.66,10,80.39
+ORD10182,2026-01-26,Blender,Home & Kitchen,West,Online,5,121.62,10,547.29
+ORD10183,2025-08-09,Smart Watch,Electronics,West,Retail Store,7,121.12,0,847.84
+ORD10184,2026-02-13,Desk Lamp,Furniture,West,Retail Store,7,186.46,0,1305.22
+ORD10185,2026-01-19,Running Shoes,Fitness,North,Online,3,176.4,5,502.74
+ORD10186,2025-04-06,Smart Watch,Electronics,East,Online,7,37.69,15,224.26
+ORD10187,2025-03-03,Backpack,Accessories,East,Marketplace,6,172.45,5,982.96
+ORD10188,2025-02-22,Office Chair,Furniture,North,Marketplace,5,156.1,0,780.5
+ORD10189,2025-08-06,Backpack,Accessories,North,Retail Store,3,169.33,0,507.99
+ORD10190,2026-01-12,Backpack,Accessories,South,Retail Store,2,194.21,10,349.58
+ORD10191,2025-01-27,Backpack,Accessories,East,Retail Store,5,21.8,0,109.0
+ORD10192,2025-01-07,Blender,Home & Kitchen,West,Online,3,219.42,10,592.43
+ORD10193,2025-02-01,Yoga Mat,Fitness,West,Retail Store,2,190.34,0,380.68
+ORD10194,2025-12-16,Desk Lamp,Furniture,East,Marketplace,3,101.96,15,260.0
+ORD10195,2025-03-28,Water Bottle,Accessories,Central,Online,1,51.56,20,41.25
+ORD10196,2025-10-06,Smart Watch,Electronics,Central,Retail Store,8,170.56,5,1296.26
+ORD10197,2025-10-07,Office Chair,Furniture,East,Retail Store,4,192.41,0,769.64
+ORD10198,2025-10-18,Smart Watch,Electronics,North,Online,8,138.83,0,1110.64
+ORD10199,2025-02-26,Office Chair,Furniture,South,Retail Store,1,63.04,0,63.04
+ORD10200,2025-12-02,Running Shoes,Fitness,West,Online,2,16.82,15,28.59
+ORD10201,2026-01-25,Yoga Mat,Fitness,East,Online,4,132.56,20,424.19
+ORD10202,2025-02-13,Office Chair,Furniture,East,Marketplace,7,19.4,0,135.8
+ORD10203,2026-02-19,Office Chair,Furniture,North,Retail Store,7,83.04,5,552.22
+ORD10204,2026-04-17,Yoga Mat,Fitness,North,Online,6,35.71,20,171.41
+ORD10205,2026-02-15,Office Chair,Furniture,East,Online,2,108.01,0,216.02
+ORD10206,2025-06-22,Blender,Home & Kitchen,Central,Marketplace,2,134.96,0,269.92
+ORD10207,2025-12-24,Protein Powder,Fitness,South,Online,6,185.93,20,892.46
+ORD10208,2025-05-30,Smart Watch,Electronics,South,Marketplace,5,61.36,10,276.12
+ORD10209,2025-07-01,Smart Watch,Electronics,Central,Retail Store,8,124.03,10,893.02
+ORD10210,2025-11-27,Water Bottle,Accessories,West,Retail Store,6,50.47,0,302.82
+ORD10211,2025-10-09,Running Shoes,Fitness,East,Retail Store,1,97.71,0,97.71
+ORD10212,2025-02-08,Desk Lamp,Furniture,North,Marketplace,1,101.65,0,101.65
+ORD10213,2026-06-04,Smart Watch,Electronics,North,Retail Store,7,123.74,10,779.56
+ORD10214,2025-07-12,Water Bottle,Accessories,South,Online,6,157.18,10,848.77
+ORD10215,2025-04-16,Desk Lamp,Furniture,Central,Marketplace,6,245.86,0,1475.16
+ORD10216,2025-02-10,Yoga Mat,Fitness,Central,Marketplace,4,181.29,5,688.9
+ORD10217,2025-06-12,Water Bottle,Accessories,West,Retail Store,6,102.62,0,615.72
+ORD10218,2025-02-23,Blender,Home & Kitchen,Central,Marketplace,6,30.49,0,182.94
+ORD10219,2025-10-18,Office Chair,Furniture,Central,Online,5,185.08,15,786.59
+ORD10220,2025-03-25,Blender,Home & Kitchen,West,Online,3,230.44,0,691.32
+ORD10221,2025-03-28,Water Bottle,Accessories,East,Online,5,146.35,15,621.99
+ORD10222,2025-04-06,Backpack,Accessories,East,Retail Store,7,134.49,0,941.43
+ORD10223,2025-08-08,Yoga Mat,Fitness,South,Online,6,237.7,5,1354.89
+ORD10224,2025-06-08,Yoga Mat,Fitness,North,Marketplace,2,84.51,20,135.22
+ORD10225,2026-06-24,Backpack,Accessories,Central,Online,1,170.55,20,136.44
+ORD10226,2026-01-21,Water Bottle,Accessories,Central,Online,3,53.13,20,127.51
+ORD10227,2025-02-14,Desk Lamp,Furniture,South,Retail Store,7,100.61,15,598.63
+ORD10228,2025-10-19,Water Bottle,Accessories,East,Retail Store,8,69.99,0,559.92
+ORD10229,2026-01-12,Protein Powder,Fitness,West,Marketplace,8,123.49,0,987.92
+ORD10230,2026-03-05,Backpack,Accessories,Central,Online,3,206.97,20,496.73
+ORD10231,2025-02-23,Running Shoes,Fitness,North,Marketplace,8,220.42,10,1587.02
+ORD10232,2025-05-08,Backpack,Accessories,East,Retail Store,5,34.71,0,173.55
+ORD10233,2025-05-31,Backpack,Accessories,West,Retail Store,7,36.55,0,255.85
+ORD10234,2026-03-01,Wireless Earbuds,Electronics,South,Retail Store,1,108.17,0,108.17
+ORD10235,2026-01-19,Smart Watch,Electronics,East,Online,4,21.62,0,86.48
+ORD10236,2025-02-09,Yoga Mat,Fitness,South,Marketplace,5,230.59,5,1095.3
+ORD10237,2026-04-05,Desk Lamp,Furniture,East,Online,1,227.88,0,227.88
+ORD10238,2026-06-25,Yoga Mat,Fitness,South,Retail Store,7,41.13,0,287.91
+ORD10239,2025-02-18,Smart Watch,Electronics,Central,Retail Store,4,113.66,20,363.71
+ORD10240,2025-04-24,Smart Watch,Electronics,Central,Marketplace,8,155.23,0,1241.84
+ORD10241,2025-05-28,Protein Powder,Fitness,East,Online,5,115.87,10,521.42
+ORD10242,2026-03-03,Water Bottle,Accessories,Central,Retail Store,3,171.13,0,513.39
+ORD10243,2026-06-23,Smart Watch,Electronics,North,Marketplace,1,106.76,5,101.42
+ORD10244,2026-01-18,Office Chair,Furniture,North,Retail Store,5,190.62,0,953.1
+ORD10245,2025-04-17,Protein Powder,Fitness,Central,Retail Store,6,46.35,0,278.1
+ORD10246,2026-04-21,Yoga Mat,Fitness,South,Online,8,163.46,20,1046.14
+ORD10247,2025-02-07,Desk Lamp,Furniture,South,Online,5,62.37,20,249.48
+ORD10248,2025-11-14,Blender,Home & Kitchen,West,Retail Store,7,247.44,10,1558.87
+ORD10249,2025-07-15,Wireless Earbuds,Electronics,North,Marketplace,5,98.89,20,395.56
+ORD10250,2025-10-07,Blender,Home & Kitchen,West,Marketplace,2,202.85,5,385.41
+ORD10251,2026-01-31,Desk Lamp,Furniture,West,Retail Store,6,243.83,5,1389.83
+ORD10252,2025-10-01,Backpack,Accessories,West,Marketplace,2,185.86,0,371.72
+ORD10253,2025-10-28,Yoga Mat,Fitness,East,Retail Store,6,39.11,0,234.66
+ORD10254,2026-03-13,Desk Lamp,Furniture,West,Online,3,177.09,0,531.27
+ORD10255,2026-03-22,Blender,Home & Kitchen,North,Online,5,165.28,20,661.12
+ORD10256,2026-01-08,Office Chair,Furniture,Central,Marketplace,3,238.91,0,716.73
+ORD10257,2025-02-05,Desk Lamp,Furniture,East,Retail Store,3,30.8,20,73.92
+ORD10258,2025-02-03,Office Chair,Furniture,East,Retail Store,3,174.58,0,523.74
+ORD10259,2025-05-21,Smart Watch,Electronics,East,Online,6,108.54,15,553.55
+ORD10260,2025-01-27,Smart Watch,Electronics,Central,Online,3,132.28,5,377.0
+ORD10261,2025-09-24,Running Shoes,Fitness,East,Marketplace,8,65.42,10,471.02
+ORD10262,2025-07-24,Desk Lamp,Furniture,West,Online,2,46.9,0,93.8
+ORD10263,2025-03-31,Desk Lamp,Furniture,North,Marketplace,6,171.94,15,876.89
+ORD10264,2025-10-25,Backpack,Accessories,South,Retail Store,5,215.07,15,914.05
+ORD10265,2025-08-18,Backpack,Accessories,South,Online,2,246.51,20,394.42
+ORD10266,2025-01-27,Desk Lamp,Furniture,West,Marketplace,6,145.2,0,871.2
+ORD10267,2025-03-30,Yoga Mat,Fitness,West,Marketplace,2,87.68,15,149.06
+ORD10268,2026-02-24,Office Chair,Furniture,North,Retail Store,2,44.45,0,88.9
+ORD10269,2026-06-14,Desk Lamp,Furniture,Central,Marketplace,6,45.16,20,216.77
+ORD10270,2025-07-06,Water Bottle,Accessories,North,Online,3,116.67,20,280.01
+ORD10271,2025-06-06,Backpack,Accessories,South,Retail Store,5,53.69,0,268.45
+ORD10272,2025-10-18,Backpack,Accessories,Central,Retail Store,2,73.89,15,125.61
+ORD10273,2025-11-07,Yoga Mat,Fitness,Central,Marketplace,2,133.1,0,266.2
+ORD10274,2025-06-25,Yoga Mat,Fitness,North,Online,6,212.99,10,1150.15
+ORD10275,2025-02-16,Smart Watch,Electronics,Central,Retail Store,5,168.02,20,672.08
+ORD10276,2025-02-01,Water Bottle,Accessories,East,Marketplace,8,223.91,10,1612.15
+ORD10277,2026-05-10,Running Shoes,Fitness,West,Retail Store,4,204.1,15,693.94
+ORD10278,2025-03-16,Desk Lamp,Furniture,West,Retail Store,1,52.15,5,49.54
+ORD10279,2025-12-15,Protein Powder,Fitness,East,Marketplace,3,88.46,15,225.57
+ORD10280,2026-02-13,Blender,Home & Kitchen,Central,Online,3,193.76,10,523.15
+ORD10281,2025-09-05,Blender,Home & Kitchen,South,Online,8,43.79,5,332.8
+ORD10282,2025-02-21,Smart Watch,Electronics,Central,Retail Store,5,237.17,20,948.68
+ORD10283,2025-06-13,Protein Powder,Fitness,East,Online,6,234.43,15,1195.59
+ORD10284,2026-05-26,Yoga Mat,Fitness,West,Online,8,132.21,0,1057.68
+ORD10285,2026-02-07,Smart Watch,Electronics,Central,Retail Store,8,242.17,0,1937.36
+ORD10286,2025-02-21,Wireless Earbuds,Electronics,West,Retail Store,5,131.3,20,525.2
+ORD10287,2025-01-09,Backpack,Accessories,East,Retail Store,2,116.27,0,232.54
+ORD10288,2025-02-16,Blender,Home & Kitchen,South,Retail Store,7,27.02,10,170.23
+ORD10289,2025-10-23,Backpack,Accessories,Central,Retail Store,2,105.79,5,201.0
+ORD10290,2025-05-02,Water Bottle,Accessories,East,Retail Store,3,244.14,5,695.8
+ORD10291,2026-01-10,Backpack,Accessories,West,Marketplace,3,61.78,10,166.81
+ORD10292,2025-02-16,Wireless Earbuds,Electronics,West,Marketplace,1,47.2,0,47.2
+ORD10293,2025-06-02,Desk Lamp,Furniture,East,Online,3,92.07,10,248.59
+ORD10294,2025-11-03,Office Chair,Furniture,Central,Retail Store,6,134.22,10,724.79
+ORD10295,2025-11-03,Water Bottle,Accessories,East,Marketplace,8,206.7,0,1653.6
+ORD10296,2026-03-03,Smart Watch,Electronics,North,Marketplace,5,202.24,15,859.52
+ORD10297,2025-09-29,Desk Lamp,Furniture,West,Online,4,184.53,10,664.31
+ORD10298,2026-01-25,Backpack,Accessories,North,Marketplace,3,208.09,0,624.27
+ORD10299,2025-07-15,Smart Watch,Electronics,South,Retail Store,1,118.64,5,112.71
+ORD10300,2026-02-25,Protein Powder,Fitness,North,Marketplace,8,220.11,15,1496.75
+ORD10301,2026-06-16,Yoga Mat,Fitness,West,Marketplace,4,146.81,15,499.15
+ORD10302,2025-11-18,Office Chair,Furniture,East,Marketplace,3,123.02,10,332.15
+ORD10303,2025-09-28,Blender,Home & Kitchen,East,Marketplace,8,60.18,0,481.44
+ORD10304,2025-08-19,Running Shoes,Fitness,South,Marketplace,5,196.23,15,833.98
+ORD10305,2025-11-21,Desk Lamp,Furniture,East,Retail Store,8,96.97,20,620.61
+ORD10306,2026-01-24,Smart Watch,Electronics,South,Retail Store,7,207.32,20,1160.99
+ORD10307,2025-10-22,Wireless Earbuds,Electronics,East,Marketplace,2,96.4,5,183.16
+ORD10308,2025-08-08,Desk Lamp,Furniture,Central,Marketplace,4,209.57,0,838.28
+ORD10309,2025-05-21,Running Shoes,Fitness,South,Online,2,159.68,10,287.42
+ORD10310,2026-06-28,Wireless Earbuds,Electronics,North,Retail Store,4,164.92,0,659.68
+ORD10311,2026-04-29,Blender,Home & Kitchen,North,Marketplace,2,175.08,0,350.16
+ORD10312,2026-02-21,Yoga Mat,Fitness,East,Retail Store,8,127.2,0,1017.6
+ORD10313,2025-03-02,Running Shoes,Fitness,Central,Marketplace,2,168.29,0,336.58
+ORD10314,2025-06-29,Wireless Earbuds,Electronics,North,Retail Store,7,222.33,0,1556.31
+ORD10315,2025-07-10,Desk Lamp,Furniture,East,Marketplace,5,221.03,0,1105.15
+ORD10316,2025-04-20,Water Bottle,Accessories,Central,Marketplace,6,81.87,15,417.54
+ORD10317,2025-05-18,Desk Lamp,Furniture,North,Retail Store,8,79.12,20,506.37
+ORD10318,2026-04-15,Yoga Mat,Fitness,East,Retail Store,5,183.87,0,919.35
+ORD10319,2025-07-17,Water Bottle,Accessories,West,Retail Store,3,158.57,15,404.35
+ORD10320,2025-12-02,Backpack,Accessories,South,Online,2,109.2,0,218.4
+ORD10321,2025-11-28,Desk Lamp,Furniture,South,Retail Store,4,16.61,5,63.12
+ORD10322,2025-12-04,Running Shoes,Fitness,North,Retail Store,5,151.88,10,683.46
+ORD10323,2025-08-30,Blender,Home & Kitchen,East,Online,1,171.93,5,163.33
+ORD10324,2026-05-30,Office Chair,Furniture,East,Retail Store,5,177.22,15,753.18
+ORD10325,2025-08-15,Water Bottle,Accessories,South,Retail Store,4,239.98,5,911.92
+ORD10326,2026-01-18,Water Bottle,Accessories,Central,Marketplace,7,179.96,5,1196.73
+ORD10327,2025-09-11,Protein Powder,Fitness,East,Online,2,138.49,10,249.28
+ORD10328,2025-04-25,Water Bottle,Accessories,South,Marketplace,1,209.76,10,188.78
+ORD10329,2025-06-03,Backpack,Accessories,West,Online,3,92.11,10,248.7
+ORD10330,2026-05-16,Protein Powder,Fitness,North,Retail Store,2,226.24,5,429.86
+ORD10331,2026-06-10,Yoga Mat,Fitness,Central,Retail Store,7,122.35,0,856.45
+ORD10332,2025-01-23,Running Shoes,Fitness,South,Marketplace,7,74.8,0,523.6
+ORD10333,2025-02-16,Smart Watch,Electronics,Central,Online,7,95.96,0,671.72
+ORD10334,2026-04-29,Smart Watch,Electronics,South,Marketplace,1,82.47,0,82.47
+ORD10335,2026-01-19,Office Chair,Furniture,West,Online,7,120.41,5,800.73
+ORD10336,2025-05-17,Backpack,Accessories,West,Marketplace,6,42.88,10,231.55
+ORD10337,2025-08-17,Yoga Mat,Fitness,West,Marketplace,1,192.7,0,192.7
+ORD10338,2026-03-11,Backpack,Accessories,West,Retail Store,7,208.49,0,1459.43
+ORD10339,2025-10-10,Yoga Mat,Fitness,North,Online,4,235.29,15,799.99
+ORD10340,2025-01-17,Office Chair,Furniture,Central,Online,4,63.43,0,253.72
+ORD10341,2025-02-19,Desk Lamp,Furniture,West,Online,4,189.03,5,718.31
+ORD10342,2025-08-11,Backpack,Accessories,South,Marketplace,1,47.93,0,47.93
+ORD10343,2025-11-23,Water Bottle,Accessories,Central,Online,6,70.67,0,424.02
+ORD10344,2025-11-04,Office Chair,Furniture,South,Marketplace,5,29.33,10,131.98
+ORD10345,2026-05-23,Office Chair,Furniture,West,Marketplace,1,243.49,15,206.97
+ORD10346,2026-03-03,Blender,Home & Kitchen,South,Marketplace,7,50.07,5,332.97
+ORD10347,2025-09-04,Desk Lamp,Furniture,South,Retail Store,4,85.67,15,291.28
+ORD10348,2026-02-27,Wireless Earbuds,Electronics,West,Online,7,145.96,0,1021.72
+ORD10349,2025-07-28,Running Shoes,Fitness,East,Online,6,166.98,5,951.79
+ORD10350,2025-07-15,Backpack,Accessories,Central,Marketplace,1,78.09,15,66.38
+ORD10351,2025-03-16,Wireless Earbuds,Electronics,Central,Online,4,204.09,10,734.72
+ORD10352,2025-08-02,Desk Lamp,Furniture,South,Online,6,86.25,0,517.5
+ORD10353,2026-05-06,Smart Watch,Electronics,South,Retail Store,4,178.47,15,606.8
+ORD10354,2025-11-26,Protein Powder,Fitness,East,Retail Store,5,104.46,10,470.07
+ORD10355,2026-01-04,Running Shoes,Fitness,West,Retail Store,8,124.51,20,796.86
+ORD10356,2026-01-15,Protein Powder,Fitness,South,Marketplace,6,112.27,10,606.26
+ORD10357,2025-01-17,Yoga Mat,Fitness,Central,Marketplace,5,145.03,10,652.63
+ORD10358,2025-10-30,Office Chair,Furniture,West,Marketplace,3,61.11,0,183.33
+ORD10359,2026-05-27,Protein Powder,Fitness,West,Marketplace,6,75.47,20,362.26
+ORD10360,2026-04-17,Desk Lamp,Furniture,South,Online,3,187.2,0,561.6
+ORD10361,2026-05-16,Backpack,Accessories,North,Marketplace,3,230.47,10,622.27
+ORD10362,2025-03-18,Wireless Earbuds,Electronics,South,Marketplace,1,194.62,5,184.89
+ORD10363,2025-03-11,Protein Powder,Fitness,West,Retail Store,3,17.15,10,46.3
+ORD10364,2026-05-10,Wireless Earbuds,Electronics,Central,Retail Store,8,18.7,10,134.64
+ORD10365,2025-01-18,Wireless Earbuds,Electronics,North,Marketplace,5,140.9,0,704.5
+ORD10366,2025-07-03,Office Chair,Furniture,South,Online,2,230.74,10,415.33
+ORD10367,2026-06-24,Protein Powder,Fitness,West,Online,5,206.58,0,1032.9
+ORD10368,2026-02-20,Blender,Home & Kitchen,South,Retail Store,8,147.78,15,1004.9
+ORD10369,2025-02-02,Smart Watch,Electronics,Central,Retail Store,2,110.24,5,209.46
+ORD10370,2025-01-10,Wireless Earbuds,Electronics,West,Marketplace,3,34.43,20,82.63
+ORD10371,2025-04-08,Blender,Home & Kitchen,Central,Retail Store,1,69.0,20,55.2
+ORD10372,2025-02-17,Running Shoes,Fitness,Central,Marketplace,2,175.84,0,351.68
+ORD10373,2025-07-03,Wireless Earbuds,Electronics,Central,Online,6,18.68,0,112.08
+ORD10374,2025-03-20,Office Chair,Furniture,Central,Retail Store,5,53.18,0,265.9
+ORD10375,2025-12-06,Backpack,Accessories,North,Marketplace,7,192.57,0,1347.99
+ORD10376,2025-02-24,Blender,Home & Kitchen,North,Retail Store,2,117.72,20,188.35
+ORD10377,2026-02-11,Water Bottle,Accessories,West,Retail Store,6,21.96,0,131.76
+ORD10378,2025-12-31,Protein Powder,Fitness,Central,Marketplace,7,116.48,15,693.06
+ORD10379,2025-03-29,Office Chair,Furniture,North,Online,5,202.54,15,860.79
+ORD10380,2025-06-07,Running Shoes,Fitness,South,Marketplace,7,182.24,15,1084.33
+ORD10381,2025-11-21,Office Chair,Furniture,East,Retail Store,6,40.04,0,240.24
+ORD10382,2025-10-04,Blender,Home & Kitchen,West,Retail Store,2,46.14,0,92.28
+ORD10383,2026-06-09,Backpack,Accessories,East,Marketplace,7,39.27,0,274.89
+ORD10384,2025-11-29,Smart Watch,Electronics,West,Online,7,17.9,5,119.03
+ORD10385,2025-09-06,Backpack,Accessories,South,Retail Store,3,176.05,0,528.15
+ORD10386,2025-10-02,Running Shoes,Fitness,West,Retail Store,8,49.29,0,394.32
+ORD10387,2025-11-03,Office Chair,Furniture,East,Online,8,198.93,0,1591.44
+ORD10388,2025-07-20,Desk Lamp,Furniture,North,Retail Store,8,40.14,0,321.12
+ORD10389,2026-01-25,Blender,Home & Kitchen,Central,Online,6,118.45,5,675.16
+ORD10390,2025-11-25,Running Shoes,Fitness,West,Retail Store,4,127.57,0,510.28
+ORD10391,2026-05-18,Running Shoes,Fitness,West,Retail Store,4,91.58,0,366.32
+ORD10392,2025-07-24,Smart Watch,Electronics,North,Marketplace,3,175.2,10,473.04
+ORD10393,2025-08-03,Desk Lamp,Furniture,North,Retail Store,8,202.46,20,1295.74
+ORD10394,2025-05-23,Desk Lamp,Furniture,South,Marketplace,5,71.87,15,305.45
+ORD10395,2026-01-22,Office Chair,Furniture,West,Marketplace,2,120.53,10,216.95
+ORD10396,2026-06-03,Office Chair,Furniture,East,Marketplace,7,142.76,20,799.46
+ORD10397,2025-03-29,Backpack,Accessories,East,Online,2,195.7,15,332.69
+ORD10398,2025-02-15,Water Bottle,Accessories,West,Online,7,242.2,0,1695.4
+ORD10399,2025-04-11,Wireless Earbuds,Electronics,Central,Marketplace,5,67.17,15,285.47
+ORD10400,2025-08-15,Water Bottle,Accessories,Central,Marketplace,8,102.92,5,782.19
+ORD10401,2025-06-04,Backpack,Accessories,North,Retail Store,6,249.46,5,1421.92
+ORD10402,2025-03-29,Office Chair,Furniture,South,Retail Store,2,210.36,15,357.61
+ORD10403,2025-12-18,Running Shoes,Fitness,West,Retail Store,8,199.3,10,1434.96
+ORD10404,2025-04-10,Desk Lamp,Furniture,East,Online,8,184.67,5,1403.49
+ORD10405,2025-02-15,Running Shoes,Fitness,North,Marketplace,2,20.31,0,40.62
+ORD10406,2025-09-07,Yoga Mat,Fitness,Central,Retail Store,3,144.7,0,434.1
+ORD10407,2025-08-26,Desk Lamp,Furniture,West,Retail Store,7,162.99,0,1140.93
+ORD10408,2025-07-22,Wireless Earbuds,Electronics,North,Marketplace,8,154.17,5,1171.69
+ORD10409,2025-07-30,Protein Powder,Fitness,North,Marketplace,5,191.8,20,767.2
+ORD10410,2025-07-11,Smart Watch,Electronics,North,Retail Store,6,91.61,5,522.18
+ORD10411,2026-06-25,Desk Lamp,Furniture,West,Marketplace,6,155.29,10,838.57
+ORD10412,2025-12-23,Smart Watch,Electronics,South,Marketplace,6,213.7,10,1153.98
+ORD10413,2025-03-28,Running Shoes,Fitness,East,Online,3,88.6,0,265.8
+ORD10414,2026-01-18,Yoga Mat,Fitness,Central,Online,3,135.04,5,384.86
+ORD10415,2026-01-28,Water Bottle,Accessories,Central,Marketplace,7,58.65,15,348.97
+ORD10416,2025-06-20,Yoga Mat,Fitness,East,Retail Store,8,82.88,0,663.04
+ORD10417,2025-02-24,Water Bottle,Accessories,South,Online,6,238.68,5,1360.48
+ORD10418,2026-06-02,Office Chair,Furniture,West,Marketplace,8,111.15,5,844.74
+ORD10419,2026-05-16,Desk Lamp,Furniture,South,Retail Store,3,34.43,0,103.29
+ORD10420,2025-10-09,Wireless Earbuds,Electronics,West,Marketplace,4,141.34,0,565.36
+ORD10421,2026-06-08,Desk Lamp,Furniture,Central,Retail Store,2,149.59,0,299.18
+ORD10422,2025-02-12,Backpack,Accessories,North,Marketplace,8,143.39,5,1089.76
+ORD10423,2025-11-01,Protein Powder,Fitness,North,Retail Store,1,120.69,0,120.69
+ORD10424,2025-08-31,Smart Watch,Electronics,East,Marketplace,4,205.52,10,739.87
+ORD10425,2026-03-15,Water Bottle,Accessories,South,Online,3,159.8,20,383.52
+ORD10426,2025-12-26,Wireless Earbuds,Electronics,East,Marketplace,5,155.26,0,776.3
+ORD10427,2025-10-24,Running Shoes,Fitness,North,Online,5,238.81,10,1074.64
+ORD10428,2025-03-02,Office Chair,Furniture,South,Online,5,218.76,0,1093.8
+ORD10429,2025-11-26,Yoga Mat,Fitness,West,Retail Store,4,193.95,15,659.43
+ORD10430,2025-10-03,Yoga Mat,Fitness,North,Retail Store,7,103.17,0,722.19
+ORD10431,2025-10-12,Backpack,Accessories,East,Marketplace,6,121.85,5,694.54
+ORD10432,2025-04-06,Wireless Earbuds,Electronics,East,Online,8,164.19,15,1116.49
+ORD10433,2026-02-12,Backpack,Accessories,South,Retail Store,4,242.51,20,776.03
+ORD10434,2025-11-27,Running Shoes,Fitness,South,Marketplace,5,94.37,10,424.67
+ORD10435,2025-12-18,Desk Lamp,Furniture,West,Online,1,25.8,15,21.93
+ORD10436,2025-06-11,Smart Watch,Electronics,South,Marketplace,8,122.28,5,929.33
+ORD10437,2025-11-06,Yoga Mat,Fitness,North,Marketplace,3,220.49,0,661.47
+ORD10438,2025-09-14,Blender,Home & Kitchen,South,Online,2,102.38,15,174.05
+ORD10439,2025-11-09,Office Chair,Furniture,North,Online,4,115.87,0,463.48
+ORD10440,2026-05-04,Protein Powder,Fitness,Central,Marketplace,2,46.18,0,92.36
+ORD10441,2025-01-10,Desk Lamp,Furniture,North,Retail Store,1,178.47,20,142.78
+ORD10442,2026-05-05,Yoga Mat,Fitness,North,Online,2,68.8,0,137.6
+ORD10443,2026-01-12,Blender,Home & Kitchen,South,Marketplace,5,47.23,20,188.92
+ORD10444,2025-03-12,Yoga Mat,Fitness,West,Retail Store,1,158.43,0,158.43
+ORD10445,2025-06-05,Protein Powder,Fitness,South,Online,7,159.78,5,1062.54
+ORD10446,2025-05-24,Smart Watch,Electronics,East,Retail Store,2,153.55,5,291.75
+ORD10447,2025-05-24,Blender,Home & Kitchen,South,Marketplace,4,80.09,0,320.36
+ORD10448,2025-10-19,Water Bottle,Accessories,East,Online,1,214.25,15,182.11
+ORD10449,2026-06-06,Backpack,Accessories,North,Online,4,190.74,0,762.96
+ORD10450,2026-01-31,Desk Lamp,Furniture,Central,Online,2,71.65,15,121.81
+ORD10451,2025-01-13,Backpack,Accessories,West,Marketplace,6,234.47,0,1406.82
+ORD10452,2026-01-10,Office Chair,Furniture,North,Online,3,194.24,20,466.18
+ORD10453,2025-03-11,Water Bottle,Accessories,North,Retail Store,1,76.61,0,76.61
+ORD10454,2025-10-21,Backpack,Accessories,North,Marketplace,7,114.54,5,761.69
+ORD10455,2025-06-06,Backpack,Accessories,Central,Online,5,34.65,0,173.25
+ORD10456,2025-12-01,Yoga Mat,Fitness,North,Retail Store,7,152.81,20,855.74
+ORD10457,2025-09-02,Office Chair,Furniture,North,Retail Store,1,72.45,5,68.83
+ORD10458,2025-02-26,Water Bottle,Accessories,South,Online,5,171.53,15,729.0
+ORD10459,2025-05-21,Wireless Earbuds,Electronics,Central,Marketplace,1,53.5,0,53.5
+ORD10460,2025-06-20,Running Shoes,Fitness,East,Marketplace,6,44.83,20,215.18
+ORD10461,2025-01-31,Smart Watch,Electronics,Central,Online,6,204.67,0,1228.02
+ORD10462,2025-03-20,Running Shoes,Fitness,North,Retail Store,8,121.97,0,975.76
+ORD10463,2025-06-20,Water Bottle,Accessories,North,Marketplace,6,51.97,20,249.46
+ORD10464,2025-08-22,Smart Watch,Electronics,North,Online,1,25.35,20,20.28
+ORD10465,2026-04-29,Wireless Earbuds,Electronics,South,Online,6,105.0,0,630.0
+ORD10466,2026-03-06,Backpack,Accessories,East,Retail Store,4,90.62,5,344.36
+ORD10467,2026-01-17,Smart Watch,Electronics,South,Online,2,132.98,0,265.96
+ORD10468,2025-02-17,Backpack,Accessories,East,Retail Store,7,31.2,5,207.48
+ORD10469,2025-03-30,Blender,Home & Kitchen,East,Marketplace,8,16.87,0,134.96
+ORD10470,2025-09-06,Running Shoes,Fitness,South,Marketplace,8,101.54,5,771.7
+ORD10471,2025-09-09,Backpack,Accessories,North,Online,3,16.5,5,47.02
+ORD10472,2025-12-21,Backpack,Accessories,West,Marketplace,1,238.48,0,238.48
+ORD10473,2025-04-17,Running Shoes,Fitness,West,Retail Store,4,139.51,0,558.04
+ORD10474,2025-05-26,Wireless Earbuds,Electronics,Central,Retail Store,5,36.86,0,184.3
+ORD10475,2026-04-15,Blender,Home & Kitchen,South,Marketplace,2,151.48,10,272.66
+ORD10476,2025-03-18,Office Chair,Furniture,South,Retail Store,1,117.22,0,117.22
+ORD10477,2025-11-19,Running Shoes,Fitness,East,Retail Store,7,179.67,15,1069.04
+ORD10478,2025-10-06,Desk Lamp,Furniture,South,Marketplace,4,32.55,0,130.2
+ORD10479,2025-06-09,Smart Watch,Electronics,East,Retail Store,2,53.63,5,101.9
+ORD10480,2026-01-02,Smart Watch,Electronics,East,Online,4,121.2,5,460.56
+ORD10481,2025-06-11,Smart Watch,Electronics,Central,Online,5,209.2,15,889.1
+ORD10482,2025-12-02,Protein Powder,Fitness,East,Retail Store,3,36.44,0,109.32
+ORD10483,2025-02-20,Backpack,Accessories,North,Retail Store,5,76.14,0,380.7
+ORD10484,2025-09-13,Desk Lamp,Furniture,South,Online,2,123.58,20,197.73
+ORD10485,2025-03-05,Wireless Earbuds,Electronics,West,Retail Store,4,45.72,20,146.3
+ORD10486,2025-09-23,Smart Watch,Electronics,South,Marketplace,2,20.12,0,40.24
+ORD10487,2025-05-12,Desk Lamp,Furniture,East,Online,2,227.69,20,364.3
+ORD10488,2026-04-18,Wireless Earbuds,Electronics,West,Marketplace,1,54.48,10,49.03
+ORD10489,2026-05-24,Office Chair,Furniture,South,Retail Store,1,104.94,5,99.69
+ORD10490,2025-07-11,Protein Powder,Fitness,North,Marketplace,5,80.77,0,403.85
+ORD10491,2025-09-09,Water Bottle,Accessories,West,Online,5,132.24,10,595.08
+ORD10492,2025-10-14,Smart Watch,Electronics,Central,Online,7,47.25,0,330.75
+ORD10493,2025-01-20,Backpack,Accessories,West,Marketplace,7,198.75,0,1391.25
+ORD10494,2025-12-19,Desk Lamp,Furniture,North,Retail Store,6,106.27,0,637.62
+ORD10495,2025-08-13,Water Bottle,Accessories,East,Online,1,225.5,20,180.4
+ORD10496,2026-06-27,Desk Lamp,Furniture,South,Online,6,195.21,0,1171.26
+ORD10497,2025-09-04,Protein Powder,Fitness,North,Online,5,140.42,20,561.68
+ORD10498,2026-02-02,Water Bottle,Accessories,South,Online,6,234.77,20,1126.9
+ORD10499,2025-11-22,Protein Powder,Fitness,East,Marketplace,6,229.79,0,1378.74
+ORD10500,2025-05-26,Water Bottle,Accessories,West,Marketplace,4,211.62,20,677.18
+ORD10501,2025-06-29,Running Shoes,Fitness,South,Marketplace,8,23.92,0,191.36
+ORD10502,2025-01-21,Protein Powder,Fitness,South,Online,8,15.16,10,109.15
+ORD10503,2025-07-01,Blender,Home & Kitchen,Central,Marketplace,6,29.0,0,174.0
+ORD10504,2025-04-24,Yoga Mat,Fitness,West,Marketplace,6,240.73,0,1444.38
+ORD10505,2025-12-11,Smart Watch,Electronics,West,Marketplace,5,90.81,0,454.05
+ORD10506,2025-11-21,Desk Lamp,Furniture,Central,Retail Store,3,181.19,10,489.21
+ORD10507,2025-06-29,Protein Powder,Fitness,East,Online,7,87.1,15,518.24
+ORD10508,2025-01-02,Yoga Mat,Fitness,Central,Online,7,214.93,20,1203.61
+ORD10509,2025-11-22,Yoga Mat,Fitness,West,Online,4,165.32,0,661.28
+ORD10510,2025-03-21,Blender,Home & Kitchen,South,Marketplace,4,96.5,0,386.0
+ORD10511,2025-12-10,Smart Watch,Electronics,South,Marketplace,8,17.68,0,141.44
+ORD10512,2025-12-25,Smart Watch,Electronics,North,Online,5,199.95,15,849.79
+ORD10513,2026-03-25,Office Chair,Furniture,West,Retail Store,7,242.74,5,1614.22
+ORD10514,2026-01-20,Blender,Home & Kitchen,Central,Marketplace,2,209.77,20,335.63
+ORD10515,2025-06-16,Protein Powder,Fitness,North,Retail Store,8,32.32,20,206.85
+ORD10516,2025-11-23,Wireless Earbuds,Electronics,East,Online,5,238.64,0,1193.2
+ORD10517,2025-06-14,Office Chair,Furniture,East,Marketplace,2,143.56,0,287.12
+ORD10518,2026-05-10,Water Bottle,Accessories,South,Marketplace,1,116.36,15,98.91
+ORD10519,2025-06-10,Office Chair,Furniture,South,Retail Store,1,38.8,0,38.8
+ORD10520,2025-09-29,Backpack,Accessories,North,Retail Store,5,84.89,0,424.45
+ORD10521,2026-05-18,Water Bottle,Accessories,West,Online,3,27.81,0,83.43
+ORD10522,2026-05-07,Running Shoes,Fitness,South,Marketplace,4,37.79,0,151.16
+ORD10523,2025-03-25,Running Shoes,Fitness,West,Retail Store,8,213.29,0,1706.32
+ORD10524,2025-09-29,Desk Lamp,Furniture,South,Retail Store,2,165.84,5,315.1
+ORD10525,2026-01-14,Office Chair,Furniture,West,Retail Store,3,119.76,0,359.28
+ORD10526,2025-08-20,Running Shoes,Fitness,North,Online,5,147.6,0,738.0
+ORD10527,2026-02-28,Blender,Home & Kitchen,West,Marketplace,4,145.1,20,464.32
+ORD10528,2026-05-02,Office Chair,Furniture,West,Marketplace,4,126.92,0,507.68
+ORD10529,2026-05-30,Wireless Earbuds,Electronics,West,Online,3,43.27,20,103.85
+ORD10530,2025-08-05,Yoga Mat,Fitness,North,Marketplace,4,44.65,5,169.67
+ORD10531,2025-07-26,Office Chair,Furniture,East,Marketplace,3,211.02,0,633.06
+ORD10532,2025-03-31,Smart Watch,Electronics,East,Retail Store,7,145.75,10,918.23
+ORD10533,2026-04-15,Backpack,Accessories,Central,Marketplace,1,199.84,10,179.86
+ORD10534,2025-04-26,Office Chair,Furniture,Central,Marketplace,7,50.17,10,316.07
+ORD10535,2025-04-19,Smart Watch,Electronics,Central,Retail Store,2,199.65,20,319.44
+ORD10536,2025-09-28,Office Chair,Furniture,Central,Retail Store,7,168.88,10,1063.94
+ORD10537,2025-06-26,Wireless Earbuds,Electronics,Central,Marketplace,5,109.7,10,493.65
+ORD10538,2025-02-09,Office Chair,Furniture,South,Online,7,224.05,0,1568.35
+ORD10539,2025-10-03,Desk Lamp,Furniture,East,Retail Store,6,19.75,20,94.8
+ORD10540,2026-05-19,Running Shoes,Fitness,South,Retail Store,2,243.54,0,487.08
+ORD10541,2025-11-25,Desk Lamp,Furniture,North,Online,5,186.27,10,838.22
+ORD10542,2025-08-05,Desk Lamp,Furniture,Central,Retail Store,7,189.12,20,1059.07
+ORD10543,2026-06-12,Wireless Earbuds,Electronics,Central,Retail Store,3,30.42,15,77.57
+ORD10544,2026-06-21,Yoga Mat,Fitness,South,Online,1,55.83,20,44.66
+ORD10545,2025-02-03,Protein Powder,Fitness,South,Retail Store,8,26.88,0,215.04
+ORD10546,2026-04-21,Blender,Home & Kitchen,North,Online,7,164.32,0,1150.24
+ORD10547,2026-05-16,Blender,Home & Kitchen,West,Marketplace,8,56.73,20,363.07
+ORD10548,2025-12-25,Backpack,Accessories,North,Retail Store,6,53.43,0,320.58
+ORD10549,2026-01-31,Wireless Earbuds,Electronics,South,Online,1,53.28,10,47.95
+ORD10550,2025-07-31,Protein Powder,Fitness,North,Marketplace,5,168.12,10,756.54
+ORD10551,2026-05-01,Wireless Earbuds,Electronics,North,Online,3,167.13,10,451.25
+ORD10552,2025-11-09,Running Shoes,Fitness,East,Retail Store,5,114.59,5,544.3
+ORD10553,2025-08-12,Running Shoes,Fitness,Central,Retail Store,8,86.0,10,619.2
+ORD10554,2025-04-15,Water Bottle,Accessories,East,Marketplace,1,135.21,15,114.93
+ORD10555,2025-10-17,Water Bottle,Accessories,North,Retail Store,5,175.84,5,835.24
+ORD10556,2025-11-29,Running Shoes,Fitness,East,Online,5,76.37,15,324.57
+ORD10557,2026-06-14,Yoga Mat,Fitness,Central,Retail Store,4,226.43,20,724.58
+ORD10558,2025-05-24,Blender,Home & Kitchen,East,Retail Store,1,169.02,0,169.02
+ORD10559,2026-02-02,Office Chair,Furniture,South,Retail Store,1,152.01,10,136.81
+ORD10560,2026-05-03,Protein Powder,Fitness,South,Marketplace,6,134.22,20,644.26
+ORD10561,2025-07-05,Backpack,Accessories,East,Marketplace,5,37.94,0,189.7
+ORD10562,2025-07-07,Backpack,Accessories,East,Online,6,168.79,0,1012.74
+ORD10563,2026-03-07,Running Shoes,Fitness,East,Retail Store,6,102.35,10,552.69
+ORD10564,2026-04-27,Smart Watch,Electronics,Central,Marketplace,1,218.6,10,196.74
+ORD10565,2026-04-29,Smart Watch,Electronics,West,Marketplace,4,132.61,20,424.35
+ORD10566,2026-02-28,Running Shoes,Fitness,South,Online,1,219.65,0,219.65
+ORD10567,2026-02-24,Blender,Home & Kitchen,South,Online,8,48.66,20,311.42
+ORD10568,2025-12-07,Desk Lamp,Furniture,North,Retail Store,3,88.65,0,265.95
+ORD10569,2025-08-03,Running Shoes,Fitness,West,Online,3,150.43,0,451.29
+ORD10570,2026-03-21,Yoga Mat,Fitness,West,Online,7,109.8,5,730.17
+ORD10571,2025-07-24,Wireless Earbuds,Electronics,Central,Online,6,238.27,0,1429.62
+ORD10572,2025-01-05,Wireless Earbuds,Electronics,East,Online,4,68.17,0,272.68
+ORD10573,2026-01-28,Smart Watch,Electronics,North,Retail Store,5,54.25,20,217.0
+ORD10574,2026-04-12,Running Shoes,Fitness,South,Retail Store,6,116.91,15,596.24
+ORD10575,2026-01-03,Desk Lamp,Furniture,West,Online,4,53.75,20,172.0
+ORD10576,2025-08-18,Protein Powder,Fitness,Central,Marketplace,3,64.63,0,193.89
+ORD10577,2025-05-07,Yoga Mat,Fitness,North,Retail Store,6,182.11,20,874.13
+ORD10578,2025-02-19,Running Shoes,Fitness,North,Online,1,170.56,15,144.98
+ORD10579,2026-03-03,Smart Watch,Electronics,East,Retail Store,8,104.36,10,751.39
+ORD10580,2025-07-30,Yoga Mat,Fitness,North,Marketplace,1,85.76,15,72.9
+ORD10581,2025-10-04,Backpack,Accessories,Central,Marketplace,3,113.42,0,340.26
+ORD10582,2025-05-01,Water Bottle,Accessories,West,Online,5,41.79,0,208.95
+ORD10583,2025-07-24,Water Bottle,Accessories,East,Marketplace,5,210.4,0,1052.0
+ORD10584,2025-10-30,Office Chair,Furniture,South,Marketplace,3,24.26,5,69.14
+ORD10585,2025-12-05,Desk Lamp,Furniture,North,Online,4,15.64,15,53.18
+ORD10586,2026-05-21,Water Bottle,Accessories,Central,Online,3,238.12,20,571.49
+ORD10587,2025-09-20,Smart Watch,Electronics,East,Retail Store,4,122.34,0,489.36
+ORD10588,2025-04-13,Wireless Earbuds,Electronics,East,Retail Store,3,220.42,20,529.01
+ORD10589,2026-03-13,Blender,Home & Kitchen,North,Online,2,37.32,20,59.71
+ORD10590,2025-06-24,Yoga Mat,Fitness,Central,Retail Store,6,99.02,5,564.41
+ORD10591,2026-01-17,Smart Watch,Electronics,West,Retail Store,6,57.97,5,330.43
+ORD10592,2026-01-30,Running Shoes,Fitness,South,Online,8,202.98,15,1380.26
+ORD10593,2025-03-02,Yoga Mat,Fitness,West,Marketplace,3,39.37,10,106.3
+ORD10594,2025-07-05,Desk Lamp,Furniture,North,Marketplace,7,198.1,10,1248.03
+ORD10595,2026-05-10,Yoga Mat,Fitness,West,Online,8,41.54,5,315.7
+ORD10596,2025-09-25,Smart Watch,Electronics,Central,Marketplace,6,17.9,20,85.92
+ORD10597,2025-08-18,Water Bottle,Accessories,Central,Online,6,136.99,15,698.65
+ORD10598,2025-09-12,Office Chair,Furniture,West,Online,8,96.25,15,654.5
+ORD10599,2025-02-25,Backpack,Accessories,Central,Retail Store,1,166.2,0,166.2
+ORD10600,2025-06-19,Desk Lamp,Furniture,South,Retail Store,2,191.59,0,383.18
+ORD10601,2025-02-21,Running Shoes,Fitness,West,Online,4,144.37,5,548.61
+ORD10602,2026-04-16,Smart Watch,Electronics,North,Retail Store,8,203.3,5,1545.08
+ORD10603,2025-11-20,Desk Lamp,Furniture,North,Online,2,245.46,15,417.28
+ORD10604,2026-02-27,Office Chair,Furniture,North,Marketplace,1,145.93,0,145.93
+ORD10605,2025-11-08,Water Bottle,Accessories,East,Retail Store,4,168.83,5,641.55
+ORD10606,2025-08-17,Wireless Earbuds,Electronics,Central,Marketplace,8,93.01,20,595.26
+ORD10607,2026-01-08,Desk Lamp,Furniture,South,Online,8,41.8,20,267.52
+ORD10608,2025-12-30,Blender,Home & Kitchen,North,Online,5,143.71,0,718.55
+ORD10609,2026-05-20,Yoga Mat,Fitness,West,Online,3,208.13,15,530.73
+ORD10610,2025-07-20,Running Shoes,Fitness,West,Online,4,43.38,20,138.82
+ORD10611,2025-07-15,Desk Lamp,Furniture,North,Marketplace,6,40.32,5,229.82
+ORD10612,2025-05-07,Water Bottle,Accessories,Central,Online,8,122.49,10,881.93
+ORD10613,2025-01-05,Desk Lamp,Furniture,Central,Retail Store,1,145.01,5,137.76
+ORD10614,2025-07-01,Backpack,Accessories,North,Retail Store,3,186.67,0,560.01
+ORD10615,2025-11-26,Water Bottle,Accessories,South,Retail Store,7,113.39,10,714.36
+ORD10616,2025-12-18,Office Chair,Furniture,South,Retail Store,5,121.42,0,607.1
+ORD10617,2026-06-09,Water Bottle,Accessories,East,Marketplace,5,213.12,10,959.04
+ORD10618,2025-08-11,Backpack,Accessories,East,Marketplace,4,64.28,15,218.55
+ORD10619,2025-05-16,Blender,Home & Kitchen,East,Marketplace,3,133.41,15,340.2
+ORD10620,2025-12-27,Smart Watch,Electronics,West,Marketplace,8,151.96,15,1033.33
+ORD10621,2025-10-20,Backpack,Accessories,North,Online,7,204.95,10,1291.18
+ORD10622,2025-05-29,Office Chair,Furniture,East,Online,1,172.51,0,172.51
+ORD10623,2025-09-14,Running Shoes,Fitness,East,Online,3,212.25,15,541.24
+ORD10624,2025-02-03,Backpack,Accessories,Central,Marketplace,6,206.3,0,1237.8
+ORD10625,2025-08-18,Backpack,Accessories,East,Marketplace,7,70.83,20,396.65
+ORD10626,2026-01-26,Wireless Earbuds,Electronics,East,Marketplace,7,112.89,20,632.18
+ORD10627,2025-01-14,Wireless Earbuds,Electronics,West,Online,5,62.73,20,250.92
+ORD10628,2025-07-21,Blender,Home & Kitchen,North,Online,4,84.13,0,336.52
+ORD10629,2026-06-11,Yoga Mat,Fitness,East,Marketplace,2,103.64,5,196.92
+ORD10630,2025-05-14,Running Shoes,Fitness,North,Retail Store,3,152.24,0,456.72
+ORD10631,2025-06-08,Desk Lamp,Furniture,Central,Online,1,51.12,0,51.12
+ORD10632,2025-11-05,Water Bottle,Accessories,East,Online,8,200.63,10,1444.54
+ORD10633,2026-06-23,Blender,Home & Kitchen,North,Marketplace,4,239.89,10,863.6
+ORD10634,2026-03-02,Yoga Mat,Fitness,South,Marketplace,7,36.61,0,256.27
+ORD10635,2025-12-06,Blender,Home & Kitchen,Central,Marketplace,6,83.99,20,403.15
+ORD10636,2025-01-10,Desk Lamp,Furniture,South,Marketplace,2,172.2,5,327.18
+ORD10637,2025-09-07,Water Bottle,Accessories,West,Online,1,175.4,0,175.4
+ORD10638,2025-09-20,Office Chair,Furniture,East,Marketplace,5,20.81,10,93.64
+ORD10639,2026-04-02,Backpack,Accessories,South,Retail Store,8,25.31,15,172.11
+ORD10640,2025-03-26,Backpack,Accessories,Central,Marketplace,2,54.34,20,86.94
+ORD10641,2025-03-09,Wireless Earbuds,Electronics,South,Marketplace,4,172.53,20,552.1
+ORD10642,2025-04-17,Office Chair,Furniture,West,Marketplace,4,141.37,15,480.66
+ORD10643,2025-06-07,Smart Watch,Electronics,North,Online,1,122.92,0,122.92
+ORD10644,2025-02-25,Smart Watch,Electronics,North,Marketplace,3,201.64,10,544.43
+ORD10645,2025-09-22,Protein Powder,Fitness,West,Retail Store,7,106.19,15,631.83
+ORD10646,2025-01-18,Blender,Home & Kitchen,North,Marketplace,7,173.23,10,1091.35
+ORD10647,2025-03-06,Water Bottle,Accessories,East,Marketplace,1,179.71,0,179.71
+ORD10648,2025-10-24,Smart Watch,Electronics,West,Retail Store,5,157.54,0,787.7
+ORD10649,2025-02-01,Office Chair,Furniture,South,Marketplace,8,51.74,0,413.92
+ORD10650,2025-10-30,Office Chair,Furniture,East,Online,3,85.04,20,204.1
+ORD10651,2025-05-25,Backpack,Accessories,Central,Retail Store,2,24.82,10,44.68
+ORD10652,2025-03-29,Backpack,Accessories,East,Online,5,64.36,15,273.53
+ORD10653,2026-06-09,Office Chair,Furniture,Central,Retail Store,3,52.82,0,158.46
+ORD10654,2025-04-28,Protein Powder,Fitness,North,Marketplace,3,172.68,10,466.24
+ORD10655,2025-03-16,Desk Lamp,Furniture,North,Online,5,172.85,0,864.25
+ORD10656,2026-05-14,Water Bottle,Accessories,South,Online,6,98.93,15,504.54
+ORD10657,2025-03-13,Running Shoes,Fitness,East,Marketplace,4,89.68,5,340.78
+ORD10658,2025-06-06,Running Shoes,Fitness,South,Online,6,204.81,5,1167.42
+ORD10659,2025-09-10,Blender,Home & Kitchen,West,Retail Store,4,182.37,15,620.06
+ORD10660,2025-05-18,Blender,Home & Kitchen,West,Retail Store,6,221.3,5,1261.41
+ORD10661,2026-05-14,Running Shoes,Fitness,North,Retail Store,2,56.31,10,101.36
+ORD10662,2025-07-21,Yoga Mat,Fitness,North,Marketplace,5,187.38,15,796.37
+ORD10663,2025-01-20,Smart Watch,Electronics,West,Marketplace,1,205.97,10,185.37
+ORD10664,2025-02-07,Protein Powder,Fitness,West,Marketplace,5,142.72,10,642.24
+ORD10665,2026-01-10,Yoga Mat,Fitness,Central,Marketplace,7,67.48,20,377.89
+ORD10666,2025-05-18,Running Shoes,Fitness,West,Retail Store,8,132.76,0,1062.08
+ORD10667,2025-01-11,Backpack,Accessories,Central,Marketplace,4,214.28,20,685.7
+ORD10668,2026-06-11,Yoga Mat,Fitness,Central,Marketplace,3,119.86,0,359.58
+ORD10669,2026-05-11,Yoga Mat,Fitness,West,Online,6,24.5,20,117.6
+ORD10670,2025-09-28,Smart Watch,Electronics,South,Marketplace,6,69.99,15,356.95
+ORD10671,2026-02-02,Blender,Home & Kitchen,North,Marketplace,8,230.71,0,1845.68
+ORD10672,2025-04-16,Blender,Home & Kitchen,Central,Marketplace,5,211.19,0,1055.95
+ORD10673,2025-06-28,Water Bottle,Accessories,Central,Marketplace,7,168.61,0,1180.27
+ORD10674,2026-06-14,Smart Watch,Electronics,Central,Retail Store,5,103.44,0,517.2
+ORD10675,2025-12-20,Blender,Home & Kitchen,North,Marketplace,8,201.27,10,1449.14
+ORD10676,2026-03-27,Yoga Mat,Fitness,East,Online,3,69.05,10,186.43
+ORD10677,2025-07-11,Yoga Mat,Fitness,North,Marketplace,3,100.12,15,255.31
+ORD10678,2026-03-01,Protein Powder,Fitness,West,Retail Store,6,184.26,5,1050.28
+ORD10679,2025-06-15,Protein Powder,Fitness,South,Marketplace,7,20.27,0,141.89
+ORD10680,2025-06-14,Water Bottle,Accessories,Central,Online,3,162.94,0,488.82
+ORD10681,2025-06-20,Wireless Earbuds,Electronics,West,Marketplace,5,231.78,10,1043.01
+ORD10682,2025-01-20,Water Bottle,Accessories,West,Marketplace,5,237.6,0,1188.0
+ORD10683,2026-05-09,Desk Lamp,Furniture,Central,Online,3,66.55,5,189.67
+ORD10684,2025-07-06,Water Bottle,Accessories,East,Retail Store,5,54.41,15,231.24
+ORD10685,2025-03-12,Water Bottle,Accessories,North,Online,4,103.88,0,415.52
+ORD10686,2026-06-20,Protein Powder,Fitness,North,Online,7,209.23,10,1318.15
+ORD10687,2025-02-09,Desk Lamp,Furniture,South,Marketplace,2,36.9,15,62.73
+ORD10688,2025-01-02,Backpack,Accessories,North,Marketplace,7,137.68,0,963.76
+ORD10689,2026-03-16,Backpack,Accessories,West,Retail Store,4,235.53,5,895.01
+ORD10690,2025-04-11,Water Bottle,Accessories,South,Online,7,46.46,5,308.96
+ORD10691,2026-02-23,Running Shoes,Fitness,North,Marketplace,5,59.42,15,252.54
+ORD10692,2025-05-01,Backpack,Accessories,East,Retail Store,1,103.13,0,103.13
+ORD10693,2025-04-20,Blender,Home & Kitchen,East,Retail Store,3,115.13,10,310.85
+ORD10694,2026-03-10,Backpack,Accessories,West,Online,6,158.79,15,809.83
+ORD10695,2026-05-10,Office Chair,Furniture,West,Retail Store,3,102.0,10,275.4
+ORD10696,2025-12-19,Running Shoes,Fitness,North,Marketplace,7,187.91,20,1052.3
+ORD10697,2026-04-03,Protein Powder,Fitness,West,Retail Store,3,38.57,10,104.14
+ORD10698,2025-02-23,Backpack,Accessories,North,Online,3,106.44,15,271.42
+ORD10699,2026-04-28,Yoga Mat,Fitness,South,Retail Store,7,35.71,0,249.97
+ORD10700,2025-02-08,Smart Watch,Electronics,Central,Marketplace,7,233.71,5,1554.17
+ORD10701,2025-10-21,Backpack,Accessories,South,Marketplace,1,237.24,20,189.79
+ORD10702,2026-03-26,Desk Lamp,Furniture,Central,Retail Store,1,62.4,15,53.04
+ORD10703,2025-02-04,Protein Powder,Fitness,North,Retail Store,4,159.57,15,542.54
+ORD10704,2025-01-01,Protein Powder,Fitness,West,Retail Store,3,35.41,0,106.23
+ORD10705,2026-02-20,Office Chair,Furniture,North,Online,4,136.67,15,464.68
+ORD10706,2025-10-19,Backpack,Accessories,East,Online,6,96.66,20,463.97
+ORD10707,2025-07-19,Water Bottle,Accessories,North,Retail Store,8,233.48,10,1681.06
+ORD10708,2026-02-21,Yoga Mat,Fitness,East,Retail Store,2,146.28,10,263.3
+ORD10709,2026-06-10,Smart Watch,Electronics,Central,Retail Store,5,220.89,20,883.56
+ORD10710,2026-01-22,Desk Lamp,Furniture,East,Retail Store,8,195.94,20,1254.02
+ORD10711,2025-01-29,Desk Lamp,Furniture,West,Marketplace,8,42.32,0,338.56
+ORD10712,2025-08-24,Protein Powder,Fitness,Central,Marketplace,6,111.92,0,671.52
+ORD10713,2025-09-27,Wireless Earbuds,Electronics,East,Online,4,82.51,5,313.54
+ORD10714,2025-07-02,Backpack,Accessories,Central,Retail Store,8,88.76,0,710.08
+ORD10715,2025-07-14,Yoga Mat,Fitness,South,Retail Store,8,188.22,0,1505.76
+ORD10716,2025-08-23,Protein Powder,Fitness,Central,Retail Store,4,211.21,20,675.87
+ORD10717,2025-04-20,Yoga Mat,Fitness,West,Marketplace,2,231.24,15,393.11
+ORD10718,2025-02-13,Wireless Earbuds,Electronics,West,Marketplace,8,102.23,0,817.84
+ORD10719,2026-05-18,Running Shoes,Fitness,East,Retail Store,3,246.33,10,665.09
+ORD10720,2025-05-12,Protein Powder,Fitness,West,Marketplace,1,138.55,5,131.62
+ORD10721,2026-05-30,Wireless Earbuds,Electronics,South,Retail Store,6,107.52,15,548.35
+ORD10722,2026-06-15,Smart Watch,Electronics,North,Marketplace,8,89.18,0,713.44
+ORD10723,2026-01-24,Protein Powder,Fitness,East,Online,2,91.48,10,164.66
+ORD10724,2025-09-27,Backpack,Accessories,East,Retail Store,4,78.31,10,281.92
+ORD10725,2026-05-26,Yoga Mat,Fitness,East,Retail Store,7,64.48,15,383.66
+ORD10726,2025-10-14,Office Chair,Furniture,Central,Marketplace,8,57.27,0,458.16
+ORD10727,2025-04-13,Protein Powder,Fitness,West,Retail Store,5,203.96,10,917.82
+ORD10728,2025-05-30,Protein Powder,Fitness,South,Retail Store,3,126.15,0,378.45
+ORD10729,2025-05-18,Desk Lamp,Furniture,East,Marketplace,6,199.55,0,1197.3
+ORD10730,2025-02-18,Water Bottle,Accessories,North,Online,7,38.26,0,267.82
+ORD10731,2026-05-03,Running Shoes,Fitness,East,Retail Store,2,120.72,0,241.44
+ORD10732,2025-09-21,Blender,Home & Kitchen,East,Marketplace,6,19.66,0,117.96
+ORD10733,2025-07-23,Water Bottle,Accessories,East,Retail Store,3,245.15,0,735.45
+ORD10734,2026-05-15,Backpack,Accessories,Central,Retail Store,8,224.06,5,1702.86
+ORD10735,2025-05-29,Desk Lamp,Furniture,West,Marketplace,3,165.54,0,496.62
+ORD10736,2026-02-19,Water Bottle,Accessories,South,Retail Store,2,33.59,0,67.18
+ORD10737,2025-10-26,Blender,Home & Kitchen,East,Retail Store,5,157.27,5,747.03
+ORD10738,2026-06-18,Blender,Home & Kitchen,North,Online,8,112.29,0,898.32
+ORD10739,2025-09-15,Protein Powder,Fitness,North,Online,2,64.48,5,122.51
+ORD10740,2026-04-30,Smart Watch,Electronics,Central,Online,1,21.2,5,20.14
+ORD10741,2025-09-26,Smart Watch,Electronics,East,Online,3,34.81,5,99.21
+ORD10742,2025-10-18,Protein Powder,Fitness,Central,Online,8,162.22,0,1297.76
+ORD10743,2025-02-05,Wireless Earbuds,Electronics,West,Retail Store,6,217.19,0,1303.14
+ORD10744,2025-10-06,Backpack,Accessories,Central,Online,8,46.75,15,317.9
+ORD10745,2026-04-13,Water Bottle,Accessories,Central,Retail Store,7,138.01,15,821.16
+ORD10746,2026-05-09,Blender,Home & Kitchen,East,Retail Store,4,204.11,5,775.62
+ORD10747,2025-09-24,Office Chair,Furniture,Central,Online,3,86.34,0,259.02
+ORD10748,2025-10-21,Blender,Home & Kitchen,West,Retail Store,8,140.75,15,957.1
+ORD10749,2025-01-10,Running Shoes,Fitness,South,Online,7,202.52,10,1275.88
+ORD10750,2026-01-18,Backpack,Accessories,West,Retail Store,4,111.76,10,402.34
+ORD10751,2025-06-17,Protein Powder,Fitness,East,Online,7,209.68,0,1467.76
+ORD10752,2025-09-03,Office Chair,Furniture,Central,Retail Store,5,81.9,15,348.07
+ORD10753,2025-07-12,Office Chair,Furniture,North,Marketplace,2,57.87,0,115.74
+ORD10754,2026-04-09,Desk Lamp,Furniture,South,Retail Store,5,179.61,5,853.15
+ORD10755,2025-06-05,Wireless Earbuds,Electronics,South,Online,1,242.88,0,242.88
+ORD10756,2025-10-03,Running Shoes,Fitness,North,Online,3,183.07,15,466.83
+ORD10757,2025-06-04,Smart Watch,Electronics,West,Retail Store,1,130.99,0,130.99
+ORD10758,2026-01-16,Desk Lamp,Furniture,East,Online,8,178.78,0,1430.24
+ORD10759,2025-02-27,Yoga Mat,Fitness,Central,Retail Store,5,197.28,0,986.4
+ORD10760,2025-07-16,Yoga Mat,Fitness,North,Online,5,207.05,20,828.2
+ORD10761,2026-01-30,Protein Powder,Fitness,South,Retail Store,8,73.08,0,584.64
+ORD10762,2026-06-18,Smart Watch,Electronics,East,Retail Store,4,126.11,15,428.77
+ORD10763,2025-02-13,Yoga Mat,Fitness,East,Online,2,74.53,15,126.7
+ORD10764,2025-02-23,Blender,Home & Kitchen,West,Retail Store,4,243.72,0,974.88
+ORD10765,2025-06-21,Wireless Earbuds,Electronics,South,Online,5,152.4,5,723.9
+ORD10766,2026-05-02,Wireless Earbuds,Electronics,South,Online,3,102.28,0,306.84
+ORD10767,2025-04-04,Desk Lamp,Furniture,North,Online,6,233.75,20,1122.0
+ORD10768,2025-06-07,Blender,Home & Kitchen,East,Marketplace,2,44.57,0,89.14
+ORD10769,2026-03-26,Blender,Home & Kitchen,East,Marketplace,4,20.02,5,76.08
+ORD10770,2025-09-14,Yoga Mat,Fitness,Central,Retail Store,1,129.05,5,122.6
+ORD10771,2026-05-17,Backpack,Accessories,East,Retail Store,4,148.17,10,533.41
+ORD10772,2025-10-09,Desk Lamp,Furniture,West,Retail Store,3,31.19,0,93.57
+ORD10773,2026-01-11,Running Shoes,Fitness,Central,Retail Store,8,15.17,15,103.16
+ORD10774,2025-01-20,Yoga Mat,Fitness,East,Marketplace,6,197.36,0,1184.16
+ORD10775,2026-02-01,Smart Watch,Electronics,Central,Online,4,138.16,5,525.01
+ORD10776,2025-10-17,Water Bottle,Accessories,North,Online,6,111.3,0,667.8
+ORD10777,2025-03-10,Backpack,Accessories,South,Online,1,211.27,0,211.27
+ORD10778,2025-04-20,Protein Powder,Fitness,Central,Marketplace,8,60.03,0,480.24
+ORD10779,2026-05-17,Office Chair,Furniture,Central,Marketplace,5,26.54,0,132.7
+ORD10780,2025-01-14,Smart Watch,Electronics,North,Retail Store,4,169.1,20,541.12
+ORD10781,2026-01-05,Wireless Earbuds,Electronics,North,Marketplace,7,208.18,20,1165.81
+ORD10782,2026-06-26,Running Shoes,Fitness,East,Online,1,187.56,20,150.05
+ORD10783,2026-06-16,Protein Powder,Fitness,Central,Retail Store,2,38.79,0,77.58
+ORD10784,2025-07-17,Protein Powder,Fitness,Central,Marketplace,4,148.96,0,595.84
+ORD10785,2026-03-02,Backpack,Accessories,East,Marketplace,2,195.08,10,351.14
+ORD10786,2026-03-14,Desk Lamp,Furniture,Central,Retail Store,2,54.2,0,108.4
+ORD10787,2025-12-12,Backpack,Accessories,West,Retail Store,3,140.47,10,379.27
+ORD10788,2025-11-29,Blender,Home & Kitchen,West,Marketplace,6,111.9,15,570.69
+ORD10789,2025-09-04,Blender,Home & Kitchen,East,Retail Store,4,103.14,10,371.3
+ORD10790,2026-04-04,Desk Lamp,Furniture,East,Marketplace,7,15.05,0,105.35
+ORD10791,2026-06-15,Wireless Earbuds,Electronics,North,Retail Store,3,248.45,0,745.35
+ORD10792,2025-08-08,Protein Powder,Fitness,East,Marketplace,6,20.1,20,96.48
+ORD10793,2025-06-08,Backpack,Accessories,South,Online,2,23.87,0,47.74
+ORD10794,2026-01-11,Running Shoes,Fitness,East,Online,4,69.75,20,223.2
+ORD10795,2026-02-14,Water Bottle,Accessories,East,Retail Store,4,187.55,15,637.67
+ORD10796,2026-05-15,Yoga Mat,Fitness,North,Marketplace,2,154.88,0,309.76
+ORD10797,2026-01-26,Water Bottle,Accessories,East,Retail Store,2,198.33,20,317.33
+ORD10798,2026-03-03,Office Chair,Furniture,Central,Online,2,219.4,0,438.8
+ORD10799,2025-02-25,Office Chair,Furniture,Central,Marketplace,5,138.23,0,691.15
+ORD10800,2025-12-01,Yoga Mat,Fitness,West,Retail Store,4,51.0,15,173.4
+ORD10801,2026-06-01,Water Bottle,Accessories,West,Online,2,67.19,0,134.38
+ORD10802,2025-12-11,Yoga Mat,Fitness,North,Marketplace,2,126.83,15,215.61
+ORD10803,2025-09-26,Office Chair,Furniture,South,Online,2,108.65,5,206.44
+ORD10804,2025-07-22,Desk Lamp,Furniture,South,Marketplace,8,107.9,10,776.88
+ORD10805,2026-06-21,Water Bottle,Accessories,West,Retail Store,4,71.94,0,287.76
+ORD10806,2025-04-02,Water Bottle,Accessories,East,Retail Store,2,172.86,5,328.43
+ORD10807,2025-11-25,Protein Powder,Fitness,East,Online,6,154.56,0,927.36
+ORD10808,2026-03-29,Blender,Home & Kitchen,South,Online,3,118.51,20,284.42
+ORD10809,2025-06-09,Blender,Home & Kitchen,South,Marketplace,2,41.41,0,82.82
+ORD10810,2025-10-22,Yoga Mat,Fitness,North,Retail Store,1,95.67,20,76.54
+ORD10811,2026-04-28,Desk Lamp,Furniture,Central,Online,1,92.99,15,79.04
+ORD10812,2026-06-20,Protein Powder,Fitness,South,Marketplace,5,143.97,10,647.87
+ORD10813,2026-01-21,Wireless Earbuds,Electronics,East,Online,1,75.03,0,75.03
+ORD10814,2025-10-05,Water Bottle,Accessories,North,Retail Store,1,124.27,0,124.27
+ORD10815,2026-01-04,Running Shoes,Fitness,West,Online,2,19.48,20,31.17
+ORD10816,2026-06-05,Office Chair,Furniture,Central,Marketplace,2,227.41,5,432.08
+ORD10817,2025-07-10,Smart Watch,Electronics,Central,Marketplace,4,132.65,5,504.07
+ORD10818,2025-02-10,Wireless Earbuds,Electronics,East,Retail Store,4,231.73,0,926.92
+ORD10819,2025-06-10,Office Chair,Furniture,East,Marketplace,1,96.49,0,96.49
+ORD10820,2025-08-30,Running Shoes,Fitness,East,Retail Store,5,205.79,15,874.61
+ORD10821,2025-10-14,Wireless Earbuds,Electronics,South,Online,4,50.65,5,192.47
+ORD10822,2026-06-18,Office Chair,Furniture,South,Retail Store,4,113.07,10,407.05
+ORD10823,2025-12-04,Running Shoes,Fitness,South,Marketplace,8,142.42,0,1139.36
+ORD10824,2025-07-27,Backpack,Accessories,Central,Online,3,87.61,15,223.41
+ORD10825,2025-05-29,Office Chair,Furniture,Central,Marketplace,3,89.61,10,241.95
+ORD10826,2025-07-08,Smart Watch,Electronics,North,Retail Store,6,212.29,0,1273.74
+ORD10827,2026-02-26,Office Chair,Furniture,East,Online,5,119.11,20,476.44
+ORD10828,2025-04-20,Protein Powder,Fitness,Central,Marketplace,3,58.42,20,140.21
+ORD10829,2025-08-25,Running Shoes,Fitness,East,Online,4,69.26,0,277.04
+ORD10830,2025-05-18,Desk Lamp,Furniture,South,Retail Store,8,182.32,0,1458.56
+ORD10831,2026-05-01,Desk Lamp,Furniture,North,Retail Store,3,53.49,0,160.47
+ORD10832,2025-10-04,Wireless Earbuds,Electronics,South,Online,7,67.3,15,400.43
+ORD10833,2025-07-01,Smart Watch,Electronics,East,Retail Store,8,218.78,5,1662.73
+ORD10834,2026-03-14,Protein Powder,Fitness,West,Marketplace,7,197.41,10,1243.68
+ORD10835,2026-02-08,Blender,Home & Kitchen,West,Online,1,137.35,5,130.48
+ORD10836,2026-06-16,Protein Powder,Fitness,Central,Retail Store,7,246.2,0,1723.4
+ORD10837,2025-02-20,Backpack,Accessories,East,Retail Store,4,83.43,5,317.03
+ORD10838,2025-06-20,Desk Lamp,Furniture,Central,Online,7,84.19,0,589.33
+ORD10839,2026-04-08,Desk Lamp,Furniture,South,Marketplace,2,184.82,0,369.64
+ORD10840,2025-05-19,Backpack,Accessories,North,Online,7,112.19,5,746.06
+ORD10841,2025-07-26,Desk Lamp,Furniture,South,Marketplace,8,36.19,0,289.52
+ORD10842,2025-04-04,Smart Watch,Electronics,East,Online,2,180.96,15,307.63
+ORD10843,2026-01-29,Backpack,Accessories,North,Online,3,103.99,5,296.37
+ORD10844,2025-06-03,Blender,Home & Kitchen,North,Retail Store,3,219.17,0,657.51
+ORD10845,2025-11-13,Running Shoes,Fitness,North,Online,8,82.86,0,662.88
+ORD10846,2025-01-04,Protein Powder,Fitness,West,Marketplace,5,17.87,5,84.88
+ORD10847,2026-05-21,Wireless Earbuds,Electronics,West,Retail Store,4,65.97,15,224.3
+ORD10848,2026-03-29,Office Chair,Furniture,South,Marketplace,2,156.29,0,312.58
+ORD10849,2025-08-01,Running Shoes,Fitness,East,Online,1,58.44,0,58.44
+ORD10850,2025-02-03,Yoga Mat,Fitness,North,Online,5,92.81,0,464.05
+ORD10851,2025-07-02,Office Chair,Furniture,Central,Marketplace,3,172.94,10,466.94
+ORD10852,2025-07-01,Backpack,Accessories,North,Online,8,191.09,0,1528.72
+ORD10853,2025-11-27,Running Shoes,Fitness,North,Retail Store,6,225.92,20,1084.42
+ORD10854,2025-03-08,Backpack,Accessories,East,Retail Store,5,125.64,0,628.2
+ORD10855,2026-02-28,Backpack,Accessories,North,Online,4,178.52,10,642.67
+ORD10856,2026-06-26,Water Bottle,Accessories,Central,Marketplace,2,128.66,15,218.72
+ORD10857,2026-03-14,Running Shoes,Fitness,Central,Retail Store,6,76.02,10,410.51
+ORD10858,2026-05-24,Yoga Mat,Fitness,Central,Online,8,130.74,0,1045.92
+ORD10859,2025-07-18,Running Shoes,Fitness,North,Marketplace,1,42.78,5,40.64
+ORD10860,2026-03-01,Protein Powder,Fitness,Central,Marketplace,7,25.69,0,179.83
+ORD10861,2025-01-12,Protein Powder,Fitness,North,Retail Store,4,177.15,0,708.6
+ORD10862,2026-06-03,Running Shoes,Fitness,East,Retail Store,6,195.25,0,1171.5
+ORD10863,2025-01-30,Office Chair,Furniture,East,Marketplace,3,60.59,20,145.42
+ORD10864,2026-05-01,Desk Lamp,Furniture,South,Marketplace,1,166.73,5,158.39
+ORD10865,2025-12-10,Desk Lamp,Furniture,North,Marketplace,8,199.24,5,1514.22
+ORD10866,2025-11-20,Running Shoes,Fitness,East,Retail Store,1,63.94,15,54.35
+ORD10867,2025-06-02,Smart Watch,Electronics,West,Marketplace,5,212.57,0,1062.85
+ORD10868,2025-06-19,Backpack,Accessories,East,Marketplace,7,59.03,0,413.21
+ORD10869,2025-02-02,Blender,Home & Kitchen,South,Retail Store,5,112.26,5,533.24
+ORD10870,2025-11-06,Desk Lamp,Furniture,North,Retail Store,4,138.4,0,553.6
+ORD10871,2025-07-26,Wireless Earbuds,Electronics,West,Marketplace,2,119.29,0,238.58
+ORD10872,2025-07-14,Yoga Mat,Fitness,Central,Retail Store,6,232.05,15,1183.46
+ORD10873,2025-05-27,Blender,Home & Kitchen,South,Online,2,208.2,10,374.76
+ORD10874,2026-04-16,Wireless Earbuds,Electronics,North,Online,7,182.71,10,1151.07
+ORD10875,2025-02-15,Running Shoes,Fitness,North,Marketplace,2,93.32,0,186.64
+ORD10876,2025-01-24,Running Shoes,Fitness,East,Online,5,165.13,0,825.65
+ORD10877,2025-10-21,Protein Powder,Fitness,West,Marketplace,5,140.08,20,560.32
+ORD10878,2025-10-07,Smart Watch,Electronics,North,Marketplace,3,52.01,0,156.03
+ORD10879,2026-06-11,Backpack,Accessories,Central,Retail Store,2,63.55,0,127.1
+ORD10880,2025-05-25,Running Shoes,Fitness,North,Retail Store,5,149.91,0,749.55
+ORD10881,2025-12-13,Water Bottle,Accessories,West,Marketplace,8,26.92,0,215.36
+ORD10882,2025-04-19,Wireless Earbuds,Electronics,West,Online,7,27.64,5,183.81
+ORD10883,2026-04-02,Water Bottle,Accessories,South,Marketplace,6,88.42,20,424.42
+ORD10884,2025-03-22,Backpack,Accessories,West,Online,8,148.43,0,1187.44
+ORD10885,2025-11-14,Desk Lamp,Furniture,South,Marketplace,8,125.58,0,1004.64
+ORD10886,2026-01-08,Running Shoes,Fitness,East,Retail Store,7,58.09,15,345.64
+ORD10887,2026-05-15,Desk Lamp,Furniture,East,Retail Store,1,30.36,0,30.36
+ORD10888,2025-06-24,Desk Lamp,Furniture,Central,Online,5,195.47,10,879.62
+ORD10889,2025-04-16,Backpack,Accessories,North,Retail Store,7,207.12,20,1159.87
+ORD10890,2025-03-14,Backpack,Accessories,Central,Retail Store,5,140.2,5,665.95
+ORD10891,2025-09-07,Protein Powder,Fitness,North,Retail Store,3,243.86,5,695.0
+ORD10892,2026-03-18,Protein Powder,Fitness,Central,Marketplace,7,148.29,0,1038.03
+ORD10893,2025-06-27,Protein Powder,Fitness,Central,Retail Store,2,188.75,15,320.88
+ORD10894,2026-04-20,Smart Watch,Electronics,West,Online,6,145.45,20,698.16
+ORD10895,2026-02-20,Running Shoes,Fitness,Central,Retail Store,2,155.59,15,264.5
+ORD10896,2026-05-22,Blender,Home & Kitchen,South,Marketplace,1,36.28,20,29.02
+ORD10897,2025-05-31,Wireless Earbuds,Electronics,West,Marketplace,3,121.45,0,364.35
+ORD10898,2026-04-03,Water Bottle,Accessories,East,Marketplace,4,63.33,0,253.32
+ORD10899,2026-03-22,Running Shoes,Fitness,North,Marketplace,6,247.72,10,1337.69
+ORD10900,2026-02-18,Backpack,Accessories,East,Marketplace,3,215.34,0,646.02
+ORD10901,2025-01-01,Wireless Earbuds,Electronics,North,Online,6,40.78,0,244.68
+ORD10902,2026-02-08,Office Chair,Furniture,West,Retail Store,6,182.27,5,1038.94
+ORD10903,2025-08-05,Backpack,Accessories,Central,Retail Store,3,126.59,0,379.77
+ORD10904,2026-03-04,Blender,Home & Kitchen,South,Online,3,82.79,20,198.7
+ORD10905,2025-03-15,Wireless Earbuds,Electronics,West,Online,1,48.84,5,46.4
+ORD10906,2025-05-21,Smart Watch,Electronics,Central,Retail Store,7,217.14,20,1215.98
+ORD10907,2025-07-04,Water Bottle,Accessories,West,Retail Store,8,134.71,10,969.91
+ORD10908,2025-08-20,Blender,Home & Kitchen,Central,Retail Store,3,114.82,0,344.46
+ORD10909,2026-05-29,Protein Powder,Fitness,Central,Retail Store,5,111.55,10,501.98
+ORD10910,2025-02-08,Wireless Earbuds,Electronics,Central,Retail Store,8,180.65,0,1445.2
+ORD10911,2025-05-26,Smart Watch,Electronics,Central,Marketplace,5,124.26,0,621.3
+ORD10912,2025-09-09,Smart Watch,Electronics,North,Marketplace,8,163.21,15,1109.83
+ORD10913,2025-11-16,Backpack,Accessories,North,Retail Store,1,227.34,10,204.61
+ORD10914,2026-06-09,Desk Lamp,Furniture,West,Retail Store,8,149.88,0,1199.04
+ORD10915,2025-10-24,Running Shoes,Fitness,East,Marketplace,3,23.3,10,62.91
+ORD10916,2025-09-24,Water Bottle,Accessories,South,Marketplace,1,162.89,10,146.6
+ORD10917,2025-10-26,Wireless Earbuds,Electronics,South,Marketplace,1,82.4,0,82.4
+ORD10918,2025-10-12,Smart Watch,Electronics,East,Retail Store,5,46.15,0,230.75
+ORD10919,2025-04-25,Wireless Earbuds,Electronics,South,Marketplace,3,228.88,15,583.64
+ORD10920,2026-01-14,Desk Lamp,Furniture,South,Retail Store,3,76.39,15,194.79
+ORD10921,2026-06-25,Yoga Mat,Fitness,South,Marketplace,1,95.57,0,95.57
+ORD10922,2026-05-23,Yoga Mat,Fitness,West,Marketplace,7,196.04,0,1372.28
+ORD10923,2025-08-04,Yoga Mat,Fitness,North,Online,6,27.77,0,166.62
+ORD10924,2026-04-21,Yoga Mat,Fitness,Central,Online,7,126.91,5,843.95
+ORD10925,2026-02-04,Office Chair,Furniture,West,Online,8,76.72,10,552.38
+ORD10926,2026-04-05,Running Shoes,Fitness,North,Online,7,174.45,10,1099.03
+ORD10927,2025-12-29,Backpack,Accessories,East,Retail Store,7,158.46,15,942.84
+ORD10928,2025-10-01,Running Shoes,Fitness,West,Retail Store,2,75.01,10,135.02
+ORD10929,2025-07-19,Protein Powder,Fitness,East,Marketplace,6,174.26,0,1045.56
+ORD10930,2025-01-09,Wireless Earbuds,Electronics,Central,Online,2,17.81,0,35.62
+ORD10931,2025-12-26,Desk Lamp,Furniture,South,Online,4,185.43,0,741.72
+ORD10932,2025-04-05,Wireless Earbuds,Electronics,South,Marketplace,1,235.55,15,200.22
+ORD10933,2025-05-03,Smart Watch,Electronics,West,Marketplace,2,216.26,0,432.52
+ORD10934,2025-07-09,Water Bottle,Accessories,East,Retail Store,2,178.48,0,356.96
+ORD10935,2026-04-10,Smart Watch,Electronics,East,Retail Store,5,195.8,15,832.15
+ORD10936,2025-03-17,Yoga Mat,Fitness,West,Retail Store,5,197.62,5,938.69
+ORD10937,2025-09-22,Wireless Earbuds,Electronics,West,Online,5,56.81,0,284.05
+ORD10938,2026-02-07,Water Bottle,Accessories,South,Marketplace,3,166.69,0,500.07
+ORD10939,2025-08-12,Office Chair,Furniture,East,Online,2,229.46,15,390.08
+ORD10940,2025-03-16,Wireless Earbuds,Electronics,West,Online,2,149.27,0,298.54
+ORD10941,2025-06-02,Desk Lamp,Furniture,West,Retail Store,1,234.23,15,199.1
+ORD10942,2025-12-04,Yoga Mat,Fitness,West,Retail Store,7,150.04,10,945.25
+ORD10943,2026-02-18,Office Chair,Furniture,West,Marketplace,2,141.93,0,283.86
+ORD10944,2025-05-05,Desk Lamp,Furniture,West,Online,6,93.36,0,560.16
+ORD10945,2026-01-10,Smart Watch,Electronics,East,Marketplace,6,33.91,5,193.29
+ORD10946,2025-06-30,Protein Powder,Fitness,South,Retail Store,1,242.37,15,206.01
+ORD10947,2025-04-20,Office Chair,Furniture,West,Marketplace,6,129.33,15,659.58
+ORD10948,2025-05-24,Protein Powder,Fitness,Central,Online,1,60.38,15,51.32
+ORD10949,2026-02-03,Desk Lamp,Furniture,East,Retail Store,2,201.29,15,342.19
+ORD10950,2026-04-06,Backpack,Accessories,East,Marketplace,1,23.71,0,23.71
+ORD10951,2026-02-20,Wireless Earbuds,Electronics,Central,Retail Store,2,64.74,15,110.06
+ORD10952,2025-06-02,Backpack,Accessories,South,Retail Store,4,232.33,0,929.32
+ORD10953,2026-04-28,Wireless Earbuds,Electronics,South,Online,1,72.03,15,61.23
+ORD10954,2025-02-21,Yoga Mat,Fitness,West,Marketplace,5,207.87,0,1039.35
+ORD10955,2025-03-07,Yoga Mat,Fitness,Central,Online,2,41.83,10,75.29
+ORD10956,2025-07-27,Smart Watch,Electronics,West,Retail Store,7,94.28,20,527.97
+ORD10957,2025-05-21,Smart Watch,Electronics,South,Online,6,211.56,20,1015.49
+ORD10958,2025-06-27,Water Bottle,Accessories,South,Retail Store,6,29.86,0,179.16
+ORD10959,2026-01-14,Yoga Mat,Fitness,North,Online,3,118.09,10,318.84
+ORD10960,2026-01-21,Smart Watch,Electronics,North,Online,3,18.67,5,53.21
+ORD10961,2025-07-03,Wireless Earbuds,Electronics,East,Retail Store,2,181.08,10,325.94
+ORD10962,2025-05-10,Desk Lamp,Furniture,Central,Retail Store,4,48.63,0,194.52
+ORD10963,2025-09-02,Office Chair,Furniture,Central,Online,3,158.48,0,475.44
+ORD10964,2025-04-01,Desk Lamp,Furniture,Central,Online,5,96.75,0,483.75
+ORD10965,2025-05-01,Protein Powder,Fitness,Central,Marketplace,2,160.45,20,256.72
+ORD10966,2026-04-21,Protein Powder,Fitness,North,Online,4,79.96,0,319.84
+ORD10967,2026-05-25,Desk Lamp,Furniture,North,Marketplace,3,52.54,0,157.62
+ORD10968,2025-10-19,Blender,Home & Kitchen,Central,Retail Store,4,117.15,0,468.6
+ORD10969,2025-04-17,Wireless Earbuds,Electronics,South,Online,1,232.34,0,232.34
+ORD10970,2026-06-12,Desk Lamp,Furniture,West,Marketplace,2,31.65,0,63.3
+ORD10971,2025-11-30,Water Bottle,Accessories,East,Online,7,61.71,15,367.17
+ORD10972,2025-11-30,Smart Watch,Electronics,West,Online,4,38.05,15,129.37
+ORD10973,2025-08-14,Office Chair,Furniture,North,Retail Store,2,125.68,5,238.79
+ORD10974,2025-08-10,Yoga Mat,Fitness,South,Retail Store,8,56.84,0,454.72
+ORD10975,2026-01-03,Protein Powder,Fitness,North,Marketplace,5,62.52,0,312.6
+ORD10976,2025-03-03,Water Bottle,Accessories,West,Retail Store,5,47.08,20,188.32
+ORD10977,2025-06-25,Office Chair,Furniture,Central,Online,6,66.67,0,400.02
+ORD10978,2025-06-24,Water Bottle,Accessories,Central,Retail Store,4,35.32,20,113.02
+ORD10979,2026-04-30,Protein Powder,Fitness,West,Marketplace,8,80.61,15,548.15
+ORD10980,2025-09-11,Protein Powder,Fitness,Central,Online,6,117.05,0,702.3
+ORD10981,2025-01-06,Water Bottle,Accessories,West,Marketplace,7,245.34,0,1717.38
+ORD10982,2025-02-04,Backpack,Accessories,North,Retail Store,7,139.81,5,929.74
+ORD10983,2025-09-04,Desk Lamp,Furniture,West,Online,2,146.24,0,292.48
+ORD10984,2026-01-03,Yoga Mat,Fitness,North,Retail Store,5,71.18,0,355.9
+ORD10985,2025-06-15,Running Shoes,Fitness,Central,Online,8,216.61,15,1472.95
+ORD10986,2026-04-20,Desk Lamp,Furniture,South,Retail Store,3,220.44,5,628.25
+ORD10987,2025-01-02,Desk Lamp,Furniture,East,Marketplace,2,105.45,15,179.26
+ORD10988,2025-10-31,Wireless Earbuds,Electronics,Central,Marketplace,7,191.93,15,1141.98
+ORD10989,2025-08-01,Water Bottle,Accessories,North,Marketplace,2,160.81,0,321.62
+ORD10990,2025-02-22,Blender,Home & Kitchen,Central,Online,2,104.99,5,199.48
+ORD10991,2026-01-11,Blender,Home & Kitchen,North,Marketplace,3,167.32,15,426.67
+ORD10992,2025-05-22,Protein Powder,Fitness,West,Marketplace,6,71.08,0,426.48
+ORD10993,2025-08-03,Water Bottle,Accessories,Central,Marketplace,4,90.31,0,361.24
+ORD10994,2025-10-11,Office Chair,Furniture,West,Retail Store,1,29.89,0,29.89
+ORD10995,2026-06-24,Backpack,Accessories,Central,Retail Store,2,125.49,10,225.88
+ORD10996,2026-01-12,Desk Lamp,Furniture,North,Online,2,59.26,5,112.59
+ORD10997,2025-07-03,Office Chair,Furniture,North,Online,5,240.19,0,1200.95
+ORD10998,2025-04-25,Running Shoes,Fitness,South,Marketplace,3,131.64,20,315.94
+ORD10999,2025-10-28,Wireless Earbuds,Electronics,South,Retail Store,7,242.85,10,1529.96
+ORD11000,2026-03-07,Blender,Home & Kitchen,East,Online,8,188.36,0,1506.88
+ORD11001,2025-01-23,Smart Watch,Electronics,East,Retail Store,4,211.21,10,760.36
+ORD11002,2025-12-18,Water Bottle,Accessories,Central,Marketplace,6,129.24,15,659.12
+ORD11003,2026-04-14,Desk Lamp,Furniture,East,Online,5,148.3,20,593.2
+ORD11004,2025-08-21,Running Shoes,Fitness,North,Online,8,102.4,0,819.2
+ORD11005,2025-10-19,Blender,Home & Kitchen,South,Marketplace,8,239.71,10,1725.91
+ORD11006,2025-10-20,Backpack,Accessories,South,Online,3,243.7,20,584.88
+ORD11007,2025-04-30,Protein Powder,Fitness,South,Retail Store,1,248.54,10,223.69
+ORD11008,2026-01-14,Running Shoes,Fitness,North,Marketplace,3,63.21,15,161.19
+ORD11009,2025-12-19,Blender,Home & Kitchen,South,Marketplace,3,102.64,10,277.13
+ORD11010,2025-05-05,Running Shoes,Fitness,South,Retail Store,1,110.07,5,104.57
+ORD11011,2025-06-09,Blender,Home & Kitchen,Central,Retail Store,1,242.99,10,218.69
+ORD11012,2026-05-01,Running Shoes,Fitness,Central,Marketplace,5,242.86,20,971.44
+ORD11013,2026-03-29,Yoga Mat,Fitness,West,Online,6,176.95,15,902.44
+ORD11014,2025-04-30,Yoga Mat,Fitness,South,Retail Store,5,20.83,10,93.73
+ORD11015,2025-04-05,Blender,Home & Kitchen,South,Marketplace,6,27.93,15,142.44
+ORD11016,2025-08-16,Backpack,Accessories,Central,Retail Store,5,60.99,0,304.95
+ORD11017,2026-06-09,Smart Watch,Electronics,Central,Marketplace,7,60.7,0,424.9
+ORD11018,2025-02-27,Backpack,Accessories,West,Retail Store,6,108.43,15,552.99
+ORD11019,2026-01-17,Office Chair,Furniture,East,Retail Store,1,81.89,0,81.89
+ORD11020,2025-03-31,Backpack,Accessories,West,Retail Store,4,186.05,5,706.99
+ORD11021,2025-06-17,Running Shoes,Fitness,South,Marketplace,7,186.22,5,1238.36
+ORD11022,2025-03-30,Water Bottle,Accessories,Central,Retail Store,3,63.83,5,181.92
+ORD11023,2026-01-20,Smart Watch,Electronics,East,Retail Store,2,16.56,15,28.15
+ORD11024,2026-04-19,Yoga Mat,Fitness,West,Retail Store,3,61.83,20,148.39
+ORD11025,2026-05-18,Backpack,Accessories,Central,Retail Store,1,208.36,0,208.36
+ORD11026,2026-04-20,Desk Lamp,Furniture,South,Retail Store,4,21.31,0,85.24
+ORD11027,2026-04-29,Running Shoes,Fitness,West,Online,2,168.65,0,337.3
+ORD11028,2025-09-08,Desk Lamp,Furniture,West,Online,1,43.05,0,43.05
+ORD11029,2026-01-06,Water Bottle,Accessories,East,Marketplace,8,147.91,20,946.62
+ORD11030,2025-05-03,Desk Lamp,Furniture,North,Retail Store,6,135.44,10,731.38
+ORD11031,2025-03-01,Yoga Mat,Fitness,South,Retail Store,3,90.13,15,229.83
+ORD11032,2025-02-24,Yoga Mat,Fitness,East,Online,5,99.87,15,424.45
+ORD11033,2025-10-26,Running Shoes,Fitness,South,Online,2,135.76,20,217.22
+ORD11034,2025-06-21,Water Bottle,Accessories,East,Retail Store,6,220.02,20,1056.1
+ORD11035,2025-04-09,Blender,Home & Kitchen,South,Marketplace,6,208.48,0,1250.88
+ORD11036,2026-01-17,Running Shoes,Fitness,North,Online,8,111.82,0,894.56
+ORD11037,2026-05-31,Yoga Mat,Fitness,Central,Marketplace,4,210.42,20,673.34
+ORD11038,2026-06-29,Backpack,Accessories,North,Online,2,113.08,0,226.16
+ORD11039,2026-05-07,Wireless Earbuds,Electronics,South,Retail Store,6,88.22,0,529.32
+ORD11040,2026-06-20,Water Bottle,Accessories,North,Marketplace,6,55.47,0,332.82
+ORD11041,2025-08-16,Smart Watch,Electronics,South,Retail Store,3,216.35,0,649.05
+ORD11042,2025-08-03,Yoga Mat,Fitness,North,Online,3,245.56,5,699.85
+ORD11043,2026-05-11,Wireless Earbuds,Electronics,North,Marketplace,7,24.99,0,174.93
+ORD11044,2025-03-02,Backpack,Accessories,North,Online,8,42.95,0,343.6
+ORD11045,2025-01-11,Running Shoes,Fitness,South,Marketplace,2,198.86,10,357.95
+ORD11046,2025-07-09,Protein Powder,Fitness,East,Marketplace,6,21.88,0,131.28
+ORD11047,2025-12-27,Blender,Home & Kitchen,Central,Online,3,215.96,20,518.3
+ORD11048,2025-03-11,Backpack,Accessories,North,Marketplace,2,207.6,20,332.16
+ORD11049,2025-07-16,Protein Powder,Fitness,Central,Online,5,55.37,20,221.48
+ORD11050,2025-08-08,Smart Watch,Electronics,South,Retail Store,8,101.12,10,728.06
+ORD11051,2025-07-05,Smart Watch,Electronics,South,Marketplace,6,245.61,5,1399.98
+ORD11052,2026-02-22,Protein Powder,Fitness,North,Retail Store,2,193.93,0,387.86
+ORD11053,2026-06-17,Smart Watch,Electronics,East,Marketplace,3,131.52,0,394.56
+ORD11054,2025-03-26,Wireless Earbuds,Electronics,East,Retail Store,6,131.02,5,746.81
+ORD11055,2025-11-16,Water Bottle,Accessories,East,Retail Store,8,68.08,5,517.41
+ORD11056,2025-03-13,Protein Powder,Fitness,South,Online,8,235.68,0,1885.44
+ORD11057,2025-04-18,Desk Lamp,Furniture,North,Online,7,117.94,15,701.74
+ORD11058,2026-02-09,Yoga Mat,Fitness,South,Online,7,178.33,0,1248.31
+ORD11059,2025-07-23,Blender,Home & Kitchen,West,Online,6,62.06,20,297.89
+ORD11060,2026-03-11,Protein Powder,Fitness,Central,Marketplace,8,80.45,15,547.06
+ORD11061,2026-02-14,Running Shoes,Fitness,West,Retail Store,6,126.82,10,684.83
+ORD11062,2025-10-13,Backpack,Accessories,North,Retail Store,3,195.48,0,586.44
+ORD11063,2026-05-25,Desk Lamp,Furniture,North,Online,4,162.67,0,650.68
+ORD11064,2025-03-11,Wireless Earbuds,Electronics,West,Marketplace,8,174.36,0,1394.88
+ORD11065,2025-06-06,Blender,Home & Kitchen,North,Marketplace,5,161.16,0,805.8
+ORD11066,2026-05-20,Backpack,Accessories,West,Retail Store,8,62.45,15,424.66
+ORD11067,2025-09-25,Backpack,Accessories,Central,Online,6,205.23,10,1108.24
+ORD11068,2026-03-17,Wireless Earbuds,Electronics,West,Retail Store,2,105.15,0,210.3
+ORD11069,2025-02-06,Desk Lamp,Furniture,East,Marketplace,1,56.56,15,48.08
+ORD11070,2026-05-19,Yoga Mat,Fitness,West,Retail Store,7,46.6,15,277.27
+ORD11071,2026-05-18,Smart Watch,Electronics,South,Marketplace,8,126.84,20,811.78
+ORD11072,2026-02-05,Wireless Earbuds,Electronics,Central,Marketplace,5,131.25,5,623.44
+ORD11073,2025-10-19,Blender,Home & Kitchen,North,Online,6,29.43,10,158.92
+ORD11074,2025-12-24,Blender,Home & Kitchen,East,Retail Store,1,194.82,15,165.6
+ORD11075,2026-03-15,Smart Watch,Electronics,East,Online,6,248.11,5,1414.23
+ORD11076,2025-09-11,Protein Powder,Fitness,North,Marketplace,4,167.3,10,602.28
+ORD11077,2025-11-09,Smart Watch,Electronics,Central,Retail Store,2,94.33,0,188.66
+ORD11078,2026-04-17,Wireless Earbuds,Electronics,East,Online,7,148.49,5,987.46
+ORD11079,2025-01-23,Desk Lamp,Furniture,East,Marketplace,6,103.77,5,591.49
+ORD11080,2026-05-16,Smart Watch,Electronics,East,Retail Store,2,177.35,0,354.7
+ORD11081,2025-12-14,Backpack,Accessories,West,Online,3,159.48,0,478.44
+ORD11082,2025-03-19,Desk Lamp,Furniture,East,Marketplace,4,82.53,0,330.12
+ORD11083,2025-08-20,Office Chair,Furniture,North,Marketplace,2,183.66,10,330.59
+ORD11084,2025-10-07,Blender,Home & Kitchen,West,Retail Store,2,148.11,10,266.6
+ORD11085,2025-12-22,Protein Powder,Fitness,Central,Retail Store,2,168.11,0,336.22
+ORD11086,2025-11-17,Office Chair,Furniture,Central,Marketplace,4,112.36,0,449.44
+ORD11087,2025-07-04,Desk Lamp,Furniture,South,Marketplace,1,162.54,10,146.29
+ORD11088,2025-08-07,Desk Lamp,Furniture,Central,Marketplace,8,77.96,15,530.13
+ORD11089,2025-03-03,Office Chair,Furniture,South,Online,4,100.6,0,402.4
+ORD11090,2026-03-22,Running Shoes,Fitness,North,Marketplace,7,89.88,20,503.33
+ORD11091,2026-02-27,Protein Powder,Fitness,South,Retail Store,5,208.57,15,886.42
+ORD11092,2025-08-30,Water Bottle,Accessories,South,Online,7,71.04,0,497.28
+ORD11093,2025-11-14,Protein Powder,Fitness,West,Marketplace,8,129.06,5,980.86
+ORD11094,2025-07-26,Wireless Earbuds,Electronics,East,Retail Store,3,79.09,0,237.27
+ORD11095,2025-06-30,Backpack,Accessories,North,Online,1,241.49,5,229.42
+ORD11096,2025-11-18,Smart Watch,Electronics,East,Marketplace,5,218.79,5,1039.25
+ORD11097,2026-02-11,Smart Watch,Electronics,Central,Online,3,70.47,10,190.27
+ORD11098,2026-06-22,Backpack,Accessories,South,Marketplace,5,131.67,0,658.35
+ORD11099,2025-11-17,Smart Watch,Electronics,West,Marketplace,6,210.6,15,1074.06
+ORD11100,2026-03-10,Protein Powder,Fitness,South,Retail Store,4,48.91,0,195.64
+ORD11101,2026-02-23,Desk Lamp,Furniture,West,Marketplace,5,217.78,0,1088.9
+ORD11102,2025-04-26,Blender,Home & Kitchen,South,Retail Store,6,143.25,5,816.52
+ORD11103,2026-01-07,Yoga Mat,Fitness,East,Online,8,183.18,20,1172.35
+ORD11104,2025-02-05,Water Bottle,Accessories,South,Retail Store,1,177.31,20,141.85
+ORD11105,2026-01-29,Backpack,Accessories,East,Marketplace,5,165.15,15,701.89
+ORD11106,2025-08-31,Smart Watch,Electronics,East,Retail Store,8,106.29,5,807.8
+ORD11107,2025-08-30,Smart Watch,Electronics,West,Marketplace,5,64.44,0,322.2
+ORD11108,2026-02-21,Blender,Home & Kitchen,West,Retail Store,1,79.4,0,79.4
+ORD11109,2025-12-07,Office Chair,Furniture,North,Online,7,221.04,20,1237.82
+ORD11110,2026-06-03,Running Shoes,Fitness,Central,Marketplace,2,97.69,10,175.84
+ORD11111,2026-04-10,Blender,Home & Kitchen,South,Marketplace,1,194.06,15,164.95
+ORD11112,2025-05-20,Desk Lamp,Furniture,East,Retail Store,1,109.16,15,92.79
+ORD11113,2025-03-26,Water Bottle,Accessories,South,Marketplace,2,52.09,10,93.76
+ORD11114,2025-11-24,Office Chair,Furniture,South,Retail Store,8,127.42,15,866.46
+ORD11115,2025-12-02,Yoga Mat,Fitness,East,Online,5,61.69,5,293.03
+ORD11116,2026-01-22,Office Chair,Furniture,Central,Marketplace,4,19.87,0,79.48
+ORD11117,2025-08-23,Water Bottle,Accessories,East,Marketplace,2,243.92,0,487.84
+ORD11118,2025-02-20,Yoga Mat,Fitness,East,Online,7,160.23,10,1009.45
+ORD11119,2026-01-12,Smart Watch,Electronics,North,Marketplace,3,237.6,0,712.8
+ORD11120,2026-03-22,Backpack,Accessories,North,Online,8,209.41,5,1591.52
+ORD11121,2025-07-15,Protein Powder,Fitness,West,Online,5,82.67,5,392.68
+ORD11122,2025-07-31,Office Chair,Furniture,South,Retail Store,4,248.87,0,995.48
+ORD11123,2026-02-23,Yoga Mat,Fitness,South,Marketplace,3,21.76,0,65.28
+ORD11124,2025-09-12,Desk Lamp,Furniture,West,Online,6,151.98,15,775.1
+ORD11125,2026-04-26,Wireless Earbuds,Electronics,West,Marketplace,3,219.79,15,560.46
+ORD11126,2026-01-28,Protein Powder,Fitness,North,Online,7,187.98,0,1315.86
+ORD11127,2025-03-02,Backpack,Accessories,West,Retail Store,1,93.22,0,93.22
+ORD11128,2025-02-16,Water Bottle,Accessories,West,Retail Store,1,74.61,10,67.15
+ORD11129,2026-01-15,Office Chair,Furniture,North,Marketplace,3,242.49,10,654.72
+ORD11130,2025-09-24,Yoga Mat,Fitness,West,Online,3,133.38,0,400.14
+ORD11131,2025-11-21,Smart Watch,Electronics,East,Online,7,48.32,0,338.24
+ORD11132,2026-05-27,Yoga Mat,Fitness,East,Retail Store,5,190.74,5,906.01
+ORD11133,2025-09-28,Water Bottle,Accessories,East,Marketplace,6,117.41,0,704.46
+ORD11134,2025-06-04,Desk Lamp,Furniture,North,Online,8,27.51,0,220.08
+ORD11135,2025-02-06,Yoga Mat,Fitness,West,Retail Store,8,76.15,15,517.82
+ORD11136,2026-05-22,Smart Watch,Electronics,Central,Retail Store,1,118.76,15,100.95
+ORD11137,2026-05-20,Desk Lamp,Furniture,South,Online,2,213.77,20,342.03
+ORD11138,2025-04-06,Blender,Home & Kitchen,South,Marketplace,4,219.02,0,876.08
+ORD11139,2025-10-07,Backpack,Accessories,Central,Marketplace,4,152.13,0,608.52
+ORD11140,2026-03-03,Yoga Mat,Fitness,North,Retail Store,2,72.85,5,138.41
+ORD11141,2025-10-19,Wireless Earbuds,Electronics,North,Retail Store,2,107.63,10,193.73
+ORD11142,2025-01-30,Yoga Mat,Fitness,West,Retail Store,2,123.15,15,209.36
+ORD11143,2025-01-06,Running Shoes,Fitness,Central,Retail Store,6,242.9,15,1238.79
+ORD11144,2025-05-13,Blender,Home & Kitchen,East,Retail Store,4,217.87,20,697.18
+ORD11145,2025-03-14,Wireless Earbuds,Electronics,South,Online,7,36.75,0,257.25
+ORD11146,2025-04-02,Office Chair,Furniture,West,Retail Store,1,215.3,0,215.3
+ORD11147,2025-06-07,Running Shoes,Fitness,West,Marketplace,2,85.16,20,136.26
+ORD11148,2025-05-15,Running Shoes,Fitness,East,Marketplace,6,171.4,20,822.72
+ORD11149,2026-05-17,Protein Powder,Fitness,East,Marketplace,8,223.07,5,1695.33
+ORD11150,2026-03-10,Water Bottle,Accessories,East,Marketplace,2,192.78,20,308.45
+ORD11151,2026-03-21,Yoga Mat,Fitness,East,Retail Store,7,36.84,10,232.09
+ORD11152,2025-06-08,Protein Powder,Fitness,Central,Online,8,138.91,15,944.59
+ORD11153,2026-04-25,Running Shoes,Fitness,West,Retail Store,7,33.61,20,188.22
+ORD11154,2025-05-11,Yoga Mat,Fitness,West,Retail Store,5,212.76,10,957.42
+ORD11155,2025-02-18,Water Bottle,Accessories,North,Marketplace,2,230.57,10,415.03
+ORD11156,2026-02-27,Office Chair,Furniture,Central,Retail Store,2,124.19,15,211.12
+ORD11157,2025-09-18,Blender,Home & Kitchen,North,Marketplace,2,195.63,0,391.26
+ORD11158,2025-07-03,Desk Lamp,Furniture,North,Retail Store,3,213.08,0,639.24
+ORD11159,2025-11-18,Running Shoes,Fitness,Central,Retail Store,8,192.98,5,1466.65
+ORD11160,2025-07-11,Blender,Home & Kitchen,Central,Retail Store,4,58.5,15,198.9
+ORD11161,2026-03-21,Smart Watch,Electronics,North,Online,1,16.37,0,16.37
+ORD11162,2026-04-17,Desk Lamp,Furniture,Central,Marketplace,7,219.16,15,1304.0
+ORD11163,2025-11-07,Desk Lamp,Furniture,West,Retail Store,6,177.31,15,904.28
+ORD11164,2025-05-09,Smart Watch,Electronics,North,Marketplace,3,18.26,0,54.78
+ORD11165,2025-01-28,Protein Powder,Fitness,South,Retail Store,4,128.06,0,512.24
+ORD11166,2025-07-15,Backpack,Accessories,South,Retail Store,2,85.72,5,162.87
+ORD11167,2025-01-23,Office Chair,Furniture,West,Retail Store,2,54.03,0,108.06
+ORD11168,2025-01-21,Desk Lamp,Furniture,East,Marketplace,8,152.53,0,1220.24
+ORD11169,2025-02-22,Office Chair,Furniture,West,Retail Store,6,16.85,15,85.94
+ORD11170,2025-10-25,Desk Lamp,Furniture,Central,Marketplace,1,129.56,5,123.08
+ORD11171,2026-05-15,Water Bottle,Accessories,North,Retail Store,4,182.86,10,658.3
+ORD11172,2025-11-20,Water Bottle,Accessories,West,Retail Store,2,77.94,15,132.5
+ORD11173,2026-05-22,Smart Watch,Electronics,North,Online,6,120.36,5,686.05
+ORD11174,2025-07-16,Running Shoes,Fitness,Central,Online,8,95.8,0,766.4
+ORD11175,2025-12-14,Water Bottle,Accessories,West,Retail Store,8,45.82,0,366.56
+ORD11176,2026-04-29,Blender,Home & Kitchen,North,Marketplace,3,161.13,0,483.39
+ORD11177,2025-05-13,Desk Lamp,Furniture,West,Online,3,61.88,10,167.08
+ORD11178,2026-05-21,Office Chair,Furniture,North,Online,5,70.16,10,315.72
+ORD11179,2025-09-25,Blender,Home & Kitchen,Central,Online,6,174.08,0,1044.48
+ORD11180,2025-12-12,Smart Watch,Electronics,North,Marketplace,7,41.78,0,292.46
+ORD11181,2026-05-14,Protein Powder,Fitness,East,Online,5,248.51,20,994.04
+ORD11182,2025-10-01,Backpack,Accessories,Central,Marketplace,3,215.55,20,517.32
+ORD11183,2025-02-21,Smart Watch,Electronics,North,Online,8,202.76,20,1297.66
+ORD11184,2025-04-15,Water Bottle,Accessories,North,Online,1,134.22,0,134.22
+ORD11185,2025-06-10,Blender,Home & Kitchen,Central,Retail Store,5,181.42,20,725.68
+ORD11186,2025-06-07,Smart Watch,Electronics,North,Online,6,93.63,0,561.78
+ORD11187,2026-03-02,Desk Lamp,Furniture,West,Retail Store,1,72.65,20,58.12
+ORD11188,2026-06-02,Running Shoes,Fitness,West,Retail Store,3,35.03,0,105.09
+ORD11189,2025-06-05,Protein Powder,Fitness,West,Retail Store,7,200.0,0,1400.0
+ORD11190,2026-04-15,Office Chair,Furniture,South,Online,6,236.78,5,1349.65
+ORD11191,2025-03-13,Backpack,Accessories,South,Retail Store,2,94.5,5,179.55
+ORD11192,2026-02-07,Wireless Earbuds,Electronics,South,Marketplace,1,170.14,15,144.62
+ORD11193,2026-06-17,Wireless Earbuds,Electronics,Central,Retail Store,5,113.54,15,482.55
+ORD11194,2025-12-19,Blender,Home & Kitchen,Central,Online,1,209.35,10,188.41
+ORD11195,2026-04-02,Office Chair,Furniture,Central,Marketplace,4,223.58,10,804.89
+ORD11196,2025-12-20,Desk Lamp,Furniture,North,Online,7,197.22,0,1380.54
+ORD11197,2025-12-09,Backpack,Accessories,South,Marketplace,7,185.4,15,1103.13
+ORD11198,2025-10-18,Backpack,Accessories,East,Marketplace,4,36.81,10,132.52
+ORD11199,2025-06-13,Blender,Home & Kitchen,Central,Marketplace,1,21.55,20,17.24
+ORD11200,2025-09-05,Running Shoes,Fitness,North,Marketplace,5,185.73,10,835.78
+ORD11201,2026-01-17,Wireless Earbuds,Electronics,North,Online,5,162.34,0,811.7
+ORD11202,2026-04-05,Smart Watch,Electronics,West,Retail Store,5,149.52,0,747.6
+ORD11203,2025-08-28,Protein Powder,Fitness,Central,Marketplace,6,85.31,15,435.08
+ORD11204,2026-01-22,Yoga Mat,Fitness,Central,Online,4,39.73,10,143.03
+ORD11205,2026-04-11,Blender,Home & Kitchen,West,Online,2,49.44,5,93.94
+ORD11206,2025-03-05,Smart Watch,Electronics,South,Retail Store,7,223.8,5,1488.27
+ORD11207,2026-01-14,Smart Watch,Electronics,West,Retail Store,7,153.24,10,965.41
+ORD11208,2026-05-26,Water Bottle,Accessories,West,Marketplace,7,249.18,15,1482.62
+ORD11209,2025-06-16,Office Chair,Furniture,West,Online,3,133.86,5,381.5
+ORD11210,2026-06-26,Backpack,Accessories,West,Online,2,178.2,5,338.58
+ORD11211,2026-01-14,Yoga Mat,Fitness,North,Online,2,156.38,5,297.12
+ORD11212,2025-10-24,Blender,Home & Kitchen,East,Retail Store,1,137.85,0,137.85
+ORD11213,2025-11-07,Blender,Home & Kitchen,South,Online,5,129.19,20,516.76
+ORD11214,2026-03-08,Water Bottle,Accessories,East,Online,1,235.15,0,235.15
+ORD11215,2026-05-16,Yoga Mat,Fitness,North,Online,1,43.75,0,43.75
+ORD11216,2026-05-08,Office Chair,Furniture,West,Retail Store,5,147.95,0,739.75
+ORD11217,2025-05-16,Water Bottle,Accessories,West,Marketplace,3,133.62,5,380.82
+ORD11218,2025-06-02,Desk Lamp,Furniture,Central,Retail Store,6,35.99,10,194.35
+ORD11219,2025-08-27,Office Chair,Furniture,West,Marketplace,7,94.66,0,662.62
+ORD11220,2025-04-01,Running Shoes,Fitness,East,Marketplace,3,181.19,10,489.21
+ORD11221,2025-03-29,Smart Watch,Electronics,Central,Online,4,239.46,10,862.06
+ORD11222,2026-06-19,Water Bottle,Accessories,North,Online,4,191.38,10,688.97
+ORD11223,2025-07-04,Backpack,Accessories,South,Marketplace,1,79.62,0,79.62
+ORD11224,2026-03-31,Water Bottle,Accessories,East,Retail Store,2,204.63,10,368.33
+ORD11225,2025-02-16,Water Bottle,Accessories,East,Retail Store,8,217.56,0,1740.48
+ORD11226,2026-03-01,Yoga Mat,Fitness,West,Retail Store,1,217.02,0,217.02
+ORD11227,2025-04-28,Smart Watch,Electronics,South,Online,2,142.32,0,284.64
+ORD11228,2025-04-02,Running Shoes,Fitness,South,Online,3,87.1,5,248.23
+ORD11229,2025-11-30,Water Bottle,Accessories,East,Retail Store,3,21.39,0,64.17
+ORD11230,2025-11-24,Smart Watch,Electronics,East,Retail Store,3,112.01,0,336.03
+ORD11231,2025-02-23,Smart Watch,Electronics,Central,Online,4,71.31,10,256.72
+ORD11232,2026-06-05,Desk Lamp,Furniture,North,Retail Store,7,238.1,0,1666.7
+ORD11233,2026-02-21,Desk Lamp,Furniture,South,Online,2,128.78,5,244.68
+ORD11234,2025-04-14,Running Shoes,Fitness,South,Retail Store,4,194.3,15,660.62
+ORD11235,2026-02-21,Water Bottle,Accessories,Central,Online,8,34.72,15,236.1
+ORD11236,2026-01-18,Yoga Mat,Fitness,West,Marketplace,3,198.78,10,536.71
+ORD11237,2025-02-12,Desk Lamp,Furniture,Central,Retail Store,1,205.97,20,164.78
+ORD11238,2025-01-01,Yoga Mat,Fitness,East,Marketplace,1,234.37,5,222.65
+ORD11239,2026-01-25,Running Shoes,Fitness,Central,Marketplace,6,212.97,0,1277.82
+ORD11240,2025-02-16,Running Shoes,Fitness,North,Retail Store,3,188.71,10,509.52
+ORD11241,2026-02-09,Smart Watch,Electronics,Central,Retail Store,2,210.17,15,357.29
+ORD11242,2025-08-04,Office Chair,Furniture,East,Marketplace,6,222.72,0,1336.32
+ORD11243,2025-10-07,Desk Lamp,Furniture,East,Online,4,170.64,0,682.56
+ORD11244,2025-12-03,Desk Lamp,Furniture,North,Marketplace,1,229.79,0,229.79
+ORD11245,2025-01-05,Desk Lamp,Furniture,Central,Marketplace,1,173.09,5,164.44
+ORD11246,2026-02-07,Desk Lamp,Furniture,North,Marketplace,2,200.02,15,340.03
+ORD11247,2026-04-01,Wireless Earbuds,Electronics,West,Marketplace,2,97.95,20,156.72
+ORD11248,2026-02-01,Blender,Home & Kitchen,North,Online,3,212.2,20,509.28
+ORD11249,2026-01-15,Desk Lamp,Furniture,North,Retail Store,4,119.48,0,477.92
+ORD11250,2025-07-16,Blender,Home & Kitchen,East,Marketplace,2,206.83,15,351.61
+ORD11251,2025-08-28,Protein Powder,Fitness,East,Retail Store,8,242.31,0,1938.48
+ORD11252,2025-08-03,Water Bottle,Accessories,West,Online,1,61.08,20,48.86
+ORD11253,2026-05-28,Running Shoes,Fitness,Central,Marketplace,8,55.06,0,440.48
+ORD11254,2025-06-29,Water Bottle,Accessories,North,Online,2,153.22,15,260.47
+ORD11255,2025-08-22,Running Shoes,Fitness,North,Marketplace,5,60.09,15,255.38
+ORD11256,2025-09-16,Backpack,Accessories,North,Retail Store,8,15.46,5,117.5
+ORD11257,2026-02-21,Office Chair,Furniture,West,Retail Store,5,43.6,10,196.2
+ORD11258,2026-06-14,Blender,Home & Kitchen,North,Retail Store,1,222.69,0,222.69
+ORD11259,2026-06-30,Office Chair,Furniture,South,Retail Store,8,89.32,5,678.83
+ORD11260,2025-01-26,Smart Watch,Electronics,North,Online,4,244.85,5,930.43
+ORD11261,2025-06-18,Protein Powder,Fitness,North,Online,6,88.04,15,449.0
+ORD11262,2026-03-19,Desk Lamp,Furniture,East,Retail Store,1,154.24,15,131.1
+ORD11263,2025-04-21,Protein Powder,Fitness,North,Retail Store,8,71.01,0,568.08
+ORD11264,2025-08-31,Backpack,Accessories,West,Online,2,197.3,10,355.14
+ORD11265,2025-05-08,Desk Lamp,Furniture,West,Retail Store,2,244.01,0,488.02
+ORD11266,2025-05-11,Smart Watch,Electronics,North,Retail Store,1,230.99,5,219.44
+ORD11267,2026-03-19,Water Bottle,Accessories,Central,Online,2,38.93,0,77.86
+ORD11268,2026-01-26,Running Shoes,Fitness,West,Online,7,37.52,20,210.11
+ORD11269,2025-01-11,Water Bottle,Accessories,West,Marketplace,8,105.22,20,673.41
+ORD11270,2025-04-14,Water Bottle,Accessories,North,Retail Store,6,167.97,15,856.65
+ORD11271,2025-12-03,Backpack,Accessories,Central,Marketplace,4,40.38,0,161.52
+ORD11272,2025-07-18,Smart Watch,Electronics,East,Retail Store,3,164.78,0,494.34
+ORD11273,2026-04-01,Desk Lamp,Furniture,North,Online,3,72.14,20,173.14
+ORD11274,2025-11-16,Yoga Mat,Fitness,East,Retail Store,7,135.58,15,806.7
+ORD11275,2025-05-30,Water Bottle,Accessories,East,Retail Store,3,125.34,10,338.42
+ORD11276,2025-01-09,Blender,Home & Kitchen,Central,Online,3,28.47,10,76.87
+ORD11277,2025-12-19,Office Chair,Furniture,South,Online,4,244.48,15,831.23
+ORD11278,2025-07-13,Blender,Home & Kitchen,Central,Marketplace,8,178.27,5,1354.85
+ORD11279,2025-12-10,Blender,Home & Kitchen,North,Retail Store,5,113.39,0,566.95
+ORD11280,2026-05-23,Wireless Earbuds,Electronics,South,Marketplace,4,231.19,15,786.05
+ORD11281,2026-04-23,Protein Powder,Fitness,East,Marketplace,4,71.17,15,241.98
+ORD11282,2025-07-30,Office Chair,Furniture,East,Online,7,58.3,0,408.1
+ORD11283,2026-01-02,Smart Watch,Electronics,East,Retail Store,1,145.35,0,145.35
+ORD11284,2026-01-04,Protein Powder,Fitness,South,Retail Store,1,244.2,0,244.2
+ORD11285,2025-08-13,Yoga Mat,Fitness,Central,Online,5,183.93,0,919.65
+ORD11286,2025-07-20,Yoga Mat,Fitness,North,Online,1,56.38,0,56.38
+ORD11287,2026-01-24,Yoga Mat,Fitness,East,Retail Store,2,94.52,0,189.04
+ORD11288,2026-01-14,Protein Powder,Fitness,Central,Retail Store,6,170.31,10,919.67
+ORD11289,2025-05-02,Smart Watch,Electronics,South,Online,3,222.44,0,667.32
+ORD11290,2026-01-23,Backpack,Accessories,South,Online,6,89.72,5,511.4
+ORD11291,2025-07-13,Water Bottle,Accessories,South,Online,5,200.55,0,1002.75
+ORD11292,2025-05-10,Running Shoes,Fitness,West,Marketplace,8,64.17,0,513.36
+ORD11293,2025-03-08,Water Bottle,Accessories,Central,Retail Store,3,134.52,20,322.85
+ORD11294,2026-06-16,Desk Lamp,Furniture,East,Marketplace,8,57.06,15,388.01
+ORD11295,2026-05-22,Desk Lamp,Furniture,Central,Marketplace,8,78.06,5,593.26
+ORD11296,2025-08-01,Wireless Earbuds,Electronics,South,Retail Store,4,225.3,5,856.14
+ORD11297,2025-11-10,Protein Powder,Fitness,South,Retail Store,7,223.85,10,1410.26
+ORD11298,2025-03-28,Running Shoes,Fitness,West,Marketplace,3,191.63,0,574.89
+ORD11299,2025-08-24,Blender,Home & Kitchen,East,Retail Store,1,124.33,10,111.9
+ORD11300,2026-04-24,Desk Lamp,Furniture,West,Retail Store,7,111.1,20,622.16
+ORD11301,2026-01-27,Running Shoes,Fitness,East,Marketplace,1,57.2,0,57.2
+ORD11302,2026-01-03,Smart Watch,Electronics,Central,Marketplace,2,84.21,10,151.58
+ORD11303,2025-10-11,Smart Watch,Electronics,East,Online,4,38.13,0,152.52
+ORD11304,2025-07-25,Backpack,Accessories,East,Retail Store,6,61.21,0,367.26
+ORD11305,2025-07-15,Running Shoes,Fitness,Central,Retail Store,3,249.63,20,599.11
+ORD11306,2025-11-03,Wireless Earbuds,Electronics,West,Retail Store,5,208.24,20,832.96
+ORD11307,2025-01-13,Water Bottle,Accessories,South,Retail Store,8,168.71,20,1079.74
+ORD11308,2025-08-21,Protein Powder,Fitness,Central,Marketplace,4,126.49,10,455.36
+ORD11309,2026-04-18,Desk Lamp,Furniture,South,Retail Store,6,201.1,0,1206.6
+ORD11310,2025-08-03,Office Chair,Furniture,North,Retail Store,8,120.74,10,869.33
+ORD11311,2025-05-12,Yoga Mat,Fitness,West,Marketplace,5,236.69,0,1183.45
+ORD11312,2025-12-14,Blender,Home & Kitchen,West,Marketplace,4,113.5,15,385.9
+ORD11313,2025-11-03,Backpack,Accessories,North,Online,6,152.93,10,825.82
+ORD11314,2025-12-05,Yoga Mat,Fitness,West,Online,7,245.34,0,1717.38
+ORD11315,2026-01-31,Backpack,Accessories,Central,Retail Store,4,126.57,0,506.28
+ORD11316,2025-04-06,Running Shoes,Fitness,South,Online,3,39.51,10,106.68
+ORD11317,2026-05-16,Water Bottle,Accessories,West,Retail Store,1,58.87,0,58.87
+ORD11318,2025-08-27,Protein Powder,Fitness,West,Online,5,170.0,0,850.0
+ORD11319,2026-06-15,Blender,Home & Kitchen,West,Retail Store,1,55.38,20,44.3
+ORD11320,2025-04-24,Yoga Mat,Fitness,North,Retail Store,3,141.07,5,402.05
+ORD11321,2025-05-14,Protein Powder,Fitness,West,Online,4,87.79,20,280.93
+ORD11322,2025-11-14,Water Bottle,Accessories,West,Retail Store,4,133.08,15,452.47
+ORD11323,2025-01-08,Protein Powder,Fitness,West,Marketplace,3,119.75,20,287.4
+ORD11324,2026-06-23,Protein Powder,Fitness,West,Retail Store,6,228.92,5,1304.84
+ORD11325,2025-02-10,Water Bottle,Accessories,East,Marketplace,2,82.66,5,157.05
+ORD11326,2026-02-05,Running Shoes,Fitness,Central,Marketplace,3,112.54,0,337.62
+ORD11327,2026-04-14,Office Chair,Furniture,Central,Online,7,229.05,0,1603.35
+ORD11328,2025-02-14,Office Chair,Furniture,East,Marketplace,4,223.1,0,892.4
+ORD11329,2025-10-26,Backpack,Accessories,South,Retail Store,2,179.04,15,304.37
+ORD11330,2025-05-05,Office Chair,Furniture,Central,Retail Store,6,32.99,0,197.94
+ORD11331,2026-04-07,Office Chair,Furniture,North,Retail Store,3,74.4,10,200.88
+ORD11332,2025-03-16,Wireless Earbuds,Electronics,West,Online,8,104.57,15,711.08
+ORD11333,2025-02-08,Office Chair,Furniture,South,Retail Store,1,73.89,15,62.81
+ORD11334,2026-05-12,Desk Lamp,Furniture,South,Marketplace,8,31.04,10,223.49
+ORD11335,2025-05-24,Desk Lamp,Furniture,South,Online,8,207.8,20,1329.92
+ORD11336,2025-04-13,Wireless Earbuds,Electronics,West,Online,3,84.12,10,227.12
+ORD11337,2025-01-12,Smart Watch,Electronics,South,Online,5,51.07,0,255.35
+ORD11338,2026-06-30,Wireless Earbuds,Electronics,Central,Marketplace,4,118.88,0,475.52
+ORD11339,2026-02-04,Smart Watch,Electronics,North,Online,5,119.34,10,537.03
+ORD11340,2025-07-26,Office Chair,Furniture,South,Online,4,103.04,0,412.16
+ORD11341,2026-03-08,Wireless Earbuds,Electronics,South,Marketplace,1,247.48,0,247.48
+ORD11342,2025-08-14,Smart Watch,Electronics,South,Marketplace,2,202.28,20,323.65
+ORD11343,2025-02-15,Yoga Mat,Fitness,East,Retail Store,7,135.44,20,758.46
+ORD11344,2025-07-14,Backpack,Accessories,West,Online,4,234.57,5,891.37
+ORD11345,2025-08-07,Protein Powder,Fitness,North,Retail Store,2,98.8,0,197.6
+ORD11346,2025-01-13,Blender,Home & Kitchen,North,Marketplace,7,65.0,0,455.0
+ORD11347,2026-01-13,Running Shoes,Fitness,West,Retail Store,1,30.82,0,30.82
+ORD11348,2026-05-27,Water Bottle,Accessories,Central,Online,2,182.44,20,291.9
+ORD11349,2025-04-08,Running Shoes,Fitness,West,Marketplace,6,245.63,15,1252.71
+ORD11350,2025-12-07,Yoga Mat,Fitness,East,Marketplace,3,164.31,15,418.99
+ORD11351,2025-03-11,Desk Lamp,Furniture,West,Retail Store,6,19.15,10,103.41
+ORD11352,2025-08-27,Backpack,Accessories,North,Retail Store,1,69.66,10,62.69
+ORD11353,2026-03-15,Protein Powder,Fitness,South,Retail Store,4,160.65,0,642.6
+ORD11354,2025-10-31,Desk Lamp,Furniture,North,Online,4,50.64,0,202.56
+ORD11355,2026-03-31,Water Bottle,Accessories,North,Marketplace,6,46.55,0,279.3
+ORD11356,2025-10-23,Office Chair,Furniture,East,Retail Store,1,68.82,15,58.5
+ORD11357,2025-07-30,Protein Powder,Fitness,South,Marketplace,1,228.06,15,193.85
+ORD11358,2026-01-26,Protein Powder,Fitness,North,Online,6,58.13,15,296.46
+ORD11359,2025-03-13,Desk Lamp,Furniture,South,Online,4,27.25,0,109.0
+ORD11360,2025-06-27,Smart Watch,Electronics,West,Marketplace,4,70.53,0,282.12
+ORD11361,2025-11-15,Desk Lamp,Furniture,West,Online,3,184.59,0,553.77
+ORD11362,2025-09-12,Water Bottle,Accessories,South,Retail Store,5,82.06,5,389.78
+ORD11363,2025-03-23,Desk Lamp,Furniture,West,Retail Store,6,108.59,0,651.54
+ORD11364,2026-06-02,Office Chair,Furniture,West,Online,7,193.68,20,1084.61
+ORD11365,2026-03-14,Office Chair,Furniture,Central,Marketplace,2,193.33,0,386.66
+ORD11366,2025-06-29,Yoga Mat,Fitness,West,Retail Store,5,104.41,0,522.05
+ORD11367,2026-05-08,Office Chair,Furniture,West,Online,2,93.31,15,158.63
+ORD11368,2025-07-14,Yoga Mat,Fitness,East,Retail Store,1,18.02,10,16.22
+ORD11369,2026-03-02,Office Chair,Furniture,West,Retail Store,7,243.07,0,1701.49
+ORD11370,2025-03-14,Running Shoes,Fitness,West,Marketplace,7,222.97,0,1560.79
+ORD11371,2025-07-18,Yoga Mat,Fitness,East,Marketplace,7,239.92,20,1343.55
+ORD11372,2026-01-13,Desk Lamp,Furniture,South,Online,1,167.96,5,159.56
+ORD11373,2025-02-05,Desk Lamp,Furniture,North,Marketplace,6,163.27,15,832.68
+ORD11374,2025-09-25,Yoga Mat,Fitness,East,Online,8,236.9,0,1895.2
+ORD11375,2025-06-15,Water Bottle,Accessories,West,Retail Store,1,42.43,0,42.43
+ORD11376,2025-03-24,Water Bottle,Accessories,West,Retail Store,4,220.86,0,883.44
+ORD11377,2026-05-28,Running Shoes,Fitness,West,Marketplace,7,152.73,15,908.74
+ORD11378,2025-04-22,Smart Watch,Electronics,South,Marketplace,6,206.34,0,1238.04
+ORD11379,2025-11-12,Office Chair,Furniture,West,Online,1,246.95,20,197.56
+ORD11380,2025-03-13,Smart Watch,Electronics,East,Marketplace,7,138.37,15,823.3
+ORD11381,2025-06-24,Office Chair,Furniture,South,Online,3,103.04,15,262.75
+ORD11382,2025-07-06,Desk Lamp,Furniture,South,Online,2,120.91,20,193.46
+ORD11383,2025-03-02,Protein Powder,Fitness,East,Retail Store,3,205.16,0,615.48
+ORD11384,2025-04-22,Desk Lamp,Furniture,West,Online,3,33.76,0,101.28
+ORD11385,2025-03-07,Running Shoes,Fitness,West,Retail Store,6,21.97,0,131.82
+ORD11386,2025-01-10,Smart Watch,Electronics,Central,Online,1,77.53,0,77.53
+ORD11387,2025-08-05,Smart Watch,Electronics,East,Retail Store,1,103.28,10,92.95
+ORD11388,2025-12-12,Desk Lamp,Furniture,East,Retail Store,7,94.09,15,559.84
+ORD11389,2026-01-05,Protein Powder,Fitness,East,Retail Store,7,103.93,0,727.51
+ORD11390,2025-01-04,Smart Watch,Electronics,South,Online,8,219.58,5,1668.81
+ORD11391,2025-05-06,Water Bottle,Accessories,South,Retail Store,5,238.5,20,954.0
+ORD11392,2026-05-02,Desk Lamp,Furniture,East,Online,7,170.15,0,1191.05
+ORD11393,2025-02-16,Blender,Home & Kitchen,Central,Retail Store,6,174.31,0,1045.86
+ORD11394,2025-03-25,Office Chair,Furniture,North,Marketplace,6,115.56,5,658.69
+ORD11395,2025-10-28,Office Chair,Furniture,Central,Marketplace,4,182.31,20,583.39
+ORD11396,2025-02-02,Backpack,Accessories,East,Marketplace,3,132.01,0,396.03
+ORD11397,2026-04-24,Backpack,Accessories,West,Marketplace,3,225.66,0,676.98
+ORD11398,2025-09-04,Backpack,Accessories,North,Online,4,64.74,20,207.17
+ORD11399,2025-01-30,Office Chair,Furniture,West,Retail Store,3,233.32,0,699.96
+ORD11400,2025-09-21,Protein Powder,Fitness,North,Marketplace,8,238.6,15,1622.48
+ORD11401,2026-05-19,Yoga Mat,Fitness,South,Marketplace,2,201.95,0,403.9
+ORD11402,2025-03-08,Water Bottle,Accessories,West,Marketplace,6,103.6,15,528.36
+ORD11403,2026-03-24,Backpack,Accessories,East,Online,4,67.53,0,270.12
+ORD11404,2025-04-02,Smart Watch,Electronics,North,Marketplace,6,189.04,0,1134.24
+ORD11405,2025-05-11,Blender,Home & Kitchen,North,Retail Store,6,239.21,10,1291.73
+ORD11406,2025-07-14,Wireless Earbuds,Electronics,East,Marketplace,7,245.26,0,1716.82
+ORD11407,2026-06-17,Yoga Mat,Fitness,Central,Retail Store,4,40.05,0,160.2
+ORD11408,2025-05-29,Blender,Home & Kitchen,West,Online,5,211.75,5,1005.81
+ORD11409,2025-10-18,Water Bottle,Accessories,North,Marketplace,3,190.56,20,457.34
+ORD11410,2025-11-13,Blender,Home & Kitchen,Central,Retail Store,2,79.26,20,126.82
+ORD11411,2026-05-22,Protein Powder,Fitness,North,Retail Store,5,180.47,5,857.23
+ORD11412,2025-08-04,Yoga Mat,Fitness,South,Retail Store,4,179.6,0,718.4
+ORD11413,2025-11-03,Office Chair,Furniture,West,Retail Store,3,247.9,10,669.33
+ORD11414,2026-04-30,Office Chair,Furniture,North,Marketplace,6,193.06,5,1100.44
+ORD11415,2025-10-17,Running Shoes,Fitness,West,Online,4,179.76,10,647.14
+ORD11416,2025-11-28,Yoga Mat,Fitness,East,Retail Store,1,214.71,15,182.5
+ORD11417,2025-05-21,Yoga Mat,Fitness,South,Online,8,178.55,0,1428.4
+ORD11418,2025-07-20,Protein Powder,Fitness,Central,Online,1,100.12,20,80.1
+ORD11419,2026-01-21,Yoga Mat,Fitness,North,Online,7,174.67,0,1222.69
+ORD11420,2026-05-01,Blender,Home & Kitchen,Central,Marketplace,3,237.09,0,711.27
+ORD11421,2026-03-21,Blender,Home & Kitchen,South,Online,3,162.34,5,462.67
+ORD11422,2025-09-04,Smart Watch,Electronics,Central,Online,7,129.83,15,772.49
+ORD11423,2025-04-02,Office Chair,Furniture,West,Retail Store,8,218.25,15,1484.1
+ORD11424,2026-01-12,Desk Lamp,Furniture,North,Retail Store,1,43.2,0,43.2
+ORD11425,2025-08-19,Backpack,Accessories,West,Retail Store,1,152.91,10,137.62
+ORD11426,2025-07-05,Smart Watch,Electronics,West,Retail Store,7,128.78,15,766.24
+ORD11427,2025-05-09,Water Bottle,Accessories,Central,Online,2,91.43,15,155.43
+ORD11428,2025-01-21,Office Chair,Furniture,Central,Retail Store,7,145.67,10,917.72
+ORD11429,2026-06-16,Smart Watch,Electronics,North,Online,2,192.07,0,384.14
+ORD11430,2025-07-04,Water Bottle,Accessories,East,Online,1,145.36,20,116.29
+ORD11431,2025-05-12,Wireless Earbuds,Electronics,Central,Retail Store,4,168.37,0,673.48
+ORD11432,2025-03-28,Wireless Earbuds,Electronics,Central,Online,2,133.94,0,267.88
+ORD11433,2025-01-01,Office Chair,Furniture,East,Marketplace,4,85.64,10,308.3
+ORD11434,2026-04-01,Backpack,Accessories,East,Marketplace,3,150.61,15,384.06
+ORD11435,2026-06-07,Blender,Home & Kitchen,North,Online,4,176.66,15,600.64
+ORD11436,2025-07-12,Wireless Earbuds,Electronics,South,Online,3,85.43,20,205.03
+ORD11437,2025-08-10,Water Bottle,Accessories,Central,Retail Store,6,80.19,15,408.97
+ORD11438,2025-09-19,Smart Watch,Electronics,West,Retail Store,5,104.72,0,523.6
+ORD11439,2025-09-18,Smart Watch,Electronics,Central,Online,7,235.95,0,1651.65
+ORD11440,2025-10-03,Smart Watch,Electronics,Central,Marketplace,4,182.89,10,658.4
+ORD11441,2026-03-06,Yoga Mat,Fitness,West,Retail Store,3,89.34,20,214.42
+ORD11442,2025-09-11,Wireless Earbuds,Electronics,North,Marketplace,2,78.48,10,141.26
+ORD11443,2026-02-21,Backpack,Accessories,East,Retail Store,2,92.4,0,184.8
+ORD11444,2025-05-30,Running Shoes,Fitness,West,Online,4,79.31,0,317.24
+ORD11445,2025-04-18,Office Chair,Furniture,East,Marketplace,2,56.3,15,95.71
+ORD11446,2025-04-08,Desk Lamp,Furniture,East,Marketplace,6,179.61,20,862.13
+ORD11447,2025-04-12,Running Shoes,Fitness,West,Online,1,55.13,20,44.1
+ORD11448,2026-06-29,Blender,Home & Kitchen,East,Online,7,127.06,0,889.42
+ORD11449,2025-06-09,Backpack,Accessories,East,Online,3,48.53,10,131.03
+ORD11450,2025-09-13,Blender,Home & Kitchen,West,Retail Store,7,181.09,0,1267.63
+ORD11451,2026-05-30,Desk Lamp,Furniture,Central,Marketplace,5,79.82,5,379.14
+ORD11452,2025-11-09,Protein Powder,Fitness,East,Online,2,237.65,5,451.53
+ORD11453,2025-03-20,Smart Watch,Electronics,Central,Online,4,237.04,0,948.16
+ORD11454,2025-10-20,Smart Watch,Electronics,West,Marketplace,8,204.96,0,1639.68
+ORD11455,2025-05-20,Backpack,Accessories,Central,Marketplace,8,131.98,15,897.46
+ORD11456,2026-02-20,Smart Watch,Electronics,North,Marketplace,1,159.83,20,127.86
+ORD11457,2025-12-20,Office Chair,Furniture,Central,Marketplace,4,248.64,15,845.38
+ORD11458,2025-02-13,Water Bottle,Accessories,Central,Online,8,241.69,15,1643.49
+ORD11459,2025-03-18,Yoga Mat,Fitness,East,Online,6,212.26,10,1146.2
+ORD11460,2026-05-23,Office Chair,Furniture,East,Marketplace,7,55.06,0,385.42
+ORD11461,2025-05-01,Protein Powder,Fitness,East,Online,5,85.31,0,426.55
+ORD11462,2026-02-08,Wireless Earbuds,Electronics,Central,Online,4,231.92,15,788.53
+ORD11463,2026-05-15,Desk Lamp,Furniture,West,Retail Store,1,98.6,10,88.74
+ORD11464,2025-12-29,Running Shoes,Fitness,South,Retail Store,2,16.21,15,27.56
+ORD11465,2025-01-10,Blender,Home & Kitchen,North,Marketplace,2,116.24,0,232.48
+ORD11466,2025-06-07,Backpack,Accessories,North,Online,7,44.1,5,293.26
+ORD11467,2025-08-20,Running Shoes,Fitness,East,Retail Store,8,107.91,0,863.28
+ORD11468,2025-10-03,Yoga Mat,Fitness,West,Online,2,247.5,15,420.75
+ORD11469,2025-12-29,Yoga Mat,Fitness,South,Online,7,16.37,20,91.67
+ORD11470,2025-10-19,Protein Powder,Fitness,East,Online,1,46.41,5,44.09
+ORD11471,2025-07-23,Yoga Mat,Fitness,North,Retail Store,8,240.53,0,1924.24
+ORD11472,2026-05-23,Desk Lamp,Furniture,West,Marketplace,3,91.35,20,219.24
+ORD11473,2025-05-15,Office Chair,Furniture,North,Online,2,240.05,20,384.08
+ORD11474,2025-12-19,Yoga Mat,Fitness,North,Marketplace,1,195.34,0,195.34
+ORD11475,2026-03-16,Blender,Home & Kitchen,East,Retail Store,1,117.07,0,117.07
+ORD11476,2026-03-16,Smart Watch,Electronics,Central,Online,4,160.14,15,544.48
+ORD11477,2025-10-15,Protein Powder,Fitness,South,Marketplace,2,218.08,15,370.74
+ORD11478,2025-07-23,Office Chair,Furniture,North,Marketplace,8,181.02,20,1158.53
+ORD11479,2025-07-05,Backpack,Accessories,South,Online,4,248.25,10,893.7
+ORD11480,2025-05-16,Smart Watch,Electronics,South,Retail Store,7,24.02,0,168.14
+ORD11481,2025-07-24,Wireless Earbuds,Electronics,West,Marketplace,2,218.12,5,414.43
+ORD11482,2025-08-25,Running Shoes,Fitness,North,Marketplace,4,94.0,5,357.2
+ORD11483,2025-02-22,Office Chair,Furniture,East,Retail Store,5,40.86,0,204.3
+ORD11484,2025-09-10,Office Chair,Furniture,North,Online,6,225.35,0,1352.1
+ORD11485,2025-11-26,Wireless Earbuds,Electronics,Central,Online,4,82.05,0,328.2
+ORD11486,2025-07-09,Office Chair,Furniture,East,Retail Store,5,237.86,0,1189.3
+ORD11487,2025-04-10,Smart Watch,Electronics,South,Retail Store,1,175.5,20,140.4
+ORD11488,2026-01-06,Blender,Home & Kitchen,South,Marketplace,6,70.99,0,425.94
+ORD11489,2025-03-31,Office Chair,Furniture,Central,Online,2,45.66,15,77.62
+ORD11490,2025-07-15,Wireless Earbuds,Electronics,North,Marketplace,4,180.6,0,722.4
+ORD11491,2025-12-18,Water Bottle,Accessories,South,Marketplace,5,185.46,20,741.84
+ORD11492,2025-02-14,Yoga Mat,Fitness,East,Marketplace,3,60.05,10,162.13
+ORD11493,2026-01-10,Blender,Home & Kitchen,West,Online,8,163.02,0,1304.16
+ORD11494,2026-03-06,Desk Lamp,Furniture,South,Retail Store,1,54.23,0,54.23
+ORD11495,2025-03-04,Wireless Earbuds,Electronics,West,Marketplace,4,189.07,5,718.47
+ORD11496,2026-06-10,Backpack,Accessories,Central,Retail Store,2,53.9,20,86.24
+ORD11497,2026-02-04,Backpack,Accessories,South,Online,7,157.7,0,1103.9
+ORD11498,2025-08-12,Yoga Mat,Fitness,Central,Retail Store,1,221.6,20,177.28
+ORD11499,2026-06-22,Backpack,Accessories,East,Marketplace,5,86.3,0,431.5
